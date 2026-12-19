@@ -1,0 +1,3347 @@
+{
+  "nav": {
+    "home": "Home",
+    "services": "Services",
+    "about": "About",
+    "contact": "Contact",
+    "cart": "Cart",
+    "cartAria_one": "Cart: {{count}} item",
+    "cartAria_other": "Cart: {{count}} items",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "logoAria": "Suneth, home",
+    "clientType": "Customer type",
+    "mainNav": "Main navigation",
+    "profileMenu": "Profile menu",
+    "windAi": "Wind & AI"
+  },
+  "audiences": {
+    "particuliers": "Individuals",
+    "entreprises": "Businesses"
+  },
+  "menus": {
+    "solutions": "Solutions",
+    "produits": "Products"
+  },
+  "profile": {
+    "account": "My account",
+    "personalSpace": "Personal area",
+    "mySpace": "My area",
+    "myProfile": "My profile",
+    "myOrders": "My orders",
+    "myQuotes": "My quotes",
+    "settings": "Settings",
+    "language": "Language",
+    "languageAria": "Site language",
+    "languages": {
+      "fr": "Français",
+      "en": "English",
+      "es": "Español"
+    },
+    "preferences": "Preferences",
+    "notifications": "Notifications",
+    "help": "Help and contact",
+    "logout": "Log out",
+    "login": "Log in",
+    "signup": "Sign up"
+  },
+  "notif": {
+    "title": "Notifications",
+    "aria": "Notifications",
+    "ariaUnread_one": "Notifications: {{count}} unread",
+    "ariaUnread_other": "Notifications: {{count}} unread",
+    "unread": "Unread",
+    "markAll": "Mark all as read",
+    "clearAll": "Clear all",
+    "manage": "Manage my preferences",
+    "emptyTitle": "You’re all caught up",
+    "emptyText": "Your new notifications will appear here.",
+    "close": "Close notifications",
+    "filtersAria": "Filter notifications",
+    "filters": {
+      "all": "All",
+      "unread": "Unread",
+      "orders": "Orders",
+      "quotes": "Quotes"
+    },
+    "emptyFilterTitle": "No notifications",
+    "emptyFilterText": "Nothing to show in this category right now.",
+    "types": {
+      "orderCreated": {
+        "title": "Order saved",
+        "text": "Your order {{ref}} has been saved."
+      },
+      "quoteCreated": {
+        "title": "Quote request sent",
+        "text": "Your request {{ref}} has been passed to our advisors."
+      }
+    }
+  },
+  "auth": {
+    "reset": {
+      "link": "Forgot your password?",
+      "title": "Forgot your password",
+      "text": "Enter the email address of your account: we'll send you a link to choose a new password.",
+      "submit": "Send the link",
+      "back": "Back to sign in",
+      "sent": "If an account exists for {{email}}, a reset link has just been sent. Remember to check your spam folder. The link works only once and expires after a while.",
+      "tooMany": "Too many requests. Try again in a few minutes."
+    },
+    "verify": {
+      "title": "Check your email",
+      "text": "We just sent a confirmation link to {{email}}. Open it to activate your account, then log in.",
+      "hint": "Remember to check your spam folder. Until the address is confirmed, you cannot log in.",
+      "notSent": "Your account is created, but the email could not be sent. Use the button below to send it again.",
+      "resend": "Resend the email",
+      "resent": "Email sent again. Check your inbox and your spam folder.",
+      "already": "This address is already confirmed: you can log in.",
+      "resendError": "The email cannot be resent right now. Please try again in a moment.",
+      "toLogin": "Go to log in",
+      "confirmed": "Email address confirmed. You can now log in.",
+      "checked": "Email address confirmed. Your account is ready.",
+      "enter": "Go to my account",
+      "checkNow": "I've opened the link",
+      "notYet": "The address is not confirmed yet. Open the link sent by email, then come back here."
+    },
+    "tabsAria": "Log in or sign up",
+    "tabLogin": "Log in",
+    "tabSignup": "Sign up",
+    "loginTitle": "Welcome back",
+    "loginText": "Log in to get back to your personal area.",
+    "signupTitle": "Create your account",
+    "signupText": "A few details are enough to follow your solar projects.",
+    "fields": {
+      "name": "Your name",
+      "email": "Email address",
+      "password": "Password",
+      "confirm": "Confirm password"
+    },
+    "placeholders": {
+      "name": "e.g. Camille Martin",
+      "email": "you@example.com",
+      "password": "Your password",
+      "confirm": "Repeat the password"
+    },
+    "accountType": "Account type",
+    "loginSubmit": "Log in",
+    "signupSubmit": "Create my account",
+    "loading": "Please wait…",
+    "noAccount": "Don’t have an account yet?",
+    "haveAccount": "Already have an account?",
+    "demoNote": "Demo mode: accounts are saved in this browser only.",
+    "errors": {
+      "required": "This field is required.",
+      "invalidEmail": "Enter a valid email address.",
+      "weakPassword": "The password must be at least 8 characters long.",
+      "mismatch": "The passwords do not match.",
+      "auth/email-already-in-use": "An account already exists with this email address.",
+      "auth/weak-password": "The password must be at least 8 characters long.",
+      "auth/invalid-credential": "Incorrect email or password.",
+      "auth/email-not-verified": "Your email address is not confirmed yet. Open the link sent by email to be able to log in.",
+      "auth/too-many-requests": "Too many attempts. Try again in a few minutes.",
+      "generic": "Something went wrong. Please try again."
+    },
+    "google": {
+      "login": "Sign in with Google",
+      "signup": "Sign up with Google"
+    },
+    "apple": {
+      "login": "Sign in with Apple",
+      "signup": "Sign up with Apple"
+    },
+    "social": {
+      "errors": {
+        "popupBlocked": "The browser blocked the Google window. Allow pop-ups and try again.",
+        "unauthorizedDomain": "This site is not authorised for Google sign-in (add the domain in Firebase).",
+        "notEnabled": "Google or Apple sign-in is not enabled for this site.",
+        "exists": "An account already exists with this email. Log in with your password."
+      }
+    },
+    "visibility": {
+      "show": "Show password",
+      "hide": "Hide password"
+    }
+  },
+  "profilePage": {
+    "navAria": "Profile sections",
+    "memberSince": "Member since {{date}}",
+    "tabs": {
+      "profile": "My profile",
+      "orders": "Orders",
+      "settings": "Settings",
+      "overview": "Overview",
+      "project": "Solar project",
+      "addresses": "Addresses",
+      "notifications": "Notifications",
+      "security": "Security",
+      "quotes": "Quotes"
+    },
+    "profile": {
+      "title": "My profile",
+      "text": "Update your personal information.",
+      "fields": {
+        "name": "Full name",
+        "email": "Email address",
+        "phone": "Phone",
+        "country": "Country",
+        "company": "Company",
+        "sector": "Business sector"
+      },
+      "placeholders": {
+        "name": "Your name",
+        "phone": "+212 6 00 00 00 00",
+        "company": "Company name",
+        "sector": "E.g. industry, hospitality…"
+      },
+      "emailLocked": "The email address cannot be changed.",
+      "countryChoose": "Select a country",
+      "countrySearch": "Search for a country",
+      "countryEmpty": "No country matches.",
+      "regions": {
+        "europe": "Europe",
+        "northAmerica": "North America",
+        "latinAmerica": "Latin America",
+        "asia": "Asia"
+      },
+      "photo": {
+        "view": "View photo",
+        "close": "Close",
+        "title": "Profile photo",
+        "hint": "JPG, PNG or WebP. It will be cropped to a square.",
+        "add": "Add a photo",
+        "change": "Change photo",
+        "remove": "Remove photo",
+        "errors": {
+          "type": "Choose an image file (JPG, PNG or WebP).",
+          "tooBig": "This image is too large (8 MB maximum).",
+          "failed": "This image could not be read. Try another one."
+        }
+      },
+      "save": "Save",
+      "saving": "Saving…",
+      "saved": "Changes saved ✓"
+    },
+    "orders": {
+      "ordersTitle": "My orders",
+      "view": "View quote: {{title}}",
+      "close": "Close",
+      "messageLabel": "Your message",
+      "addressLabel": "Address",
+      "deleteAsk": "Permanently delete this request?",
+      "itemsCount": "Items: {{count}}",
+      "itemsLabel": "Items",
+      "viewOrder": "View order {{ref}}",
+      "cancelAsk": "Cancel this order?",
+      "deleteOrderAsk": "Permanently delete this order?",
+      "windBadge": "Wind & AI",
+      "windTopics": {
+        "installation": "Wind turbine installation",
+        "maintenance": "Wind turbine maintenance",
+        "study": "Wind feasibility study",
+        "storage": "Wind energy storage",
+        "pro": "Professional wind project",
+        "other": "Other wind request"
+      },
+      "quotesTitle": "My quote requests",
+      "emptyOrders": "You have no orders yet.",
+      "emptyQuotes": "You have no quote requests yet.",
+      "cta": "Discover our products",
+      "quotesText": "Find your quote requests here.",
+      "newQuote": "New request",
+      "saved": "Request saved ✓",
+      "form": {
+        "title": "New quote request",
+        "topic": "Subject",
+        "address": "Project address",
+        "noAddress": "No address",
+        "message": "Your message",
+        "messagePlaceholder": "Describe your needs: building type, goals, questions…",
+        "includeProject": "Attach my solar project details",
+        "submit": "Save the request",
+        "cancel": "Cancel"
+      },
+      "topics": {
+        "installation": "Solar installation",
+        "maintenance": "Maintenance",
+        "study": "Energy study",
+        "storage": "Storage / battery",
+        "pro": "Professional solution",
+        "other": "Other request"
+      },
+      "errors": {
+        "message": "Briefly describe your needs (10 characters minimum)."
+      },
+      "demo": "Demo mode: the request is saved in this browser only and is not sent to the team.",
+      "status": {
+        "received": "Saved",
+        "cancelled": "Cancelled"
+      },
+      "withProject": "Project attached",
+      "ref": "Ref. {{ref}}",
+      "cancelOrder": "Cancel order",
+      "cancelYes": "Yes, cancel",
+      "cancelNo": "No, keep it",
+      "total": "Total",
+      "remove": "Delete",
+      "confirmYes": "Yes, delete",
+      "confirmNo": "Cancel",
+      "clearCancelled": "Delete cancelled orders ({{count}})",
+      "clearCancelledYes": "Yes, delete {{count}} order(s)"
+    },
+    "settings": {
+      "title": "Settings",
+      "languageTitle": "Language",
+      "languageText": "Choose the site language.",
+      "logoutTitle": "Log out",
+      "logoutText": "End your session on this device.",
+      "deleteTitle": "Delete my account",
+      "deleteText": "This action is permanent.",
+      "confirmText": "Are you sure? All your data will be deleted.",
+      "delete": "Delete",
+      "confirm": "Yes, delete",
+      "cancel": "Cancel",
+      "accountTitle": "Account",
+      "saved": "Preferences saved ✓",
+      "contact": {
+        "title": "Contact preferences",
+        "text": "How and when would you like our advisors to contact you?",
+        "method": "Preferred contact method",
+        "time": "Best time",
+        "methods": {
+          "email": "Email",
+          "phone": "Phone"
+        },
+        "times": {
+          "morning": "Morning (8 am – 12 pm)",
+          "afternoon": "Afternoon (12 pm – 6 pm)",
+          "evening": "Evening (6 pm – 8 pm)",
+          "anytime": "No preference"
+        }
+      },
+      "privacy": {
+        "title": "Privacy",
+        "shareProject": "Share my project with advisors",
+        "shareProjectText": "Our advisors can view your solar project to prepare a quote."
+      },
+      "data": {
+        "title": "My data",
+        "exportTitle": "Download my data",
+        "exportText": "A file with the information saved on your account.",
+        "export": "Download",
+        "resetTitle": "Reset my area",
+        "resetText": "Clears your project, addresses, requests and preferences. Your account is kept.",
+        "resetConfirmText": "Are you sure? Your project, addresses, requests and preferences will be cleared.",
+        "reset": "Reset",
+        "resetDone": "Area reset ✓"
+      }
+    },
+    "overview": {
+      "title": "Hello, {{name}}",
+      "text": "Here is an overview of your Suneth account.",
+      "stats": {
+        "quotes": "Quote requests",
+        "orders": "Orders",
+        "addresses": "Addresses",
+        "completion": "Profile completed"
+      },
+      "completion": {
+        "title": "Complete your profile",
+        "text": "The more accurate your profile, the faster our advisors can help you.",
+        "done": "Your profile is complete, well done!",
+        "action": "Complete",
+        "items": {
+          "phone": "Add a phone number",
+          "photo": "Add a profile photo",
+          "address": "Save an address",
+          "project": "Describe your solar project",
+          "country": "Add your country",
+          "company": "Add your company and its sector"
+        }
+      },
+      "estimate": {
+        "title": "Your solar estimate",
+        "empty": "Describe your project to get a first estimate of capacity and savings.",
+        "cta": "Describe my project",
+        "detail": "See details"
+      },
+      "quick": {
+        "title": "Quick actions",
+        "newQuote": "Request a quote",
+        "products": "Discover our products",
+        "contact": "Talk to an advisor"
+      },
+      "activity": {
+        "title": "Recent activity",
+        "types": {
+          "created": "Account created",
+          "profileUpdated": "Profile updated",
+          "photoChanged": "Profile photo changed",
+          "photoRemoved": "Profile photo removed",
+          "projectSaved": "Solar project saved",
+          "quoteCreated": "Quote request created",
+          "quoteDeleted": "Quote request deleted",
+          "addressAdded": "Address added",
+          "addressUpdated": "Address updated",
+          "addressRemoved": "Address removed",
+          "passwordChanged": "Password changed",
+          "orderCreated": "Order placed",
+          "orderCancelled": "Order cancelled",
+          "orderDeleted": "Order deleted"
+        }
+      }
+    },
+    "project": {
+      "title": "My solar project",
+      "text": "This information helps us prepare a study and a quote that fit your situation.",
+      "site": "Your site",
+      "consumption": "Your consumption",
+      "goalsTitle": "Your goals",
+      "plan": "Budget and timing",
+      "choose": "Choose…",
+      "fields": {
+        "housing": "Building type",
+        "ownership": "Status",
+        "roofType": "Roof type",
+        "orientation": "Main orientation",
+        "roofArea": "Available area (m²)",
+        "monthlyBill": "Monthly electricity bill (€)",
+        "consumption": "Annual consumption (kWh)",
+        "budget": "Planned budget",
+        "timeline": "Preferred timing"
+      },
+      "placeholders": {
+        "roofArea": "e.g. 40",
+        "monthlyBill": "e.g. 120",
+        "consumption": "e.g. 5,000"
+      },
+      "help": {
+        "consumption": "Optional: shown on your bill. Otherwise it is worked out from your monthly bill."
+      },
+      "options": {
+        "housing": {
+          "house": "Detached house",
+          "building": "Apartment building",
+          "other": "Other",
+          "shop": "Shop",
+          "office": "Offices",
+          "industry": "Industrial site",
+          "warehouse": "Warehouse / logistics",
+          "farm": "Farm"
+        },
+        "ownership": {
+          "owner": "Owner",
+          "tenant": "Tenant"
+        },
+        "roofType": {
+          "tiles": "Tiles",
+          "slate": "Slate",
+          "metal": "Metal sheet",
+          "flat": "Flat roof / terrace",
+          "ground": "Ground-mounted (land)",
+          "unknown": "I don’t know"
+        },
+        "orientation": {
+          "south": "South",
+          "eastwest": "East / West",
+          "north": "North",
+          "unknown": "I don’t know"
+        },
+        "budget": {
+          "particuliers": {
+            "b1": "Under €5,000",
+            "b2": "€5,000 – €10,000",
+            "b3": "€10,000 – €20,000",
+            "b4": "Over €20,000",
+            "unsure": "I don’t know yet"
+          },
+          "entreprises": {
+            "b1": "Under €20,000",
+            "b2": "€20,000 – €50,000",
+            "b3": "€50,000 – €150,000",
+            "b4": "Over €150,000",
+            "unsure": "To be defined"
+          }
+        },
+        "timeline": {
+          "asap": "As soon as possible",
+          "m3": "Within 3 months",
+          "m6": "Within 6 months",
+          "m12": "Within a year",
+          "exploring": "Just exploring"
+        },
+        "goals": {
+          "bills": "Reduce my bills",
+          "autonomy": "Be more independent",
+          "backup": "Backup power",
+          "ecology": "Reduce my environmental impact",
+          "resale": "Sell the surplus",
+          "ev": "Charge an electric vehicle"
+        }
+      },
+      "save": "Save my project",
+      "saving": "Saving…",
+      "saved": "Project saved ✓",
+      "estimate": {
+        "title": "Indicative estimate",
+        "power": "Recommended capacity",
+        "panels": "{{watts}} W panels",
+        "production": "Production per year",
+        "savings": "Savings per year",
+        "coverage": "Consumption covered",
+        "area": "Area needed",
+        "limited": "Your available area limits the capacity: a study may suggest other locations.",
+        "assumptions": "Assumptions: €{{price}} per kWh, {{yield}} kWh produced per kWp per year (depending on orientation), {{self}}% of production used on site.",
+        "disclaimer": "Indicative estimate, not a substitute for a personalised study.",
+        "empty": "Fill in the building type and your bill (or consumption) to see the estimate.",
+        "cta": "Request a quote with this project"
+      }
+    },
+    "addresses": {
+      "title": "My addresses",
+      "text": "Save your project or billing addresses (5 maximum).",
+      "add": "Add an address",
+      "formAdd": "New address",
+      "formEdit": "Edit address",
+      "edit": "Edit",
+      "remove": "Delete",
+      "makeDefault": "Make default",
+      "default": "Default",
+      "empty": "No address saved yet.",
+      "limit": "You have reached the maximum of 5 addresses.",
+      "saved": "Address saved ✓",
+      "types": {
+        "home": "Home",
+        "work": "Office",
+        "site": "Project site",
+        "billing": "Billing",
+        "other": "Other"
+      },
+      "fields": {
+        "type": "Address type",
+        "street": "Street and number",
+        "zip": "Postcode",
+        "city": "City",
+        "country": "Country"
+      },
+      "placeholders": {
+        "street": "12 Lilac Street",
+        "zip": "SW1A 1AA",
+        "city": "London",
+        "country": "United Kingdom"
+      },
+      "save": "Save the address",
+      "cancel": "Cancel"
+    },
+    "notifications": {
+      "title": "Notifications",
+      "text": "Choose what you would like to receive from Suneth.",
+      "saved": "Preferences saved ✓",
+      "topics": "Topics",
+      "channels": "Channels",
+      "frequency": "Frequency",
+      "frequencyLabel": "Frequency of tips and news",
+      "items": {
+        "quotes": {
+          "title": "Quote tracking",
+          "text": "Replies and updates on your requests."
+        },
+        "maintenance": {
+          "title": "Maintenance reminders",
+          "text": "Remember to have your installation checked."
+        },
+        "news": {
+          "title": "Tips and news",
+          "text": "Blog articles and solar best practices."
+        },
+        "offers": {
+          "title": "Offers and promotions",
+          "text": "Commercial offers from Suneth."
+        }
+      },
+      "channelItems": {
+        "email": {
+          "title": "Email"
+        },
+        "sms": {
+          "title": "SMS",
+          "needPhone": "Add a phone number to turn on SMS."
+        }
+      },
+      "addPhone": "Add my number",
+      "frequencyOptions": {
+        "immediate": "As soon as published",
+        "weekly": "Once a week",
+        "monthly": "Once a month"
+      }
+    },
+    "security": {
+      "title": "Security",
+      "text": "Protect access to your account.",
+      "password": {
+        "title": "Change password",
+        "current": "Current password",
+        "next": "New password",
+        "confirm": "Confirm new password",
+        "submit": "Update",
+        "saving": "Updating…",
+        "saved": "Password updated ✓",
+        "errors": {
+          "wrong": "The current password is incorrect.",
+          "same": "The new password must be different from the old one."
+        },
+        "strength": {
+          "label": "Strength",
+          "weak": "Weak",
+          "medium": "Medium",
+          "strong": "Strong"
+        }
+      },
+      "demo": "Demo mode: the password is stored (hashed) in this browser only.",
+      "device": {
+        "title": "This device",
+        "browser": "Browser",
+        "system": "System",
+        "created": "Account created on",
+        "changed": "Password changed on",
+        "unknown": "Unknown"
+      },
+      "tips": {
+        "title": "Tips",
+        "items": [
+          "Use at least 10 characters.",
+          "Mix upper and lower case letters, numbers and symbols.",
+          "Don’t reuse the same password on several sites.",
+          "Never share your password."
+        ]
+      }
+    }
+  },
+  "quotePage": {
+    "eyebrow": "Get your estimate",
+    "hero": {
+      "particuliers": {
+        "text": "A few details are enough for our advisors to prepare a proposal tailored to your home."
+      },
+      "entreprises": {
+        "text": "Describe your business and your buildings: our advisors prepare a proposal suited to your consumption."
+      }
+    },
+    "wind": {
+      "eyebrow": "Wind & AI project",
+      "title": "Let’s talk about your wind project",
+      "text": "Describe your site and your goals: our advisors will study your wind turbine and AI project (wind forecasting, predictive maintenance, real-time monitoring).",
+      "messagePlaceholder": "Site or farm, target power, turbine type, AI needs (forecasting, maintenance, monitoring)…",
+      "blockedTitle": "Reserved for businesses",
+      "blockedText": "Wind projects are reserved for Business accounts. Your account is a Personal account: you can still request a solar quote for your home.",
+      "blockedSolar": "Request a solar quote",
+      "blockedBack": "Back to Wind & AI",
+      "sections": {
+        "site": "Your wind site",
+        "project": "Your wind project"
+      },
+      "fields": {
+        "siteType": "Site type",
+        "terrain": "Terrain",
+        "windData": "Wind data",
+        "address": "Site address or location",
+        "topic": "What you need",
+        "turbines": "Planned number of turbines",
+        "power": "Target power (kW)",
+        "consumption": "Annual site consumption (kWh)",
+        "budget": "Estimated budget",
+        "timeline": "Desired timeline",
+        "ai": "AI needs (several choices possible)"
+      },
+      "placeholders": {
+        "turbines": "E.g. 3",
+        "power": "E.g. 2500",
+        "consumption": "E.g. 800000",
+        "address": "City, region or site coordinates"
+      },
+      "siteTypes": {
+        "industry": "Industrial site",
+        "farm": "Farmland or rural land",
+        "warehouse": "Logistics or port area",
+        "office": "Business park"
+      },
+      "terrains": {
+        "flat": "Flat / plain",
+        "hills": "Hills",
+        "coast": "Coastal",
+        "forest": "Wooded",
+        "unknown": "I don’t know"
+      },
+      "windData": {
+        "measured": "Measurements available",
+        "estimated": "Estimates only",
+        "unknown": "No data"
+      },
+      "ai": {
+        "forecast": "Wind and output forecasting",
+        "maintenance": "Predictive maintenance",
+        "monitoring": "Real-time monitoring",
+        "reports": "Reports and analytics"
+      },
+      "topics": {
+        "installation": "Wind turbine installation",
+        "maintenance": "Maintenance and operation",
+        "study": "Feasibility study (wind, site)",
+        "pro": "AI tools for an existing farm",
+        "other": "Other request"
+      },
+      "budgets": {
+        "b1": "Under €50,000",
+        "b2": "€50,000 – €250,000",
+        "b3": "€250,000 – €1M",
+        "b4": "Over €1M",
+        "unsure": "Not sure yet"
+      },
+      "summary": {
+        "topic": "Need",
+        "siteType": "Site type",
+        "terrain": "Terrain",
+        "windData": "Wind data",
+        "turbines": "Planned turbines",
+        "power": "Target power (kW)",
+        "ai": "AI needs"
+      },
+      "success": {
+        "title": "Your wind project has been received",
+        "text": "Thank you {{name}}, your wind and AI project request has been sent. Our engineers are already looking at it.",
+        "n1": "Our engineers study your site and your wind turbine and AI needs.",
+        "n2": "An advisor contacts you to clarify wind conditions, power and budget.",
+        "n3": "You receive a priced proposal tailored to your wind project.",
+        "back": "Back to Wind & AI"
+      }
+    },
+    "sections": {
+      "contact": "Your contact details",
+      "site": "Your site",
+      "project": "Your project",
+      "message": "Your message"
+    },
+    "fields": {
+      "name": "Full name",
+      "email": "Email address",
+      "phone": "Phone (optional)",
+      "company": "Company",
+      "sector": "Business sector",
+      "housing": "Building type",
+      "ownership": "Status",
+      "roofType": "Roof type",
+      "address": "Project address",
+      "addressNew": "Another address",
+      "topic": "Your request",
+      "monthlyBill": "Monthly electricity bill (€)",
+      "consumption": "Annual consumption (kWh)",
+      "budget": "Planned budget",
+      "timeline": "Preferred timing",
+      "message": "Describe your project"
+    },
+    "placeholders": {
+      "name": "e.g. Camille Martin",
+      "phone": "+44 7700 900000",
+      "company": "Company name",
+      "sector": "e.g. retail, industry, offices",
+      "address": "Street, postcode, city",
+      "monthlyBill": "e.g. 120",
+      "consumption": "e.g. 5000",
+      "message": "Building type, goals, constraints, questions…"
+    },
+    "emailHint": "The one linked to your account, it cannot be changed here.",
+    "choose": "Choose…",
+    "addressNew": "Another address…",
+    "consent": "I agree that Suneth may use this information to contact me about my request.",
+    "submit": "Send my request",
+    "sending": "Sending…",
+    "errors": {
+      "name": "Enter your name.",
+      "phone": "Enter a valid phone number.",
+      "housing": "Choose a building type.",
+      "number": "Enter a number (e.g. 120).",
+      "message": "Briefly describe your project (10 characters minimum).",
+      "consent": "Tick this box to send your request.",
+      "send": "Your request could not be sent. Your information has been kept: please try again.",
+      "network": "Connection too slow or unavailable. Your information has been kept: please try again in a moment."
+    },
+    "aside": {
+      "stepsTitle": "What happens next?",
+      "s1": {
+        "title": "You send your request"
+      },
+      "s2": {
+        "title": "An advisor reviews it"
+      },
+      "s3": {
+        "title": "We get back to you"
+      }
+    },
+    "success": {
+      "title": "Your request has been sent",
+      "text": "Thank you, {{name}}. Keep this reference to follow your request.",
+      "refLabel": "Reference",
+      "n1": "An advisor reviews your request.",
+      "n2": "They contact you by email or phone.",
+      "n3": "You receive a proposal tailored to your project.",
+      "viewQuotes": "View my quotes",
+      "home": "Back to home",
+      "profileWarning": "Your request has been sent to the team, but it does not appear in your personal area yet."
+    }
+  },
+  "footer": {
+    "intro": "Start your project today! Get in touch to find out more and let’s move toward your goals together.",
+    "contactUs": "Contact us",
+    "menuAria": "Footer menu",
+    "menuLabel": "Our menu",
+    "brandAria": "Suneth, back to home",
+    "legal": "Legal information",
+    "contacts": "Contact",
+    "socialAria": "Social networks",
+    "newTab": "{{label}} (opens in a new tab)",
+    "browse": "Browse",
+    "browseText": "Solar solutions: homes, businesses & products",
+    "explore": "Explore",
+    "exploreText": "studies, installations & maintenance",
+    "address": "Address"
+  },
+  "cart": {
+    "title": "Your cart",
+    "items_one": "{{count}} item",
+    "items_other": "{{count}} items",
+    "close": "Close cart",
+    "emptyTitle": "Your cart is empty",
+    "emptyOnline": "Add a solar solution to prepare your quote.",
+    "emptyQuote": "Business solutions are quote-based.",
+    "askQuote": "Request a quote",
+    "perUnit": "each",
+    "decrease": "Decrease quantity: {{name}}",
+    "increase": "Increase quantity: {{name}}",
+    "removeAria": "Remove {{name}}",
+    "remove": "Remove",
+    "clear": "Empty cart",
+    "alsoLike": "You may also like",
+    "ourSolutions": "Our solutions",
+    "addAria": "Add {{name}} to cart",
+    "total": "Estimated total",
+    "noteOnline": "Demo prices, installation not included.",
+    "noteQuote": "These items belong to the Individuals offer. To order them, switch back to that profile.",
+    "continue": "Continue shopping",
+    "checkout": "Proceed to checkout",
+    "checkoutLogin": "Log in to order",
+    "orderSaving": "Saving…",
+    "orderError": "Your order could not be saved. Please try again.",
+    "backToIndividuals": "Back to Individuals",
+    "add": "Add",
+    "prevAria": "Previous products",
+    "nextAria": "Next products",
+    "emptyHeading": "Nothing here yet.",
+    "emptySub": "Let’s find your solar solution.",
+    "explore": "Explore our products"
+  },
+  "hero": {
+    "play": "Play video",
+    "pause": "Pause video",
+    "fullscreen": "View video in full screen",
+    "fullscreenTitle": "Full screen",
+    "customers": "customers",
+    "secondary": "Learn how it works",
+    "particuliers": {
+      "card": {
+        "title": "Solar energy at home",
+        "subtitle": "Discover our approach"
+      },
+      "tag": "Solar Energy"
+    },
+    "entreprises": {
+      "card": {
+        "title": "Solar for your business",
+        "subtitle": "Discover our approach"
+      },
+      "tag": "Business Solar"
+    },
+    "sponsors": "Trusted by"
+  },
+  "benefits": {
+    "companiesAria": "Client companies",
+    "particuliers": {
+      "heading": {
+        "label": "WHY CHOOSE SOLAR?",
+        "title": "Better energy, quite simply.",
+        "text": "Practical solutions to move your energy transition forward, at your own pace."
+      }
+    },
+    "entreprises": {
+      "heading": {
+        "label": "SOLAR FOR BUSINESS",
+        "title": "Energy at the service of your business.",
+        "text": "Solutions designed around your buildings, your consumption and your working hours."
+      }
+    }
+  },
+  "about": {
+    "vision": "OUR VISION",
+    "points": {
+      "particuliers": [
+        "A study of your home",
+        "A solution tailored to your needs",
+        "Clear explanations at every step"
+      ],
+      "entreprises": [
+        "A study of your site",
+        "A solution tailored to your business",
+        "Clear communication at every step"
+      ]
+    },
+    "particuliers": {
+      "imageAlt": "Solar panel installation",
+      "imageLabel": "Designed for tomorrow.",
+      "title": "A brighter future starts at home.",
+      "paragraphs": [
+        "At Suneth, we believe a successful energy transition starts with simple, accessible solutions.",
+        "Whether you want to equip your home or explore what solar can do, we are here to guide you."
+      ],
+      "button": "Let’s talk about your project"
+    },
+    "entreprises": {
+      "imageAlt": "Large industrial roof fitted with solar panels",
+      "imageLabel": "Designed for your business.",
+      "title": "Move your business forward with solar.",
+      "paragraphs": [
+        "At Suneth, we believe a professional solar project starts with a good understanding of your business.",
+        "Shop, offices or industrial site: we work with you to study the options suited to your buildings and your consumption."
+      ],
+      "button": "Study my project"
+    }
+  },
+  "products": {
+    "particuliers": {
+      "label": "OUR SOLUTIONS",
+      "title": "A different energy for every project.",
+      "text": "Discover a selection to start your solar project.",
+      "link": "View all products"
+    },
+    "entreprises": {
+      "label": "PROFESSIONAL SOLUTIONS",
+      "title": "Systems for every site.",
+      "text": "Shops, offices or industrial sites: request a quote tailored to your project.",
+      "link": "View all products"
+    },
+    "from": "From",
+    "rate": "Price",
+    "onQuote": "On quote",
+    "askQuote": "Request a quote",
+    "quoteAria": "Request a quote: {{name}}"
+  },
+  "shop": {
+    "pageTitle": "Our products",
+    "filterBy": "Filter by",
+    "resetAll": "Reset all",
+    "filtersButton": "Filters",
+    "category": "Category",
+    "allCategories": "All products",
+    "categories": {
+      "panels": "Solar panels",
+      "inverters": "Inverters and controllers",
+      "storage": "Storage",
+      "kits": "Kits and solutions",
+      "accessories": "Accessories"
+    },
+    "priceRange": "Price range",
+    "range": "Range",
+    "ranges": {
+      "essential": "Essential",
+      "performance": "Performance",
+      "premium": "Premium"
+    },
+    "usage": "Usage",
+    "usages": {
+      "home": "Home",
+      "offgrid": "Off-grid",
+      "retail": "Shops and offices",
+      "industry": "Industrial sites"
+    },
+    "available": "Available products",
+    "count_one": "{{count}} product available",
+    "count_other": "{{count}} products available",
+    "sortBy": "Sort by",
+    "sort": {
+      "popularity": "Popularity",
+      "priceAsc": "Price: low to high",
+      "priceDesc": "Price: high to low",
+      "rating": "Top rated"
+    },
+    "viewGrid": "Grid view",
+    "viewList": "List view",
+    "stats": {
+      "products": "Products",
+      "rating": "Average rating",
+      "customers": "Happy customers"
+    },
+    "hero": {
+      "particuliers": {
+        "eyebrow": "SOLAR SOLUTIONS",
+        "l1": "POWER",
+        "l2": "WITHOUT",
+        "l3": "LIMITS",
+        "sub": "Pro quality • Fair prices • Fast delivery",
+        "script": "Solar for a better tomorrow",
+        "button": "Shop now"
+      },
+      "entreprises": {
+        "eyebrow": "PROFESSIONAL SOLUTIONS",
+        "l1": "ENERGY",
+        "l2": "WITHOUT",
+        "l3": "LIMITS",
+        "sub": "Tailored studies • Dedicated follow-up • Planned installation",
+        "script": "Solar at the service of your business",
+        "button": "See solutions"
+      }
+    },
+    "slide": "Slide {{number}}",
+    "badges": {
+      "best": "BEST SELLER",
+      "new": "NEW",
+      "off": "{{percent}}% OFF"
+    },
+    "reviews": "{{count}} reviews",
+    "reviewsFull": "({{count}} reviews)",
+    "specs": {
+      "power": "Power",
+      "capacity": "Capacity",
+      "compat": "Compatibility",
+      "current": "Current",
+      "length": "Length",
+      "weight": "Weight",
+      "area": "Area",
+      "support": "Monitoring",
+      "warranty": "Warranty"
+    },
+    "years": "{{count}} years",
+    "inStock": "In stock",
+    "delivery": "Free delivery over €500",
+    "deliveryQuote": "Free study and quote",
+    "onQuote": "On quote",
+    "addToCart": "Add to cart",
+    "askQuote": "Request a quote",
+    "added": "Added ✓",
+    "empty": "No product matches your filters.",
+    "emptyReset": "Reset filters",
+    "close": "Close details",
+    "favoriteAdd": "Add to favourites",
+    "favoriteRemove": "Remove from favourites",
+    "quantity": "Quantity",
+    "less": "Decrease",
+    "more": "Increase",
+    "choose": "View {{name}}",
+    "detailAria": "Product details",
+    "filtersAria": "Filters",
+    "productsAria": "Product list",
+    "showMore": "Show more",
+    "showLess": "Show less",
+    "viewDetails": "View details",
+    "detail": {
+      "crumbsAria": "Breadcrumb",
+      "home": "Home",
+      "shop": "Products",
+      "view": "View {{number}}",
+      "vat": "Price incl. VAT",
+      "keySpecs": "Key features",
+      "deliveryTitle": "Delivery",
+      "warrantyTitle": "Warranty",
+      "warrantyText": "{{years}} warranty included.",
+      "specsTitle": "Technical specifications",
+      "related": "Related products",
+      "notFoundTitle": "Product not found",
+      "notFoundText": "This product does not exist or is no longer available.",
+      "back": "Back to products",
+      "businessOnly": "Business products are reserved for business accounts. With your individual account, find our online products in Individuals mode."
+    },
+    "items": {
+      "1": {
+        "desc": "400 W monocrystalline panel to get started: compact, reliable and easy to install."
+      },
+      "2": {
+        "desc": "High-efficiency 450 W panel for homes: more output from the same roof area."
+      },
+      "3": {
+        "desc": "Complete kit for more independence: panels, battery and inverter ready to install."
+      },
+      "4": {
+        "desc": "5 kW hybrid inverter: it manages production, storage and the grid, with built-in monitoring."
+      },
+      "5": {
+        "name": "5 kWh lithium battery",
+        "tag": "To store your production",
+        "desc": "Store your panels’ surplus and use it in the evening. Lithium iron phosphate battery, durable and silent."
+      },
+      "6": {
+        "name": "Plug-and-play balcony kit",
+        "tag": "For apartments",
+        "desc": "Two panels and a micro-inverter: plug into a socket and start producing, no works needed."
+      },
+      "7": {
+        "name": "7 kW charging station",
+        "tag": "For your electric vehicle",
+        "desc": "Charge your car at home, ideally with your own solar production. Cable included, wall-mounted."
+      },
+      "8": {
+        "name": "Aluminium roof mount",
+        "tag": "For 4 panels",
+        "desc": "Aluminium rails and fixings to mount 4 panels on a tiled roof, resistant to wind and rain."
+      },
+      "9": {
+        "name": "60 A MPPT charge controller",
+        "tag": "For off-grid sites",
+        "desc": "Optimises battery charging from your panels. Built-in display and overload protection."
+      },
+      "10": {
+        "name": "200 W flexible panel",
+        "tag": "For campervans and boats",
+        "desc": "Light and flexible, it can be glued or fixed onto slightly curved surfaces."
+      },
+      "11": {
+        "name": "1 kWh portable power station",
+        "tag": "To take anywhere",
+        "desc": "Portable battery with 230 V and USB outlets, rechargeable by the sun, for worksites, camping or backup."
+      },
+      "12": {
+        "name": "10 m solar cable",
+        "tag": "To connect your panels",
+        "desc": "6 mm² double-insulated cable, UV resistant, with ready-to-use connectors."
+      },
+      "101": {
+        "desc": "Solar roof for shops and offices: study, installation and monitoring suited to your building."
+      },
+      "102": {
+        "desc": "Plant for industrial sites: high capacity, grid connection study and a schedule fitted to your production."
+      },
+      "103": {
+        "desc": "System with storage to shift your production to your consumption hours."
+      },
+      "104": {
+        "desc": "Professional inverter for large installations, with monitoring and grid protections."
+      },
+      "105": {
+        "name": "Monitoring and tracking",
+        "tag": "To follow your production",
+        "desc": "Online dashboard: production, consumption and alerts for your installation in real time."
+      },
+      "106": {
+        "name": "Solar carport",
+        "tag": "For car parks and sites",
+        "desc": "A structure that covers your parking spaces while producing electricity. Charging points optional."
+      },
+      "107": {
+        "name": "20 kW string inverter",
+        "tag": "For commercial roofs",
+        "desc": "High-efficiency three-phase inverter with built-in production monitoring and grid protections."
+      },
+      "108": {
+        "name": "200 kWh industrial battery",
+        "tag": "To smooth your peaks",
+        "desc": "Modular storage to reduce consumption peaks and secure your site’s power supply."
+      }
+    }
+  },
+  "orderPage": {
+    "title": "Order saved",
+    "text": "Thank you {{name}}. Your order has been recorded.",
+    "refLabel": "Reference",
+    "dateLabel": "Date",
+    "total": "Total",
+    "nextTitle": "What happens next?",
+    "n1": "Your order appears in your area, under Orders.",
+    "n2": "Our team reviews it and contacts you about the next steps (payment and delivery).",
+    "n3": "You can follow its status or cancel it from your profile.",
+    "viewOrders": "View my orders",
+    "continue": "Continue shopping",
+    "notFoundTitle": "Order not found",
+    "notFoundText": "This order does not exist or is no longer in your area.",
+    "deliveryMode": "Delivery",
+    "deliveryAddress": "Address",
+    "deliveryFee": "Delivery fee",
+    "paymentLabel": "Payment",
+    "payNote": {
+      "transfer": "You will receive our bank details by email: the order is prepared once the transfer is received.",
+      "cod": "Payment is made when you receive your order.",
+      "card": "You paid by card (demo: nothing was actually charged)."
+    }
+  },
+  "contact": {
+    "particuliers": {
+      "title": "A question about solar?",
+      "text": "Write to us: we reply quickly.",
+      "emailLabel": "Your email address",
+      "emailPlaceholder": "you@example.com",
+      "projectLabel": "Your message",
+      "projectPlaceholder": "Your question..."
+    },
+    "entreprises": {
+      "title": "A question about your project?",
+      "text": "Write to us: we reply quickly.",
+      "emailLabel": "Your business email",
+      "emailPlaceholder": "you@company.com",
+      "projectLabel": "Your message",
+      "projectPlaceholder": "Your question..."
+    },
+    "eyebrow": "SHALL WE TALK?",
+    "nameLabel": "Your name",
+    "namePlaceholder": "e.g. Camille Martin",
+    "button": "Send message",
+    "note": "Your message is sent to our team. We reply quickly.",
+    "sending": "Sending…",
+    "sent": "Thank you! Your message has been sent. We will reply shortly.",
+    "error": "Your message could not be sent. Please try again in a moment.",
+    "quoteText": "Have a solar project in mind?",
+    "quoteLink": "Request a quote"
+  },
+  "servicesPage": {
+    "particuliers": {
+      "eyebrow": "Suneth Energy · Our services",
+      "title": "Solar energy, from the idea to",
+      "highlight": "maintenance.",
+      "text": "Installation, maintenance, studies and professional solutions: find out how we can support your project.",
+      "button": "Request a quote",
+      "ctaTitle": "Have a solar project in mind?",
+      "ctaText": "Describe your needs to us and we’ll prepare your quote."
+    },
+    "entreprises": {
+      "eyebrow": "Suneth Energy · Business services",
+      "title": "Solar energy serving",
+      "highlight": "your business.",
+      "text": "Studies, installation and maintenance: discover our services for shops, offices and industrial sites.",
+      "button": "Study my project",
+      "ctaTitle": "A project for your company?",
+      "ctaText": "Describe your site and needs and we’ll prepare your quote.",
+      "sectors": {
+        "commerces": {
+          "label": "Shops",
+          "title": "Stores and retail spaces",
+          "text": "Lighting, air conditioning, refrigeration: part of your needs occur during the day, when the panels produce.",
+          "points": [
+            "Roof or car park to assess",
+            "Consumption during opening hours",
+            "Works planned around customer access"
+          ]
+        },
+        "bureaux": {
+          "label": "Offices",
+          "title": "Buildings and workspaces",
+          "text": "IT, lighting and thermal comfort: the study starts from how your buildings are used.",
+          "points": [
+            "Analysis of weekday consumption",
+            "Available roof area",
+            "Explanations for your teams"
+          ]
+        },
+        "industrie": {
+          "label": "Industry",
+          "title": "Workshops, warehouses and factories",
+          "text": "Large roofs and high demand: capacity is sized according to your production and working hours.",
+          "points": [
+            "Roof structure to be checked",
+            "Electrical connection study",
+            "Schedule adapted to production"
+          ]
+        }
+      },
+      "checklist": [
+        "Your electricity bills for the last 12 months",
+        "The address and type of building",
+        "The roof or car park area",
+        "Your operating hours"
+      ]
+    },
+    "ui": {
+      "detailAria": "Service details",
+      "seeServices": "View services",
+      "ourServices": "Our services",
+      "ourServicesTitle": "Complete support for your site",
+      "yourSector": "Your sector",
+      "sectorTitle": "A study tailored to your activity",
+      "sectorAria": "Business sector",
+      "approach": "Our approach",
+      "stepsTitle": "Your project, step by step",
+      "prepare": "What to prepare for your quote",
+      "figureServices": "services for your site",
+      "figureSectors": "business sectors",
+      "figureSteps": "follow-up steps"
+    }
+  },
+  "faq": {
+    "title": "Frequently asked questions"
+  },
+  "data": {
+    "products": {
+      "1": {
+        "name": "Essential solar panel",
+        "category": "For small projects"
+      },
+      "2": {
+        "name": "Performance solar panel",
+        "category": "For homes"
+      },
+      "3": {
+        "name": "Autonomy solar kit",
+        "category": "To go further"
+      },
+      "4": {
+        "name": "Hybrid solar inverter",
+        "category": "For a smart installation"
+      }
+    },
+    "services": {
+      "0": {
+        "title": "Cleaner energy",
+        "text": "Produce part of your electricity from a natural, renewable resource: the sun. You reduce your reliance on the grid, keep a better grip on your bills and take real, everyday action for the environment."
+      },
+      "1": {
+        "title": "A tailored solution",
+        "text": "Find the equipment that truly fits your home and your project: roof type, orientation, consumption and budget. We compare the options with you to choose the most coherent solution, without oversizing or promising the impossible."
+      },
+      "2": {
+        "title": "Human support",
+        "text": "From discovery to installation, we help you move forward with peace of mind. An attentive contact answers your questions, explains each step in plain terms and stays available after installation to follow your project."
+      }
+    },
+    "benefitDetails": {
+      "0": {
+        "tag": "Sustainable energy",
+        "imageAlt": "Field of photovoltaic panels under a clear sky",
+        "percentTitle": "Solar coverage",
+        "percentLabel": "of daytime needs covered by solar",
+        "extraTitle": "Renewable energy",
+        "extraText": "The sun provides endless energy, with no emissions while it produces."
+      },
+      "1": {
+        "tag": "Tailor-made",
+        "imageAlt": "Modern house fitted with solar panels",
+        "percentTitle": "Personalised study",
+        "percentLabel": "of projects assessed case by case",
+        "extraTitle": "Made to measure",
+        "extraText": "Orientation, shade and consumption guide the choice of each installation."
+      },
+      "2": {
+        "tag": "Close support",
+        "imageAlt": "Professionals discussing a solar project",
+        "percentTitle": "Customer satisfaction",
+        "percentLabel": "of customers satisfied with our support",
+        "extraTitle": "Ongoing support",
+        "extraText": "We stay available after commissioning to answer your questions."
+      }
+    },
+    "trust": {
+      "label": "References",
+      "title": "They trusted us",
+      "text": "Individuals and professionals are moving with us towards more sustainable energy.",
+      "stats": {
+        "0": {
+          "label": "companies supported"
+        },
+        "1": {
+          "label": "people trusted us"
+        },
+        "2": {
+          "label": "installations completed"
+        },
+        "3": {
+          "label": "satisfied customers"
+        },
+        "4": {
+          "label": "years of experience"
+        }
+      },
+      "companies": {
+        "0": {
+          "sector": "Manufacturing industry"
+        },
+        "1": {
+          "sector": "Mechanical industry"
+        },
+        "2": {
+          "sector": "Aerospace and defence industry"
+        },
+        "3": {
+          "sector": "Retail and logistics"
+        }
+      }
+    },
+    "audienceContent": {
+      "particuliers": {
+        "navCta": "Request a quote",
+        "mailSubject": "Solar quote request - Individual"
+      },
+      "entreprises": {
+        "navCta": "Business quote",
+        "mailSubject": "Solar quote request - Business"
+      }
+    },
+    "productsEntreprises": {
+      "101": {
+        "name": "Commercial solar roof",
+        "category": "For shops and offices"
+      },
+      "102": {
+        "name": "Industrial solar plant",
+        "category": "For industrial sites"
+      },
+      "103": {
+        "name": "Solar system with storage",
+        "category": "To support your business"
+      },
+      "104": {
+        "name": "Professional solar inverter",
+        "category": "For large installations"
+      }
+    },
+    "servicesEntreprises": {
+      "0": {
+        "title": "A more sustainable business",
+        "text": "Produce part of your site’s electricity and strengthen your company’s environmental approach."
+      },
+      "1": {
+        "title": "A solution for your site",
+        "text": "Roof, consumption, working hours: the installation is designed around the needs of your buildings."
+      },
+      "2": {
+        "title": "Professional follow-up",
+        "text": "From the study to commissioning, you move forward with support suited to your organisation."
+      }
+    },
+    "benefitDetailsEntreprises": {
+      "0": {
+        "tag": "Sustainable performance",
+        "imageAlt": "Large solar panel installation on a commercial roof",
+        "percentTitle": "Self-consumption",
+        "percentLabel": "of the site’s consumption covered by solar",
+        "extraTitle": "Self-consumption",
+        "extraText": "The electricity produced first supplies your site, during the hours you use it."
+      },
+      "1": {
+        "tag": "Site study",
+        "imageAlt": "Technician inspecting a photovoltaic installation",
+        "percentTitle": "Dedicated study",
+        "percentLabel": "of sites analysed before any proposal",
+        "extraTitle": "Site study",
+        "extraText": "Roof, car park, grid connection and working hours are analysed before any proposal."
+      },
+      "2": {
+        "tag": "Partnership",
+        "imageAlt": "Professional team working together on a project",
+        "percentTitle": "Satisfaction",
+        "percentLabel": "of companies satisfied with our follow-up",
+        "extraTitle": "Partnership",
+        "extraText": "A dedicated contact follows your project from study to commissioning."
+      }
+    },
+    "trustEntreprises": {
+      "title": "Businesses are moving forward with us",
+      "text": "Shops, offices and industrial sites: projects designed for every activity."
+    },
+    "audiences": {
+      "particuliers": {
+        "label": "Individuals",
+        "heading": {
+          "0": "Clean, sustainable",
+          "1": "energy for",
+          "2": "your future"
+        },
+        "ctaLabel": "Start my transition",
+        "text": "Solar solutions designed for your home: produce part of your electricity and move towards more sustainable energy, at your own pace."
+      },
+      "entreprises": {
+        "label": "Businesses",
+        "heading": {
+          "0": "Solar energy",
+          "1": "serving your",
+          "2": "business"
+        },
+        "ctaLabel": "Study my project",
+        "text": "Solar solutions designed for your activity: produce part of your electricity and commit your company to a more sustainable approach."
+      }
+    },
+    "faqContent": {
+      "particuliers": {
+        "imageAlt": "House fitted with solar panels",
+        "questions": {
+          "0": {
+            "question": "What is Suneth?",
+            "answer": "Suneth offers solar solutions and supports you with your project, from your first question to choosing your installation."
+          },
+          "1": {
+            "question": "What are the benefits of solar energy?",
+            "answer": "It lets you produce part of your electricity from a renewable source. Possible savings depend on your consumption, your roof and the amount of sunshine."
+          },
+          "2": {
+            "question": "Can I install solar panels on my house?",
+            "answer": "It depends on the condition of the roof, its orientation, shade and local rules, among other things. A study of your home lets you check."
+          },
+          "3": {
+            "question": "How long does an installation take?",
+            "answer": "The duration depends on the size of the project and the type of roof. A schedule can be drawn up after the study, taking the necessary procedures into account."
+          },
+          "4": {
+            "question": "Is there a warranty?",
+            "answer": "Warranties depend on the equipment and the service. Their duration and conditions must be stated in your quote."
+          }
+        }
+      },
+      "entreprises": {
+        "imageAlt": "Commercial buildings with solar panels on the roof",
+        "questions": {
+          "0": {
+            "question": "What does Suneth offer to businesses?",
+            "answer": "Suneth offers solar solutions for professionals and supports you in preparing your project."
+          },
+          "1": {
+            "question": "Why choose solar for my business?",
+            "answer": "Solar lets you produce part of your electricity on site. The benefit depends on your consumption hours and the available surface, among other things."
+          },
+          "2": {
+            "question": "Which sites can host an installation?",
+            "answer": "A roof, a car park or a plot of land can be assessed. Feasibility depends on the structure, shade, grid connection and local rules."
+          },
+          "3": {
+            "question": "How long does a project take?",
+            "answer": "The duration depends on the capacity, the site and the permits required. A schedule can be proposed after the study."
+          },
+          "4": {
+            "question": "What are the warranties?",
+            "answer": "Warranties depend on the equipment and the service. Their duration and conditions must be stated in your offer."
+          }
+        }
+      }
+    },
+    "legalLinks": {
+      "0": {
+        "label": "Terms and conditions"
+      },
+      "1": {
+        "label": "Cookie policy"
+      },
+      "2": {
+        "label": "Privacy policy"
+      }
+    },
+    "serviceDetails": {
+      "installation": {
+        "shortTitle": "Installation",
+        "title": "Solar installation",
+        "text": "Installation of solar panels for homes and buildings, with a solution suited to your roof and your needs.",
+        "points": {
+          "0": "Homes and buildings",
+          "1": "Equipment chosen to suit the project",
+          "2": "Installation and commissioning",
+          "3": "Guidance on how to use it"
+        }
+      },
+      "maintenance": {
+        "shortTitle": "Maintenance",
+        "title": "Maintenance",
+        "text": "Servicing, diagnosis and repair to keep your solar installation in good working order.",
+        "points": {
+          "0": "Panel cleaning and servicing",
+          "1": "Installation diagnosis",
+          "2": "Fault finding",
+          "3": "Repair or replacement"
+        }
+      },
+      "etudes": {
+        "shortTitle": "Studies",
+        "title": "Energy studies",
+        "text": "Analysis of your energy needs to help you choose an installation consistent with your consumption.",
+        "points": {
+          "0": "Consumption analysis",
+          "1": "Site study",
+          "2": "Estimate of needs",
+          "3": "Tailored recommendations"
+        }
+      },
+      "pro": {
+        "shortTitle": "Professionals",
+        "title": "Professional solutions",
+        "text": "Solar systems designed for companies, shops and industry.",
+        "points": {
+          "0": "Companies",
+          "1": "Shops",
+          "2": "Industrial sites",
+          "3": "Solution suited to the activity"
+        }
+      }
+    },
+    "serviceDetailsEntreprises": {
+      "etudes": {
+        "shortTitle": "Audit",
+        "title": "Energy audit of your site",
+        "text": "Analysis of your site’s consumption and working hours to prepare a coherent solar project.",
+        "points": {
+          "0": "Analysis of bills and consumption",
+          "1": "Study of roofs, car parks or land",
+          "2": "Estimate of possible self-consumption",
+          "3": "Recommendations for your activity"
+        }
+      },
+      "installation": {
+        "shortTitle": "Installation",
+        "title": "Installation on commercial buildings",
+        "text": "Installations designed for shops, offices and industrial sites, according to the structure and use of each building.",
+        "points": {
+          "0": "Roofs of shops, offices and workshops",
+          "1": "Equipment chosen to suit the site",
+          "2": "Works organised with your teams",
+          "3": "Commissioning and explanations"
+        }
+      },
+      "maintenance": {
+        "shortTitle": "Maintenance",
+        "title": "Maintenance of your solar fleet",
+        "text": "Servicing and diagnosis of your installation to spot anomalies and prepare the necessary work.",
+        "points": {
+          "0": "Equipment checks",
+          "1": "Production monitoring",
+          "2": "Diagnosis of anomalies",
+          "3": "Interventions scheduled around your activity"
+        }
+      },
+      "pro": {
+        "shortTitle": "Storage",
+        "title": "Energy storage and management",
+        "text": "Study of a storage solution to make better use of the electricity produced, when your site’s profile allows it.",
+        "points": {
+          "0": "Analysis of consumption hours",
+          "1": "Study of the value of a battery",
+          "2": "Sizing according to the project",
+          "3": "Monitoring of energy flows"
+        }
+      }
+    },
+    "serviceSteps": {
+      "0": {
+        "title": "Discussion",
+        "text": "You tell us about your project and your needs."
+      },
+      "1": {
+        "title": "Study",
+        "text": "We analyse your consumption and your site."
+      },
+      "2": {
+        "title": "Proposal",
+        "text": "You receive a solution and a quote."
+      },
+      "3": {
+        "title": "Delivery",
+        "text": "We organise the works and the follow-up."
+      }
+    },
+    "serviceStepsEntreprises": {
+      "0": {
+        "title": "First meeting",
+        "text": "You present your business, your buildings and your goals."
+      },
+      "1": {
+        "title": "Site study",
+        "text": "We analyse consumption, the roof and the grid connection."
+      },
+      "2": {
+        "title": "Detailed offer",
+        "text": "You receive a technical proposal and a quote."
+      },
+      "3": {
+        "title": "Planned works",
+        "text": "The work is organised around your business activity."
+      },
+      "4": {
+        "title": "Commissioning and follow-up",
+        "text": "Checks, explanations for your teams, then maintenance."
+      }
+    },
+    "servicesPageData": {
+      "particuliers": {
+        "listButton": "View services",
+        "stepsLabel": "Our approach",
+        "stepsTitle": "Your project in 4 steps"
+      },
+      "entreprises": {
+        "listButton": "Discover our business offers",
+        "stepsLabel": "Our method",
+        "stepsTitle": "Your company’s project in 5 steps"
+      }
+    },
+    "contact": {
+      "address": "12 Avenue des Énergies, 69680 Chassieu, France",
+      "phone": "+33 4 72 00 11 22"
+    },
+    "knowledge": {
+      "news": "News",
+      "readAria": "Read the article: {{title}}",
+      "particuliers": {
+        "title": "Smarter Energy Starts with Knowledge",
+        "text": "We make switching to solar energy easy and stress-free; our proven process ensures efficiency and transparency."
+      },
+      "entreprises": {
+        "title": "Informed Energy Decisions for Your Business",
+        "text": "Payback, storage, self-consumption: the key insights to steer your company’s solar transition."
+      },
+      "button": "Explore Our Blog",
+      "articles": {
+        "maintenance": "Solar Panel Maintenance: What You Need to Know",
+        "bills": "How Solar Energy Can Reduce Your Electricity Bills",
+        "worth": "Is Solar Energy Worth It for Your Home?",
+        "roof": "Making a Rooftop Solar Installation Pay Off for Your Business",
+        "storage": "Battery Storage: Smoothing Out Your Consumption and Peaks",
+        "selfuse": "Self-Consumption: Producing What Your Site Uses"
+      }
+    },
+    "authVisual": {
+      "login": {
+        "title": "Your solar energy is waiting!",
+        "text": "Log in to follow your orders, quotes and profile. For your home or your business, pick up right where you left off.",
+        "tagline": "Your solar journey starts here."
+      },
+      "signup": {
+        "title": "Go solar, step by step!",
+        "text": "Create your account to request a quote, order your products and follow your project in one place.",
+        "tagline": "Your solar journey starts here."
+      }
+    }
+  },
+  "checkout": {
+    "title": "Order details",
+    "stepsLabel": "Order steps",
+    "step1": "Cart",
+    "step2": "Details",
+    "step3": "Payment",
+    "contactTitle": "Your contact details",
+    "name": "Full name",
+    "phone": "Phone",
+    "email": "Email",
+    "modeTitle": "Delivery method",
+    "addressTitle": "Delivery address",
+    "pickupTitle": "Pickup",
+    "pickupText": "No address needed: we will email you the pickup place and opening hours.",
+    "newAddress": "Use another address",
+    "saveAddress": "Save this address to my profile",
+    "modes": {
+      "standard": {
+        "name": "Standard delivery",
+        "delay": "3 to 5 working days"
+      },
+      "express": {
+        "name": "Express delivery",
+        "delay": "24 to 48 h"
+      },
+      "pickup": {
+        "name": "Pickup in store",
+        "delay": "Ready within 48 h"
+      }
+    },
+    "freeFrom": "free from {{amount}}",
+    "free": "Free",
+    "summaryTitle": "Your order",
+    "subtotal": "Subtotal",
+    "delivery": "Delivery",
+    "total": "Total",
+    "submit": "Continue to payment",
+    "back": "Continue shopping",
+    "emptyTitle": "Your cart is empty",
+    "emptyText": "Add a product to place an order.",
+    "emptyButton": "View products",
+    "quoteText": "Business solutions are ordered by quote.",
+    "quoteButton": "Request a quote",
+    "step4": "Confirmation"
+  },
+  "payment": {
+    "title": "Payment",
+    "methodTitle": "Payment method",
+    "recapTitle": "Your details",
+    "edit": "Edit my details",
+    "back": "Back to details",
+    "submit": "Place order",
+    "secureNote": "Nothing is charged online: the order is placed, then paid with the method you chose.",
+    "methods": {
+      "card": {
+        "name": "Credit or debit card",
+        "text": "Immediate payment by card."
+      },
+      "transfer": {
+        "name": "Bank transfer",
+        "text": "You will receive our bank details by email. The order is prepared once the transfer is received."
+      },
+      "cod": {
+        "name": "Pay on delivery",
+        "namePickup": "Pay at pickup",
+        "text": "You pay when you receive your order."
+      }
+    },
+    "card": {
+      "demoNote": "Demo mode: no real payment is made and no card data is sent or stored. Do not enter your real card.",
+      "holder": "Name on card",
+      "number": "Card number",
+      "expiry": "Expiration date",
+      "cvc": "Security code",
+      "errors": {
+        "holder": "Enter the name on the card.",
+        "number": "Invalid card number.",
+        "expiry": "Invalid or expired date.",
+        "cvc": "Invalid code."
+      },
+      "brands": {
+        "visa": "Visa",
+        "mastercard": "Mastercard",
+        "amex": "Amex"
+      },
+      "declined": "Payment declined (test card). Try another card.",
+      "testHint": "To test: 4242 4242 4242 4242, a future date and a 3-digit code. Card 4000 0000 0000 0002 simulates a decline.",
+      "processing": "Processing payment…",
+      "pay": "Pay {{amount}}"
+    }
+  },
+  "blog": {
+    "readArticle": "Read article",
+    "readAll": "View all articles",
+    "by": "by {{name}}",
+    "author": "the Suneth team",
+    "readTime_one": "{{count}} min read",
+    "readTime_other": "{{count}} min read",
+    "hero": {
+      "label": "Featured articles"
+    },
+    "categories": {
+      "maintenance": "Maintenance",
+      "savings": "Savings",
+      "business": "Business",
+      "storage": "Storage"
+    },
+    "popular": {
+      "title": "Our most popular articles",
+      "text": "News, tips and insights to run your solar energy with less fuss."
+    },
+    "tips": {
+      "title": "Useful tips for <accent>your energy</accent>",
+      "prev": "Previous",
+      "next": "Next",
+      "discover": "Discover",
+      "items": {
+        "guides": {
+          "title": "Practical guides",
+          "text": "Everything you need to know before going solar."
+        },
+        "installation": {
+          "title": "Installation",
+          "text": "Steps, timelines and good habits for a smooth project."
+        },
+        "savings": {
+          "title": "Savings",
+          "text": "Understand your bills and estimate what solar saves you."
+        },
+        "storage": {
+          "title": "Storage",
+          "text": "Batteries: what they are for and when they pay off."
+        },
+        "rules": {
+          "title": "Paperwork",
+          "text": "Incentives, filings and obligations: the formalities explained."
+        }
+      }
+    },
+    "more": {
+      "title": "All our articles",
+      "text": "The latest news and advice on your way to solar energy."
+    },
+    "newsletter": {
+      "title": "Subscribe for <accent>updates</accent> via newsletter",
+      "placeholder": "Your email address",
+      "subscribe": "Subscribe",
+      "thanks": "Thank you! Your subscription is confirmed.",
+      "invalid": "Please enter a valid email address."
+    },
+    "articles": {
+      "maintenance": {
+        "desc": "Cleaning, checks and production monitoring: the simple habits that keep your panels efficient for years."
+      },
+      "bills": {
+        "desc": "Self-consumption, tariffs and production hours: how solar concretely lowers your electricity bill."
+      },
+      "worth": {
+        "desc": "Orientation, consumption, incentives: the criteria that tell you whether an installation will pay off at your home."
+      },
+      "roof": {
+        "desc": "Available surface, consumption profile and financing: how to assess your roof’s solar potential."
+      },
+      "storage": {
+        "desc": "Smoothing consumption peaks and securing your supply: what a battery really brings."
+      },
+      "selfuse": {
+        "desc": "Producing what your site consumes: principles, sizing and expected gains."
+      }
+    }
+  },
+  "notFound": {
+    "code": "404",
+    "title": "Oops! This page wandered off",
+    "text": "Don’t worry, we’ll guide you back to the light.",
+    "home": "Back to home",
+    "products": "View our products",
+    "art": "Illustration: a closed solar house"
+  },
+  "terms": {
+    "eyebrow": "SUNETH ENERGY · LEGAL",
+    "title": "Terms & Conditions",
+    "subtitle": "General terms of use and sale",
+    "updated": "Last updated: {{date}}",
+    "tocTitle": "Contents",
+    "tocAria": "Terms and conditions contents",
+    "contactCta": "Write to us from the site",
+    "sections": {
+      "intro": {
+        "title": "Introduction",
+        "summary": "About the site and acceptance of the terms.",
+        "body": [
+          "The Suneth Energy website (“Suneth”) presents and sells solar solutions: panels, inverters, kits and storage, as well as study, installation and maintenance services.",
+          "These general terms of use and sale govern access to the site and any order placed on it. By browsing the site, creating an account or placing an order, you confirm that you have read and accepted them.",
+          "Suneth may change these terms at any time. The version that applies to an order is the one in force on the date of that order. The date of the last update appears at the top of this page."
+        ]
+      },
+      "use": {
+        "title": "Use of the site",
+        "summary": "Access rules and user obligations.",
+        "body": [
+          "The site is free to access for anyone with an Internet connection. Connection costs remain your responsibility.",
+          "An account is required to order or request a quote. You agree to provide accurate information, keep it up to date and keep your password confidential. Any action made from your account is presumed to be yours.",
+          "You must not use the site unlawfully, disrupt its operation, try to access data that does not concern you or extract its content by automated means.",
+          "Suneth may suspend access to the site for maintenance or if these terms are breached."
+        ]
+      },
+      "products": {
+        "title": "Products and services",
+        "summary": "Features, availability and descriptions of solar products.",
+        "body": [
+          "Products are presented with great care (photos, power ratings, features). Images are not contractual: slight differences may exist.",
+          "Products are offered while stocks last. If a product becomes unavailable after your order, Suneth will tell you and offer a new lead time, an equivalent product or a cancellation with refund.",
+          "Solutions for businesses, as well as studies, installation and maintenance, are provided by quote. Stated performance and savings are indicative: they depend on orientation, sunshine, shade and your consumption."
+        ]
+      },
+      "orders": {
+        "title": "Orders",
+        "summary": "Ordering process, confirmation and cancellation.",
+        "body": [
+          "To order, you add products to your cart, enter your contact details and delivery method, choose a payment method, then confirm. A summary is shown before you confirm.",
+          "Confirming the order means you accept these terms. A confirmation with a reference appears on screen and the order shows up in your area, under Orders.",
+          "Our team then reviews the order and contacts you about the next steps. You can cancel an order from your profile as long as it has not been processed.",
+          "Suneth may refuse or cancel an order in the event of an ongoing dispute, suspected fraud or an obvious pricing error, and will let you know."
+        ]
+      },
+      "prices": {
+        "title": "Prices and payment",
+        "summary": "Prices, taxes, payment methods and invoicing.",
+        "body": [
+          "Prices are shown in euros, including all taxes, excluding delivery and installation unless stated otherwise. Delivery costs are shown before you confirm the order.",
+          "Prices may change at any time, but the price that applies is the one displayed when you place the order.",
+          "Payment is made with the method you choose: bank card, bank transfer, or payment on delivery or pickup. For a transfer, the order is prepared once the funds are received. Suneth never keeps your full card number.",
+          "An invoice is issued for every order."
+        ]
+      },
+      "delivery": {
+        "title": "Delivery",
+        "summary": "Areas, lead times, costs and delivery arrangements.",
+        "body": [
+          "Suneth delivers to the areas offered at checkout. Three methods are available: standard delivery (3 to 5 working days), express delivery (24 to 48 h) and pickup in store (ready within 48 h).",
+          "Lead times are indicative and start from order confirmation, or from receipt of the transfer. Costs depend on the method chosen and may be waived above a certain amount, shown in the summary.",
+          "On receipt, check the parcel in the presence of the courier. If anything is damaged or missing, note precise reservations on the delivery note and let us know promptly.",
+          "Equipment installation is carried out under a separate quote, with its own schedule."
+        ]
+      },
+      "returns": {
+        "title": "Returns and refunds",
+        "summary": "Return conditions, withdrawal and refunds.",
+        "body": [
+          "If you are a consumer, you have 14 days from receipt of your order to withdraw, without giving a reason. Contact us with your order reference.",
+          "Send the product back in its original packaging, complete and in good condition, within 14 days of your notification. Return costs are at your expense unless stated otherwise.",
+          "We refund the full price, including standard delivery costs, no later than 14 days after receiving your notification, using the same payment method. The refund may be delayed until we receive the product or you provide proof of shipment.",
+          "The right of withdrawal does not apply to made-to-measure products, nor to services fully performed before the end of the period with your agreement. It does not apply to business orders."
+        ]
+      },
+      "warranty": {
+        "title": "Warranties and liability",
+        "summary": "Equipment warranties and Suneth Energy’s responsibilities.",
+        "body": [
+          "Equipment sold to a consumer is covered by the legal guarantee of conformity (2 years from delivery for a new item) and by the guarantee against hidden defects. These apply independently of any commercial warranty.",
+          "Manufacturers may offer commercial warranties (panels, inverters, batteries) whose duration and conditions appear on the product sheet, quote or invoice. They do not cover damage from misuse, non-compliant installation by a third party, lack of maintenance, modification of the equipment or external events (lightning, flooding, etc.).",
+          "Suneth is liable for proven direct damage attributable to it. It is not liable for indirect damage, or for differences from the production or savings given as estimates, unless the law provides otherwise. Nothing in these terms limits the rights the law gives you."
+        ]
+      },
+      "ip": {
+        "title": "Intellectual property",
+        "summary": "Protection of the site’s texts, images, logos and content.",
+        "body": [
+          "The site’s texts, images, videos, logos, graphics, structure and code belong to Suneth or its partners and are protected by intellectual property law.",
+          "Any reproduction, representation or reuse, in whole or in part, without prior written permission is prohibited. Third-party brands and logos shown on the site belong to their respective owners.",
+          "You may browse the site and print pages for strictly personal use."
+        ]
+      },
+      "data": {
+        "title": "Personal data",
+        "summary": "Protection and use of customer information.",
+        "body": [
+          "Suneth collects the data needed to manage your account, orders and quote requests: identity, contact details, delivery addresses and information about your project.",
+          "This data is used to process your orders, answer your requests, provide follow-up and, with your consent, send you information. It is entrusted to technical providers (hosting, authentication) and is not sold.",
+          "Under the GDPR, you have the right of access, rectification, erasure, restriction, objection and portability. You can manage part of your data from your profile or write to us using the details in the Contact section.",
+          "For more details, see our privacy policy and our cookie policy."
+        ]
+      },
+      "law": {
+        "title": "Governing law and disputes",
+        "summary": "Applicable law and dispute resolution.",
+        "body": [
+          "These terms are governed by French law. If a problem arises, please contact Suneth first so we can look for an amicable solution.",
+          "If you are a consumer, you can use a consumer mediator free of charge and you keep the protective provisions of the country where you live. Failing agreement, the competent courts are those designated by law.",
+          "If a clause is held to be invalid, the others remain in force."
+        ]
+      },
+      "contact": {
+        "title": "Contact",
+        "summary": "Contact details for legal questions.",
+        "body": [
+          "For any legal question or question about these terms, you can reach us here:"
+        ]
+      }
+    }
+  },
+  "privacy": {
+    "eyebrow": "SUNETH ENERGY · LEGAL",
+    "title": "Privacy Policy",
+    "subtitle": "Your privacy matters to us.",
+    "lead": "Find out how Suneth Energy collects, uses, protects and manages your personal data.",
+    "updated": "Last updated: {{date}}",
+    "summaryTitle": "Your privacy at a glance",
+    "learnMore": "Learn more",
+    "tocTitle": "Contents",
+    "tocAria": "Privacy policy contents",
+    "summary": {
+      "protection": {
+        "title": "Data protection",
+        "text": "Your data is used to manage your account, orders and requests. It is never sold."
+      },
+      "security": {
+        "title": "Data security",
+        "text": "Encrypted connection, access limited to your own data, and a password Suneth can never read."
+      },
+      "rights": {
+        "title": "Your rights and controls",
+        "text": "Access, correction, deletion, portability: use them from your profile or by writing to us."
+      },
+      "cookies": {
+        "title": "Cookie management",
+        "text": "Only what the site needs is used: sign-in, cart and language."
+      }
+    },
+    "contact": {
+      "title": "Questions about your privacy?",
+      "text": "Our team is available to answer your questions about your personal information.",
+      "button": "Contact our team"
+    },
+    "sections": {
+      "intro": {
+        "title": "Introduction",
+        "summary": "Who we are and what this policy is for.",
+        "body": [
+          "Suneth Energy (“Suneth”) respects your privacy. This policy explains what personal data we process when you use our site, create an account, order products or request a quote, why we process it and how you can control it.",
+          "Suneth is the controller of this data. Our contact details are in the “Contact Us” section.",
+          "This policy supplements our general terms of use and sale."
+        ]
+      },
+      "collect": {
+        "title": "Information We Collect",
+        "summary": "The categories of data we process.",
+        "body": [
+          "Account and profile: name, email address, account type (individual or business), language and, if you provide them, phone number, country, photo, company and business sector.",
+          "Orders and delivery: products ordered, delivery addresses, and the delivery and payment methods chosen. For card payments, only the last four digits may be kept, never the full number or security code.",
+          "Project and quotes: information about your building, consumption, budget and timing, as well as the message you send us.",
+          "Preferences and activity: notification and contact preferences, recent account activity and notifications.",
+          "Technical data: information stored in your browser (cart, chosen profile, language) and connection data needed for the site to work and stay secure.",
+          "Your password is handled by our authentication service: Suneth cannot read it and it is not stored in your profile."
+        ]
+      },
+      "use": {
+        "title": "How We Use Your Information",
+        "summary": "The purposes of our processing.",
+        "body": [
+          "To create and manage your account and let you sign in.",
+          "To process, deliver and track your orders, issue invoices and handle cancellations, returns and refunds.",
+          "To answer your quote and contact requests and prepare a proposal suited to your project.",
+          "To keep you informed about your requests and orders (notifications), according to your preferences.",
+          "With your consent, to send you tips, news or offers. You can change these choices at any time from your profile.",
+          "To keep the site secure, prevent fraud and improve our services."
+        ]
+      },
+      "legal": {
+        "title": "Legal Basis for Processing",
+        "summary": "Why the law allows us to process your data.",
+        "body": [
+          "Performance of a contract: managing your account, orders, deliveries and refunds.",
+          "Pre-contractual steps: answering your quote requests.",
+          "Legal obligations: invoicing, accounting and consumer law.",
+          "Legitimate interest: site security, fraud prevention and service improvement, while respecting your rights.",
+          "Consent: optional marketing communications and non-essential cookies. You can withdraw it at any time."
+        ]
+      },
+      "share": {
+        "title": "How We Share Your Information",
+        "summary": "Who can access your information.",
+        "body": [
+          "We do not sell your personal data.",
+          "It is accessible to the Suneth team authorised to handle your orders and requests.",
+          "We share it with providers acting on our behalf (hosting and database, authentication, carriers, payment). They may only use it on our instructions.",
+          "We may disclose it to an authority where the law requires, or to a successor in the event of a company reorganisation."
+        ]
+      },
+      "retention": {
+        "title": "Data Retention",
+        "summary": "How long your data is kept.",
+        "body": [
+          "We keep your data for as long as needed for the purposes above.",
+          "Account data is kept while your account is active. Order and invoicing data is kept for the period required by law, generally 10 years for accounting records.",
+          "Quote and contact requests are generally kept for up to 3 years after our last exchange.",
+          "After these periods, data is deleted or anonymised."
+        ]
+      },
+      "security": {
+        "title": "Data Security",
+        "summary": "The measures that protect your information.",
+        "body": [
+          "We apply appropriate technical and organisational measures: encrypted connection (HTTPS), secure authentication, access rules limiting each user to their own data, and restricted team access.",
+          "No method of transmission or storage is completely secure. Choose a long, unique password, do not share it, and tell us if you notice suspicious activity.",
+          "In the event of a data breach that poses a risk to you, we will inform you and the competent authority as required by law."
+        ]
+      },
+      "cookies": {
+        "title": "Cookies and Tracking Technologies",
+        "summary": "What the site stores in your browser.",
+        "body": [
+          "The site uses browser storage (cookies and local storage) strictly necessary for it to work: sign-in session, cart, chosen profile (individual or business) and language.",
+          "These items are not used for advertising or to track your browsing on other sites. You can clear them in your browser settings, but some features (sign-in, cart) will then stop working properly.",
+          "If we add an audience-measurement or advertising tool, we will ask for your consent beforehand and update this policy."
+        ]
+      },
+      "rights": {
+        "title": "Your Privacy Rights",
+        "summary": "The rights you can exercise.",
+        "body": [
+          "You have the rights of access, rectification, erasure, restriction, objection and portability, the right to withdraw your consent at any time and to set directives for your data after your death.",
+          "From your profile, you can view and edit your information, download your data and reset your area.",
+          "To exercise your rights or ask for your account to be deleted, write to us at the address at the bottom of this page. We reply within one month and may ask you to prove your identity.",
+          "If you believe your rights are not being respected, you can lodge a complaint with the CNIL (cnil.fr) or the data protection authority in your country."
+        ]
+      },
+      "thirdparty": {
+        "title": "Third-Party Services",
+        "summary": "The external providers and services we use.",
+        "body": [
+          "Hosting, database and authentication: we use Google’s Firebase services to manage accounts and store your profiles, orders and quote requests.",
+          "Sign-in with Google or Apple: if you choose these options, we receive your name and email address from them. Their own privacy policy applies.",
+          "Fonts and external content: the site loads fonts (Google Fonts) and images from third-party servers, which may receive your IP address and technical browsing information.",
+          "The contact form on the home page opens your email application: the message is then sent through your own email service. Links to third-party sites (social networks, for example) are subject to those sites’ policies."
+        ]
+      },
+      "transfers": {
+        "title": "International Data Transfers",
+        "summary": "When data leaves the European Union.",
+        "body": [
+          "Some of our providers, such as Google, may process data outside the European Economic Area, including in the United States.",
+          "In that case, we make sure the transfer is covered by appropriate safeguards: a European Commission adequacy decision or standard contractual clauses."
+        ]
+      },
+      "children": {
+        "title": "Children’s Privacy",
+        "summary": "Our position on children’s data.",
+        "body": [
+          "Our services are intended for adults. The site is not aimed at people under 15 and we do not knowingly collect their data.",
+          "If you think a minor has given us data, contact us and we will delete it."
+        ]
+      },
+      "changes": {
+        "title": "Changes to This Privacy Policy",
+        "summary": "How we tell you about changes.",
+        "body": [
+          "We may update this policy, for example if our services or the law change. The date of the last update appears at the top of the page.",
+          "In the event of a significant change, we will let you know by suitable means (a message on the site or an email)."
+        ]
+      },
+      "contact": {
+        "title": "Contact Us",
+        "summary": "How to reach Suneth about your personal data.",
+        "body": [
+          "For any question about this policy or your data, write to us at the email address below, or at Suneth Energy’s postal address."
+        ]
+      }
+    }
+  },
+  "cookiePolicy": {
+    "eyebrow": "SUNETH ENERGY · LEGAL",
+    "title": "Cookie Policy",
+    "subtitle": "How we use cookies",
+    "lead": "Find out how Suneth Energy uses cookies and similar technologies to improve your browsing experience.",
+    "updated": "Last updated: {{date}}",
+    "overview": {
+      "title": "Understanding cookies",
+      "body": [
+        "Cookies are small files saved on your device when you visit a website. They are used, among other things, to remember your preferences and make browsing easier.",
+        "We say “cookies” to cover similar technologies too, such as your browser’s local storage, which Suneth uses for example to remember the contents of your cart.",
+        "Some items are essential for the site to work; the others are optional and are only used with your consent."
+      ]
+    },
+    "types": {
+      "title": "What types of cookies do we use?",
+      "used": "In use today",
+      "unused": "Not currently used",
+      "items": {
+        "necessary": {
+          "title": "Strictly necessary cookies",
+          "text": "Essential for the site to work, for signing in and for the cart."
+        },
+        "functional": {
+          "title": "Functional cookies",
+          "text": "Remember preferences, language and browsing settings."
+        },
+        "analytics": {
+          "title": "Analytics cookies",
+          "text": "Help us understand how many people visit and how the site is used."
+        },
+        "marketing": {
+          "title": "Marketing cookies",
+          "text": "Allow advertising campaigns to be measured and, possibly, ads to be personalised."
+        }
+      }
+    },
+    "table": {
+      "title": "Cookies we use",
+      "text": "These are the items the site stores in your browser.",
+      "name": "Name",
+      "category": "Category",
+      "purpose": "Purpose",
+      "duration": "Duration",
+      "note": "No analytics or marketing cookies are used today. If we add any, this list will be updated and your consent will be requested before anything is set.",
+      "rows": {
+        "cart": "Keeps the contents of your cart between visits.",
+        "auth": "Keeps you signed in (Google’s Firebase service).",
+        "consent": "Remembers your cookie choices.",
+        "audience": "Remembers the profile you chose (individual or business).",
+        "lang": "Remembers the site language."
+      },
+      "durations": {
+        "untilCleared": "Until cleared",
+        "untilSignOut": "Until you sign out"
+      }
+    },
+    "thirdparty": {
+      "title": "Third-party services",
+      "text": "Some external services built into the site may set cookies of their own or receive technical information, such as your IP address. These are the ones we use. Today the site includes no analytics, external video or advertising tool.",
+      "items": [
+        {
+          "title": "Firebase (Google)",
+          "text": "Sign-in, accounts, and storage of profiles, orders and quote requests."
+        },
+        {
+          "title": "Sign-in with Google or Apple",
+          "text": "If you choose these options, a window from those services opens and may use its own cookies."
+        },
+        {
+          "title": "Google Fonts",
+          "text": "The site’s fonts are loaded from Google’s servers."
+        },
+        {
+          "title": "Images hosted elsewhere",
+          "text": "Some images on the site are served by external hosts or delivery networks."
+        }
+      ]
+    },
+    "manage": {
+      "title": "Manage your cookie preferences",
+      "text": "You can choose which categories of cookies you accept.",
+      "always": "Always active",
+      "necessary": {
+        "title": "Necessary cookies",
+        "text": "Sign-in, cart and remembering your choices. They cannot be turned off."
+      },
+      "functional": {
+        "title": "Functional cookies",
+        "text": "Remember your profile (individual or business) and the site language."
+      },
+      "analytics": {
+        "title": "Analytics cookies",
+        "text": "No such tool is used today: your choice will apply if we add one."
+      },
+      "marketing": {
+        "title": "Marketing cookies",
+        "text": "No such tool is used today: your choice will apply if we add one."
+      },
+      "save": "Save my choices",
+      "acceptAll": "Accept all",
+      "refuseAll": "Refuse all",
+      "saved": "Your preferences have been saved ✓"
+    },
+    "more": {
+      "title": "More about cookies",
+      "browser": {
+        "title": "How to disable cookies in your browser",
+        "body": [
+          "You can block or delete cookies in your browser settings (Chrome, Firefox, Safari, Edge…).",
+          "Please note: blocking the necessary items stops sign-in and the cart from working properly."
+        ]
+      },
+      "withdraw": {
+        "title": "How to withdraw your consent",
+        "body": [
+          "Go back to the “Manage your cookie preferences” section of this page, change your choices and save them. Your choice applies immediately and you can change it at any time."
+        ]
+      },
+      "changes": {
+        "title": "Changes to this Cookie Policy",
+        "body": [
+          "We may update this policy, for example if we add a tool. The date of the last update appears at the top of the page. If a new optional cookie is added, we will ask for your consent."
+        ]
+      },
+      "privacy": "To find out how we handle your personal data, see our",
+      "privacyLink": "privacy policy."
+    },
+    "contact": {
+      "title": "Need help with your cookie settings?",
+      "text": "Contact our team with any question about cookies and your privacy.",
+      "button": "Contact us"
+    }
+  },
+  "cookieBanner": {
+    "title": "Cookies",
+    "text": "We use what is necessary for the site to work. With your consent, we also remember your preferences (profile, language).",
+    "accept": "Accept all",
+    "refuse": "Refuse",
+    "customize": "Customise"
+  },
+  "startPage": {
+    "badges": [
+      "Free",
+      "No commitment",
+      "Reply within 48 h"
+    ],
+    "cta": "Request my quote",
+    "estimateReady": "Your estimate will already be filled in the form.",
+    "ctaEstimate": "Request my quote with this estimate",
+    "tryEstimate": "Get an estimate",
+    "estimate": {
+      "eyebrow": "Quick estimate",
+      "title": "Three questions, one order of magnitude",
+      "text": "The result is indicative: it does not replace an advisor’s study, but it gives you a first idea.",
+      "bill": "Monthly electricity bill (€)",
+      "billPlaceholder": "e.g. 120",
+      "roof": "Available roof (m²)",
+      "roofPlaceholder": "e.g. 40",
+      "choose": "Choose…",
+      "empty": "Enter your building type and your bill to see the result.",
+      "power": "Recommended power",
+      "powerValue": "{{kwp}} kWp · {{panels}} panels",
+      "production": "Yearly production",
+      "productionValue": "{{value}} kWh",
+      "savings": "Estimated savings",
+      "savingsValue": "€{{value}} per year",
+      "coverage": "Share of your consumption covered",
+      "limited": "Your roof limits the number of panels: an advisor will look at other options.",
+      "note": "Indicative estimate, excluding incentives and energy price changes."
+    },
+    "stepsTitle": "How it works",
+    "stepsLabel": "The steps",
+    "receiveTitle": "What you receive",
+    "receiveLabel": "Your file",
+    "promisesLabel": "Our commitments",
+    "promisesTitle": "What you can expect from us",
+    "prepareTitle": "What to prepare",
+    "prepareLabel": "Before you start",
+    "prepareText": "Nothing is mandatory: the more precise you are, the more precise our proposal will be.",
+    "faqLabel": "Frequently asked questions",
+    "faqTitle": "Before you start",
+    "finalTitle": "Ready to go solar?",
+    "estimateMessage": "Quick estimate: about {{kwp}} kWp ({{panels}} panels), estimated production {{production}} kWh per year, indicative savings €{{savings}} per year. Available roof: {{roof}} m².",
+    "particuliers": {
+      "eyebrow": "Start my transition",
+      "title": "Start your solar transition",
+      "text": "Prepare your project in a few minutes: a quick estimate, then a quote request tailored to your home.",
+      "housingLabel": "Type of home",
+      "steps": [
+        {
+          "title": "You describe your project",
+          "text": "A few details about your home and your consumption."
+        },
+        {
+          "title": "An advisor studies it",
+          "text": "They analyse your roof, your consumption and your goals."
+        },
+        {
+          "title": "You receive a proposal",
+          "text": "A clear offer, with no commitment, tailored to your situation."
+        }
+      ],
+      "receive": [
+        {
+          "title": "A personalised study",
+          "text": "System sizing based on your roof and your consumption.",
+          "points": [
+            "Analysis of your roof",
+            "Analysis of your consumption",
+            "Sizing of the system"
+          ]
+        },
+        {
+          "title": "A detailed quote",
+          "text": "Equipment, installation, paperwork: every item is explained.",
+          "points": [
+            "Equipment and installation",
+            "Administrative procedures",
+            "Every item explained"
+          ]
+        },
+        {
+          "title": "Full support",
+          "text": "We follow you up to the commissioning of your panels.",
+          "points": [
+            "A dedicated advisor",
+            "Installation follow-up",
+            "Commissioning of your panels"
+          ]
+        }
+      ],
+      "prepare": [
+        "A recent electricity bill",
+        "The project address",
+        "The approximate area of your roof"
+      ],
+      "faq": [
+        {
+          "q": "Is the quote request really free?",
+          "a": "Yes. The request and the quote are free and without any commitment."
+        },
+        {
+          "q": "When will I be contacted?",
+          "a": "An advisor replies within 48 working hours, by email or phone."
+        },
+        {
+          "q": "Does the estimate commit me?",
+          "a": "No. It is indicative: the precise study is carried out by our advisors."
+        },
+        {
+          "q": "Do I need to create an account?",
+          "a": "You are asked to sign in when you send the quote, so you can follow your request in your account. Your estimate is kept."
+        }
+      ],
+      "finalText": "Send your request in two minutes, free and with no commitment.",
+      "promises": [
+        {
+          "title": "Reply within 48 h",
+          "text": "An advisor gets back to you quickly, by email or phone."
+        },
+        {
+          "title": "Free, no commitment",
+          "text": "The request and the quote do not commit you to anything."
+        },
+        {
+          "title": "A dedicated contact",
+          "text": "The same advisor follows your project from start to finish."
+        },
+        {
+          "title": "Support up to commissioning",
+          "text": "Study, paperwork, installation: we stay by your side."
+        }
+      ]
+    },
+    "entreprises": {
+      "eyebrow": "Start my transition",
+      "title": "Launch your business’s solar transition",
+      "text": "Estimate your site’s potential in a few clicks, then request a proposal tailored to your consumption.",
+      "housingLabel": "Type of site",
+      "steps": [
+        {
+          "title": "You describe your site",
+          "text": "Activity, buildings, consumption: the essentials to frame the project."
+        },
+        {
+          "title": "An advisor studies it",
+          "text": "They assess the roof, the consumption profile and the self-consumption potential."
+        },
+        {
+          "title": "You receive a proposal",
+          "text": "A priced offer, with the expected return on investment."
+        }
+      ],
+      "receive": [
+        {
+          "title": "A site study",
+          "text": "Sizing based on your roofs, your loads and your working hours.",
+          "points": [
+            "Analysis of your roofs",
+            "Consumption profile and working hours",
+            "Self-consumption potential"
+          ]
+        },
+        {
+          "title": "A detailed quote",
+          "text": "Power, equipment, installation and grid connection: everything is priced.",
+          "points": [
+            "Power and equipment",
+            "Installation and grid connection",
+            "Return on investment"
+          ]
+        },
+        {
+          "title": "Full support",
+          "text": "Paperwork, installation and commissioning, with a dedicated contact.",
+          "points": [
+            "A lead contact",
+            "Paperwork and installation",
+            "Commissioning"
+          ]
+        }
+      ],
+      "prepare": [
+        "Your electricity bills for the last 12 months",
+        "The address and type of site",
+        "The available roof or land area"
+      ],
+      "faq": [
+        {
+          "q": "Is the quote request free?",
+          "a": "Yes. The request and the preliminary study are free and without commitment."
+        },
+        {
+          "q": "When will I be contacted?",
+          "a": "An advisor replies within 48 working hours, by email or phone."
+        },
+        {
+          "q": "Is the estimate contractual?",
+          "a": "No. It gives an order of magnitude: the final pricing follows the study of your site."
+        },
+        {
+          "q": "Do I need to create an account?",
+          "a": "You are asked to sign in when you send the quote, so you can follow your request in your account. Your estimate is kept."
+        }
+      ],
+      "finalText": "Send your request in two minutes, free and with no commitment.",
+      "promises": [
+        {
+          "title": "Reply within 48 h",
+          "text": "An advisor gets back to you quickly, by email or phone."
+        },
+        {
+          "title": "Free preliminary study",
+          "text": "The request and the preliminary study do not commit you to anything."
+        },
+        {
+          "title": "A lead contact for your project",
+          "text": "One contact for your technical and finance teams."
+        },
+        {
+          "title": "Clear pricing",
+          "text": "Power, equipment, installation, grid connection and return on investment."
+        }
+      ]
+    },
+    "cards": {
+      "projectTitle": "Your solar project",
+      "projectSub": "Getting started",
+      "progress": "Progress",
+      "progressValue": "Step 1 of 3",
+      "advisorTitle": "Your Suneth advisor",
+      "advisorSub": "Free study",
+      "advisorBadge": "Within 48 h",
+      "chartTitle": "Solar production",
+      "chartBadge": "Example",
+      "chartNote": "Illustration over the year",
+      "timeValue": "48 h",
+      "timeLabel": "Reply time",
+      "studyTitle": "Study of your project",
+      "studyText": "An advisor analyses your roof and your consumption."
+    },
+    "more": [
+      {
+        "title": "Estimate in 3 questions",
+        "text": "An order of magnitude for power and savings, without sending anything."
+      },
+      {
+        "title": "Estimate kept",
+        "text": "It is automatically carried into your quote request."
+      }
+    ],
+    "featuresLabel": "Our approach",
+    "featuresTitle": "Everything you need to get started",
+    "featuresText": "Free, quick and with no commitment: a simple path from your first question to the proposal.",
+    "stepsText": "A simple path, from your description to our advisors’ proposal.",
+    "receiveText": "A complete offer, free and with no commitment, from the study to commissioning."
+  },
+  "authPrompt": {
+    "close": "Close",
+    "login": "Log in",
+    "signup": "Create an account",
+    "reasons": {
+      "quote": {
+        "title": "Log in to request a quote",
+        "text": "Your request will be linked to your account, so you can follow it from your space."
+      },
+      "checkout": {
+        "title": "Log in to place your order",
+        "text": "Your cart is saved. Log in or create an account to complete your order."
+      },
+      "contact": {
+        "title": "Log in to send us a message",
+        "text": "To send your message, log in or create an account. What you wrote is kept."
+      },
+      "profile": {
+        "title": "Log in to access your account",
+        "text": "Find your profile, orders and quote requests in one place."
+      }
+    }
+  },
+  "windAi": {
+    "marqueeAria": "Partners",
+    "hero": {
+      "label": "(Suneth) — TO ILLUMINATE",
+      "titleLead": "Clean power that",
+      "titleAccent": "follows the sun.",
+      "text": "Suneth designs, builds and operates wind farms driven by artificial intelligence: AI forecasts the wind, anticipates failures and tunes every turbine, from small turbines to offshore fields.",
+      "cta": "Start a project",
+      "secondary": "Explore Apexity AI",
+      "imageAlt": "White wind turbine against a blue sky with clouds",
+      "irradiance": "Irradiance 312 W/m²",
+      "live": "LIVE · NORTH WIND FARM 01",
+      "liveValue": "38.6",
+      "forecast": "▲ 12.4% above forecast",
+      "gridLabel": "ACROSS THE SUNETH GRID · TODAY",
+      "generatedValue": "1,284",
+      "generated": "MWh generated",
+      "avoidedValue": "612",
+      "avoided": "t CO₂ avoided",
+      "sitesLabel": "LIVE SITES",
+      "sites": [
+        {
+          "name": "Lyon rooftops",
+          "value": "4.2 MW"
+        },
+        {
+          "name": "North wind farm 01",
+          "value": "38.6 MW"
+        },
+        {
+          "name": "Floating solar",
+          "value": "12.1 MW"
+        },
+        {
+          "name": "Offshore wind",
+          "value": "186 MW"
+        },
+        {
+          "name": "Bordeaux storage",
+          "value": "64 MWh"
+        }
+      ]
+    },
+    "about": {
+      "imageAlt": "Technician with a hard hat and tablet in front of a wind turbine",
+      "play": "Play Reel",
+      "badge": "About Suneth",
+      "text": "At Suneth, we put artificial intelligence at the service of wind energy. Our team designs turbines and AI tools that forecast the wind, spot failures before they happen and produce more clean electricity."
+    },
+    "platform": {
+      "title": "A wind AI platform for everyone",
+      "themeAria": "Switch the dashboard to dark mode",
+      "user": "James Workman",
+      "perfTitle": "Performance Monitoring",
+      "addWidget": "Add Widget",
+      "createReport": "Create report",
+      "tabs": {
+        "dashboard": "Dashboard",
+        "windmills": "Windmills",
+        "analytics": "Analytics",
+        "monitoring": "Monitoring"
+      },
+      "weather": {
+        "title": "Weather Today",
+        "height": "436 - Meter",
+        "calm": "Calm Weather",
+        "windy": "Windy Weather",
+        "rotation": "Turbine Rotation"
+      },
+      "chart": {
+        "title": "Wind generation and AI-forecast wind",
+        "gen": "Gen",
+        "months": [
+          "Mar",
+          "Apr",
+          "May",
+          "Jun",
+          "Jul",
+          "Aug",
+          "Sep",
+          "Oct",
+          "Nov",
+          "Dec"
+        ],
+        "periods": {
+          "daily": "Daily",
+          "weekly": "Weekly",
+          "monthly": "Monthly"
+        }
+      },
+      "vawt": {
+        "eyebrow": "Renewable Energy",
+        "title": "Vertical Axis Wind Turbine (VAWT)",
+        "meter": "Meter",
+        "efficiency": "Efficiency"
+      },
+      "balance": {
+        "title": "Net Energy Balance",
+        "difference": "The difference between",
+        "produced": "Produced",
+        "consumed": "Consumed",
+        "estimate": "Estimate",
+        "details": "Get to Details"
+      },
+      "solar": {
+        "title": "Solar Panels Points",
+        "highlights": "Monthly highlights",
+        "capacity": "Capacity",
+        "panels": {
+          "xavier": "The Xavier SPanel",
+          "dayo": "Dayo SPanel",
+          "garden": "Garden SPanel",
+          "total": "Total Used"
+        }
+      }
+    },
+    "maintenance": {
+      "eyebrow": "PREDICTIVE MAINTENANCE",
+      "title": "AI looks after your wind turbine maintenance",
+      "question": "What if your wind turbine could warn you before it breaks down?",
+      "text": "Like a car's dashboard, a wind turbine sends thousands of measurements. AI reads them continuously and flags the slightest drift.",
+      "imageAlt": "Wind turbine in front of mountains",
+      "learn": "Learn More",
+      "card": "AI-guided maintenance",
+      "features": [
+        {
+          "title": "More production",
+          "text": "AI adjusts blade angle and nacelle direction so every turbine captures the most wind."
+        },
+        {
+          "title": "A longer lifespan",
+          "text": "By spotting blade and gearbox wear early, AI avoids major breakdowns and extends the life of your turbines."
+        }
+      ]
+    },
+    "insights": {
+      "items": [
+        {
+          "title": "The AI that reads the wind",
+          "text": "Machine-learning models combine weather, terrain and farm history to forecast wind speed hour by hour."
+        },
+        {
+          "title": "Wind power: electrifying the world",
+          "text": "Reaching carbon neutrality means multiplying wind power, and AI helps every farm produce more with the same turbines."
+        },
+        {
+          "title": "Wind farms that monitor themselves",
+          "text": "Sensors, drones and computer vision let AI inspect blades and flag a crack before it grows."
+        }
+      ],
+      "tags": [
+        "New Energy",
+        "Renewable",
+        "2026"
+      ]
+    },
+    "empower": {
+      "title": "Empowering Sustainability Ambitions For Future",
+      "text": "A leader in intelligent wind power: we combine turbines, sensors and artificial intelligence to produce more clean electricity with fewer stoppages.",
+      "imageAlt": "Engineer with a laptop in front of a wind turbine",
+      "cards": [
+        {
+          "title": "Projects Explore",
+          "text": "AI studies the wind at your site to estimate its wind potential before any installation."
+        },
+        {
+          "title": "Statistics Data",
+          "text": "Every blade rotation produces data: AI turns it into clear decisions."
+        },
+        {
+          "title": "Zero Emission",
+          "text": "An AI-controlled wind turbine produces electricity with zero emissions and fewer stoppages."
+        },
+        {
+          "title": "Clean Energy",
+          "text": "AI adjusts each turbine to the wind of the moment to convert as much energy as possible into clean electricity."
+        },
+        {
+          "title": "Hectare Area",
+          "text": "Our models monitor onshore and offshore farms across vast areas from a single screen."
+        },
+        {
+          "title": "Megawatt Capacity",
+          "text": "AI optimizes installed capacity so every megawatt is available when the grid needs it."
+        }
+      ]
+    },
+    "reviews": {
+      "title": "A Few Positive User Reviews Regarding Us",
+      "prev": "Previous review",
+      "next": "Next review",
+      "first": "[FIRST]",
+      "present": "[PRESENT]",
+      "items": [
+        {
+          "name": "Esther Howard",
+          "role": "Site Manager",
+          "quote": "Thanks to Suneth's AI, our wind monitoring is simple and reliable: production forecasts proved right within the first months."
+        },
+        {
+          "name": "Brooklyn Simmons",
+          "role": "Project Manager",
+          "quote": "Suneth offers AI tools that forecast the wind, anticipate failures and optimize every turbine at a controlled cost."
+        },
+        {
+          "name": "Albert Stevano",
+          "role": "Energy Engineer",
+          "quote": "A predictive alert spotted a gearbox anomaly before the machine stopped. A responsive team and exemplary follow-up."
+        },
+        {
+          "name": "Jenny Wilson",
+          "role": "Technical Director",
+          "quote": "From the wind study to commissioning, AI saved us weeks: we recommend Suneth without hesitation."
+        }
+      ]
+    },
+    "ai": {
+      "intro": {
+        "badge": "Apexity AI · smart monitoring",
+        "title": "Manage your wind turbines with AI, in one place",
+        "text": "Production forecasts, fault detection and automatic reports: artificial intelligence watches over your installations around the clock.",
+        "cta": "Try for free"
+      },
+      "cards": {
+        "progressTitle": "Blade inspection",
+        "progressText": "AI image analysis · turbine T-07",
+        "progress": "Progress",
+        "person": "Camille Durand",
+        "personRole": "AI Engineer · North Farm",
+        "time": "8h 12m",
+        "timeText": "Average time saved by AI",
+        "alertTitle": "Predictive alert",
+        "alertText": "AI detected an abnormal vibration on the T-07 gearbox and suggests an intervention before it fails.",
+        "alertDate": "Dec 18, 2026",
+        "chartTitle": "Production forecast",
+        "yearly": "Yearly",
+        "result": "AI forecast result",
+        "months": [
+          "Jan",
+          "Feb",
+          "Mar",
+          "Apr",
+          "May"
+        ]
+      },
+      "features": {
+        "badge": "AI features",
+        "title": "Everything your wind team needs in one place",
+        "text": "An all-in-one solution powered by AI to monitor, forecast and optimise your wind farms.",
+        "items": [
+          {
+            "title": "Predictive maintenance",
+            "text": "AI analyses vibration and temperature to predict a failure up to 30 days before it happens."
+          },
+          {
+            "title": "Production forecasting",
+            "text": "Learning models combine weather and history to anticipate your output hour by hour."
+          },
+          {
+            "title": "Smart scheduling",
+            "text": "AI suggests the best time slots for interventions based on wind, crews and available parts."
+          },
+          {
+            "title": "Blade optimisation",
+            "text": "Adaptive control adjusts blade angle continuously to capture the most energy."
+          },
+          {
+            "title": "Reports & analytics",
+            "text": "Reports written automatically by AI turn your data into clear decisions."
+          },
+          {
+            "title": "Alerts & reminders",
+            "text": "Smart alerts notify you only when an action is truly worth taking."
+          }
+        ]
+      },
+      "collab": {
+        "badge": "Collaborative AI",
+        "title": "AI that moves at your speed",
+        "text": "AI syncs sensors, weather and teams in real time: every measurement, decision and update is shared instantly."
+      },
+      "track": {
+        "badge": "Live tracking",
+        "title": "Track every turbine in real time",
+        "text": "AI watches every turbine from the first to the last blade rotation, flags deviations and keeps the whole team informed in one place."
+      },
+      "tools": {
+        "title": "Connect Apexity AI with your daily tools",
+        "text": "Easily connect monitoring, calendars, messaging and files: AI keeps your workflow smooth and efficient.",
+        "items": [
+          "Monitoring",
+          "Weather",
+          "Calendar",
+          "Email",
+          "SMS alerts",
+          "Files",
+          "Spreadsheet",
+          "Sensors",
+          "API"
+        ]
+      },
+      "pricing": {
+        "badge": "Pricing",
+        "title": "Simple, transparent pricing",
+        "text": "Discover and optimise your wind AI tools from one powerful platform.",
+        "period": "/month",
+        "popular": "Popular plan",
+        "plans": [
+          {
+            "name": "Starter",
+            "text": "For small wind farms getting started with AI.",
+            "features": [
+              "Up to 5 monitored turbines",
+              "AI production forecasts",
+              "Basic alerts",
+              "Automatic monthly report",
+              "Email support"
+            ],
+            "cta": "Start trial"
+          },
+          {
+            "name": "Growth",
+            "text": "For operators who are growing fast.",
+            "features": [
+              "Unlimited turbines",
+              "Advanced predictive maintenance",
+              "Smart intervention scheduling",
+              "Conversational AI assistant",
+              "Custom dashboards"
+            ],
+            "cta": "Start free trial"
+          },
+          {
+            "name": "Enterprise",
+            "text": "Custom solutions for large organisations.",
+            "features": [
+              "Enhanced security & compliance",
+              "Dedicated account manager",
+              "Custom integrations",
+              "24/7 support",
+              "AI models trained on your data"
+            ],
+            "cta": "Contact us"
+          }
+        ]
+      },
+      "final": {
+        "badge": "20,000+ hours of AI analysis",
+        "title": "Start your free trial today",
+        "demo": "Schedule a demo"
+      }
+    },
+    "chat": {
+      "launcher": "Ask the AI",
+      "title": "Apexity AI",
+      "status": "Online · wind assistant",
+      "close": "Close chat",
+      "welcome": "Hello! I'm Suneth's AI assistant. Ask me about wind energy, predictive maintenance or our plans.",
+      "placeholder": "Type your question…",
+      "send": "Send",
+      "typing": "AI is typing…",
+      "note": "Demo assistant: answers are pre-written.",
+      "fallback": "I don't have a precise answer to that yet. Our team can help: ask for a quote or write to us from the Contact section.",
+      "topics": [
+        {
+          "label": "Predictive maintenance?",
+          "keywords": [
+            "maintenance",
+            "fault",
+            "failure",
+            "predict",
+            "repair"
+          ],
+          "answer": "AI continuously analyses vibration, temperature and rotation speed on every turbine. It spots the deviations that come before a failure and suggests an intervention before the machine stops."
+        },
+        {
+          "label": "Forecast my production",
+          "keywords": [
+            "production",
+            "forecast",
+            "predict output",
+            "weather",
+            "wind"
+          ],
+          "answer": "Our models combine weather, your farm's history and turbine condition to forecast output hour by hour, and refine their forecasts every day."
+        },
+        {
+          "label": "What are the prices?",
+          "keywords": [
+            "price",
+            "pricing",
+            "cost",
+            "how much",
+            "plan",
+            "subscription"
+          ],
+          "answer": "There are three plans: Starter, Growth and Enterprise, with a free trial. See the details in the Pricing section of this page, or ask for a custom quote."
+        },
+        {
+          "label": "Start a project",
+          "keywords": [
+            "start",
+            "quote",
+            "begin",
+            "project",
+            "contact"
+          ],
+          "answer": "To get started, ask for a free quote: our team studies your site, estimates the wind potential and proposes a suitable installation with AI monitoring."
+        },
+        {
+          "label": "Is my data safe?",
+          "keywords": [
+            "data",
+            "security",
+            "privacy",
+            "gdpr",
+            "confidential"
+          ],
+          "answer": "Your production data stays yours: it is protected and only used to run your analyses. See our privacy policy for details."
+        }
+      ]
+    },
+    "cost": {
+      "chartTitle": "AI Energy Consumption vs Available Wind Power (2021-2027)",
+      "tag": "Problem we're facing",
+      "title": "The Hidden Cost of AI Industry",
+      "text1": "AI is transforming the world — but its power comes at an environmental cost: every model trained consumes huge amounts of electricity. Wind power can supply it, and AI helps every turbine produce more.",
+      "text2": "We use AI to get more clean electricity from every gust — and to power AI itself with the wind.",
+      "cta": "Learn more",
+      "axis": "Energy (kWh)",
+      "tip": "Energy usage demand for AI",
+      "gap": "Gap demand",
+      "legendAi": "AI energy demands (global)",
+      "legendRenewable": "Wind-powered infrastructure",
+      "chartAria": "Chart: AI energy demand grows faster than available wind capacity between 2021 and 2027. Illustrative figures."
+    },
+    "mission": {
+      "caption": "Engineering wind power for the age of artificial intelligence",
+      "lead": "We believe AI should make wind power smarter, not just bigger. Our mission is to help every turbine produce more, break down less and last longer, ",
+      "accent": "with AI that reads the wind, anticipates failures and optimizes every rotation.",
+      "note": "By combining machine learning, sensors and weather data, we turn every wind farm into a power plant that monitors and improves itself."
+    },
+    "stats": {
+      "items": [
+        {
+          "title": "Wind electricity optimized",
+          "text": "AI forecasting and blade tuning increase the output of every monitored turbine."
+        },
+        {
+          "title": "Wind farms monitored by AI",
+          "text": "Operators, engineering firms and local authorities run their onshore and offshore farms with our tools."
+        },
+        {
+          "title": "Failures anticipated",
+          "text": "Share of faults detected by AI before the machine stops: vibrations, temperatures, blade wear."
+        },
+        {
+          "title": "Tons of CO₂ avoided",
+          "text": "The wind electricity produced and optimized replaces fossil-based energy on the grid."
+        }
+      ]
+    },
+    "solutions": {
+      "tag": "Solutions offer",
+      "title": "AI at the service of every wind turbine",
+      "learn": "Learn more",
+      "items": [
+        {
+          "title": "Predictive maintenance",
+          "text": "AI listens to vibrations and temperatures to predict a failure before it stops the turbine.",
+          "points": [
+            "Failures flagged up to 30 days ahead",
+            "Fewer unplanned farm stoppages",
+            "Interventions scheduled at the right time"
+          ]
+        },
+        {
+          "title": "Wind and production forecasting",
+          "text": "Models combine weather, terrain and history to anticipate production hour by hour.",
+          "points": [
+            "Hour-by-hour production forecast",
+            "Better sale of electricity on the grid",
+            "Forecasts refined every day"
+          ]
+        },
+        {
+          "title": "Blade and control optimization",
+          "text": "Adaptive control adjusts blade angle and nacelle direction continuously.",
+          "points": [
+            "Facing the wind in real time",
+            "Blade angle tuned for every gust",
+            "Less wear on the gearbox"
+          ]
+        },
+        {
+          "title": "Drone inspection and AI vision",
+          "text": "AI analyzes drone images to spot cracks, erosion and lightning strikes.",
+          "points": [
+            "Blade inspection without long shutdowns",
+            "Cracks detected as soon as they appear",
+            "Automatic report for every turbine"
+          ]
+        }
+      ]
+    },
+    "discover": {
+      "hero": {
+        "badge": "Your energy, driven by AI",
+        "titleLead": "We've always endured the weather.",
+        "titleAccent": "It's time to predict it.",
+        "text": "Apexity AI connects your panels, your wind turbines and your consumption, then turns the data into clear decisions: forecasts, alerts and savings.",
+        "cta": "Request a demo",
+        "chat": "Ask the AI",
+        "hintBefore": "Try",
+        "hintKey": "Ask the AI",
+        "hintAfter": "and ask your first question",
+        "imageAlt": "Illustration: a wind turbine and the sun inside a circle connected by AI",
+        "demo": {
+          "aria": "Example conversation with the AI",
+          "status": "Online",
+          "turns": [
+            {
+              "q": "How much will I produce tomorrow?",
+              "a": "About 38 kWh: steady wind from 9 am and clear skies in the afternoon, 9% above this month's average."
+            },
+            {
+              "q": "When should I run my water heater and charge my car?",
+              "a": "Between 11 am and 3 pm, when your panels produce the most. I can schedule both for you."
+            },
+            {
+              "q": "What if the wind drops tonight?",
+              "a": "Your batteries will be 82% charged before 6 pm, so you avoid the grid during the price peak."
+            }
+          ]
+        }
+      },
+      "app": {
+        "url": "suneth-energy.com/ai",
+        "stats": [
+          {
+            "value": "1,284",
+            "unit": "MWh",
+            "label": "Energy produced today"
+          },
+          {
+            "value": "612",
+            "unit": "t",
+            "label": "of CO₂ avoided"
+          },
+          {
+            "value": "38.6",
+            "unit": "MW",
+            "label": "Live power"
+          }
+        ],
+        "forecastTitle": "Production forecast · tomorrow",
+        "forecastText": "Steady wind from 9 a.m. and clear skies in the afternoon: production should beat the monthly average by 9%. Batteries will be charged before the 6 p.m. peak.",
+        "listening": "AI active",
+        "chatName": "Apexity AI",
+        "hello": "Hello, how can I help you?",
+        "question": "How can I reduce my energy bill this winter?",
+        "answerIntro": "Here are the two most profitable levers for you:",
+        "tips": [
+          {
+            "title": "1. Shift your usage",
+            "text": "Schedule the water heater and vehicle charging for hours of high production."
+          },
+          {
+            "title": "2. Store the surplus",
+            "text": "The battery charges at noon and discharges in the evening, when electricity costs the most."
+          }
+        ],
+        "placeholder": "Ask Apexity AI…",
+        "model": "Apexity AI",
+        "send": "Send"
+      },
+      "partnersAria": "Technologies and partners",
+      "how": {
+        "badge": "How it works",
+        "title": "Built for the way you produce",
+        "text": "Advanced features that give you more control and precision, and an energy experience designed for your daily life.",
+        "cta": "See it in action",
+        "data": {
+          "title": "Your data, refined by AI",
+          "text": "Apexity AI reads every sensor, spots what drifts from normal and explains why, without jargon.",
+          "rows": [
+            "Turbine 04: normal vibrations",
+            "Lyon rooftop: soiling detected",
+            "Battery: charge optimised at 82%",
+            "Forecast: strong wind at 3 p.m.",
+            "Grid: consumption peak avoided"
+          ]
+        },
+        "rules": {
+          "title": "Your rules, your energy",
+          "text": "Tell the AI what matters to you: it adjusts production, storage and alerts accordingly.",
+          "bubble": "Priority: use my own production at noon, sell the surplus in the evening and warn me before any consumption peak."
+        },
+        "goals": {
+          "title": "Custom goals",
+          "text": "Add your own goals: the AI learns them and respects them in every decision.",
+          "placeholder": "Add a goal…",
+          "add": "Add",
+          "examples": [
+            "Under €90 a month",
+            "70% self-sufficiency",
+            "Zero outages"
+          ]
+        },
+        "language": {
+          "title": "It speaks your language",
+          "text": "French, English, Spanish: the AI understands your questions and answers clearly, in the language of your choice.",
+          "aria": "Available languages"
+        },
+        "history": {
+          "title": "Secure history",
+          "text": "Find every past recommendation and report. Your data stays protected.",
+          "lock": "Protected"
+        }
+      },
+      "strip": {
+        "items": [
+          {
+            "title": "Works with your equipment",
+            "text": "Panels, turbines, batteries, meters: the AI plugs naturally into what you already have."
+          },
+          {
+            "title": "The AI follows your pace",
+            "text": "It adapts to the weather and your habits so your mind stays free."
+          },
+          {
+            "title": "Your installation is its context",
+            "text": "It understands your site, your contract and your usage to answer with numbers that concern you."
+          }
+        ]
+      },
+      "sentence": "The wind had dropped and the night {wave} was settling over the farm. Apexity AI had already adjusted every turbine, filled the batteries to the right level and alerted the team, before {icon} anyone even asked.",
+      "live": {
+        "badge": "Live monitoring",
+        "title": "Real-time monitoring, to decide with precision",
+        "text": "The AI watches your installations continuously and warns you the moment something changes, with the context to act.",
+        "cta": "See live monitoring",
+        "sidebar": "My sites",
+        "today": "Today",
+        "author": "Apexity AI",
+        "time": "08:45",
+        "message": "Morning team! ⚡ Here is the weekly report: production is 12% above forecast and no critical alert is open.",
+        "mention": "@team could you confirm Thursday's intervention?",
+        "placeholder": "Write to the team…",
+        "status": "Live",
+        "kpis": [
+          {
+            "label": "Power",
+            "value": "38.6 MW"
+          },
+          {
+            "label": "Efficiency",
+            "value": "97%"
+          },
+          {
+            "label": "Alerts",
+            "value": "0"
+          }
+        ],
+        "chart": "Output · last 24 h",
+        "analysing": "Apexity AI is analysing your data…",
+        "chips": [
+          "Issue avoided · Turbine 04",
+          "Schedule Thursday's visit"
+        ],
+        "send": "Send"
+      },
+      "clarity": {
+        "title": "Clarity at the speed of wind",
+        "text": "Ask your questions on the keyboard: the AI answers in one clear sentence, with the numbers of your installation, and warns you before problems arrive.",
+        "hintBefore": "Try",
+        "hintKey": "Ask the AI",
+        "hintAfter": "and see for yourself",
+        "designed": "Designed for",
+        "designedAria": "Solar, wind and storage"
+      },
+      "love": {
+        "badge": "Customer reviews",
+        "title": "People love using Apexity AI for their most important tasks",
+        "items": [
+          {
+            "name": "Esther Howard",
+            "handle": "@esther_site",
+            "text": "Thanks to Apexity's AI, our monitoring is simple and reliable: the forecasts prove themselves within the first months."
+          },
+          {
+            "name": "Albert Stevano",
+            "handle": "@albert_energy",
+            "text": "A predictive alert caught an anomaly before the machine stopped. A listening team and exemplary follow-up."
+          },
+          {
+            "name": "Brooklyn Simmons",
+            "handle": "@brooklyn_project",
+            "text": "I'd been looking for a tool that truly predicts production. With Apexity, my decisions finally rest on numbers, not guesses, and the AI saved me weeks on my studies."
+          },
+          {
+            "name": "Jenny Wilson",
+            "handle": "@jenny_tech",
+            "text": "From wind study to commissioning, the AI saved us weeks. We recommend Apexity without hesitation."
+          },
+          {
+            "name": "Marc Dubois",
+            "handle": "@marc_roof",
+            "text": "My bill became predictable. The AI shifts my usage at the right time and I finally see what I produce."
+          }
+        ]
+      },
+      "pricing": {
+        "badge": "Pricing",
+        "title": "Get started today",
+        "text": "Choose the plan that fits the size of your installation. You can change at any time.",
+        "includes": [
+          "To get started",
+          "Everything in Starter, plus",
+          "Everything in Growth, plus"
+        ]
+      },
+      "final": {
+        "badge": "Ready to start",
+        "title": "Let energy work for you.",
+        "text": "Tell Apexity AI about your project or request a quote: we get back to you quickly.",
+        "quote": "Request a quote",
+        "chat": "Talk to the AI",
+        "docTitle": "Daily report",
+        "docText": "The wind had eased, leaving production below forecast. Apexity AI adjusted the north farm turbines, recharged the batteries to 82% and alerted the team: everything is under control for tonight.",
+        "docPill": "AI active"
+      }
+    }
+  },
+  "verifyEmail": {
+    "title": "Verify your email address",
+    "text": "A confirmation link was sent to {{email}}. Remember to check your spam folder.",
+    "check": "I've verified it",
+    "resend": "Resend email",
+    "dismiss": "Close",
+    "status": {
+      "sent": "Email sent again.",
+      "notYet": "Not verified yet: open the link you received, then try again.",
+      "tooMany": "Too many requests. Try again in a few minutes.",
+      "error": "Something went wrong. Try again."
+    }
+  }
+}

@@ -1,0 +1,3349 @@
+{
+  "nav": {
+    "home": "Inicio",
+    "services": "Servicios",
+    "about": "Nosotros",
+    "contact": "Contacto",
+    "cart": "Carrito",
+    "cartAria_one": "Carrito: {{count}} artículo",
+    "cartAria_other": "Carrito: {{count}} artículos",
+    "openMenu": "Abrir el menú",
+    "closeMenu": "Cerrar el menú",
+    "logoAria": "Suneth, inicio",
+    "clientType": "Tipo de cliente",
+    "mainNav": "Navegación principal",
+    "profileMenu": "Menú del perfil",
+    "windAi": "Eólica & IA"
+  },
+  "audiences": {
+    "particuliers": "Particulares",
+    "entreprises": "Empresas"
+  },
+  "menus": {
+    "solutions": "Soluciones",
+    "produits": "Productos"
+  },
+  "profile": {
+    "account": "Mi cuenta",
+    "personalSpace": "Área personal",
+    "mySpace": "Mi área",
+    "myProfile": "Mi perfil",
+    "myOrders": "Mis pedidos",
+    "myQuotes": "Mis presupuestos",
+    "settings": "Ajustes",
+    "language": "Idioma",
+    "languageAria": "Idioma del sitio",
+    "languages": {
+      "fr": "Français",
+      "en": "English",
+      "es": "Español"
+    },
+    "preferences": "Preferencias",
+    "notifications": "Notificaciones",
+    "help": "Ayuda y contacto",
+    "logout": "Cerrar sesión",
+    "login": "Iniciar sesión",
+    "signup": "Registrarse"
+  },
+  "notif": {
+    "title": "Notificaciones",
+    "aria": "Notificaciones",
+    "ariaUnread_one": "Notificaciones: {{count}} sin leer",
+    "ariaUnread_other": "Notificaciones: {{count}} sin leer",
+    "unread": "Sin leer",
+    "markAll": "Marcar todo como leído",
+    "clearAll": "Borrar todo",
+    "manage": "Gestionar mis preferencias",
+    "emptyTitle": "Está al día",
+    "emptyText": "Sus nuevas notificaciones aparecerán aquí.",
+    "close": "Cerrar notificaciones",
+    "filtersAria": "Filtrar notificaciones",
+    "filters": {
+      "all": "Todo",
+      "unread": "Sin leer",
+      "orders": "Pedidos",
+      "quotes": "Cotización"
+    },
+    "emptyFilterTitle": "Sin notificaciones",
+    "emptyFilterText": "No hay nada que mostrar en esta categoría por ahora.",
+    "types": {
+      "orderCreated": {
+        "title": "Pedido registrado",
+        "text": "Su pedido {{ref}} se ha registrado."
+      },
+      "quoteCreated": {
+        "title": "Solicitud de presupuesto enviada",
+        "text": "Su solicitud {{ref}} se ha transmitido a nuestros asesores."
+      }
+    }
+  },
+  "auth": {
+    "reset": {
+      "link": "¿Olvidaste tu contraseña?",
+      "title": "Contraseña olvidada",
+      "text": "Indica el correo electrónico de tu cuenta: te enviaremos un enlace para elegir una nueva contraseña.",
+      "submit": "Enviar el enlace",
+      "back": "Volver al inicio de sesión",
+      "sent": "Si existe una cuenta con {{email}}, se acaba de enviar un enlace de restablecimiento. Revisa también la carpeta de spam. El enlace solo funciona una vez y caduca al cabo de un tiempo.",
+      "tooMany": "Demasiadas solicitudes. Inténtalo de nuevo en unos minutos."
+    },
+    "verify": {
+      "title": "Revisa tu correo",
+      "text": "Acabamos de enviar un enlace de confirmación a {{email}}. Ábrelo para activar tu cuenta y luego inicia sesión.",
+      "hint": "Revisa también la carpeta de spam. Mientras la dirección no esté confirmada, no es posible iniciar sesión.",
+      "notSent": "Tu cuenta está creada, pero no se pudo enviar el correo. Usa el botón de abajo para reenviarlo.",
+      "resend": "Reenviar el correo",
+      "resent": "Correo reenviado. Revisa tu bandeja de entrada y la carpeta de spam.",
+      "already": "Esta dirección ya está confirmada: puedes iniciar sesión.",
+      "resendError": "No se puede reenviar el correo en este momento. Inténtalo de nuevo en unos instantes.",
+      "toLogin": "Ir a iniciar sesión",
+      "confirmed": "Correo electrónico confirmado. Ya puedes iniciar sesión.",
+      "checked": "Correo electrónico confirmado. Tu cuenta está lista.",
+      "enter": "Ir a mi cuenta",
+      "checkNow": "Ya abrí el enlace",
+      "notYet": "La dirección aún no está confirmada. Abre el enlace recibido por correo y vuelve aquí."
+    },
+    "tabsAria": "Iniciar sesión o registrarse",
+    "tabLogin": "Iniciar sesión",
+    "tabSignup": "Registrarse",
+    "loginTitle": "Le damos la bienvenida de nuevo",
+    "loginText": "Inicie sesión para volver a su área personal.",
+    "signupTitle": "Cree su cuenta",
+    "signupText": "Unos pocos datos bastan para seguir sus proyectos solares.",
+    "fields": {
+      "name": "Su nombre",
+      "email": "Correo electrónico",
+      "password": "Contraseña",
+      "confirm": "Confirmar la contraseña"
+    },
+    "placeholders": {
+      "name": "Ej.: Camila Martín",
+      "email": "usted@ejemplo.es",
+      "password": "Su contraseña",
+      "confirm": "Repita la contraseña"
+    },
+    "accountType": "Tipo de cuenta",
+    "loginSubmit": "Iniciar sesión",
+    "signupSubmit": "Crear mi cuenta",
+    "loading": "Espere un momento…",
+    "noAccount": "¿Aún no tiene cuenta?",
+    "haveAccount": "¿Ya tiene una cuenta?",
+    "demoNote": "Modo de demostración: las cuentas se guardan solo en este navegador.",
+    "errors": {
+      "required": "Este campo es obligatorio.",
+      "invalidEmail": "Introduzca un correo electrónico válido.",
+      "weakPassword": "La contraseña debe tener al menos 8 caracteres.",
+      "mismatch": "Las contraseñas no coinciden.",
+      "auth/email-already-in-use": "Ya existe una cuenta con este correo electrónico.",
+      "auth/weak-password": "La contraseña debe tener al menos 8 caracteres.",
+      "auth/invalid-credential": "Correo electrónico o contraseña incorrectos.",
+      "auth/email-not-verified": "Tu correo electrónico aún no está confirmado. Abre el enlace recibido por correo para poder iniciar sesión.",
+      "auth/too-many-requests": "Demasiados intentos. Inténtalo de nuevo en unos minutos.",
+      "generic": "Se ha producido un error. Inténtelo de nuevo."
+    },
+    "google": {
+      "login": "Iniciar sesión con Google",
+      "signup": "Registrarse con Google"
+    },
+    "apple": {
+      "login": "Iniciar sesión con Apple",
+      "signup": "Registrarse con Apple"
+    },
+    "social": {
+      "errors": {
+        "popupBlocked": "El navegador bloqueó la ventana de Google. Permita las ventanas emergentes e inténtelo de nuevo.",
+        "unauthorizedDomain": "Este sitio no está autorizado para el acceso con Google (añada el dominio en Firebase).",
+        "notEnabled": "El acceso con Google o Apple no está activado para este sitio.",
+        "exists": "Ya existe una cuenta con este correo electrónico. Inicie sesión con su contraseña."
+      }
+    },
+    "visibility": {
+      "show": "Mostrar contraseña",
+      "hide": "Ocultar contraseña"
+    }
+  },
+  "profilePage": {
+    "navAria": "Secciones del perfil",
+    "memberSince": "Miembro desde el {{date}}",
+    "tabs": {
+      "profile": "Mi perfil",
+      "orders": "Pedidos",
+      "settings": "Ajustes",
+      "overview": "Resumen",
+      "project": "Proyecto solar",
+      "addresses": "Direcciones",
+      "notifications": "Notificaciones",
+      "security": "Seguridad",
+      "quotes": "Presupuestos"
+    },
+    "profile": {
+      "title": "Mi perfil",
+      "text": "Actualiza tu información personal.",
+      "fields": {
+        "name": "Nombre completo",
+        "email": "Correo electrónico",
+        "phone": "Teléfono",
+        "country": "País",
+        "company": "Empresa",
+        "sector": "Sector de actividad"
+      },
+      "placeholders": {
+        "name": "Tu nombre",
+        "phone": "+212 6 00 00 00 00",
+        "company": "Nombre de la empresa",
+        "sector": "Ej.: industria, hotelería…"
+      },
+      "emailLocked": "El correo electrónico no se puede modificar.",
+      "countryChoose": "Elegir un país",
+      "countrySearch": "Buscar un país",
+      "countryEmpty": "Ningún país coincide.",
+      "regions": {
+        "europe": "Europa",
+        "northAmerica": "Norteamérica",
+        "latinAmerica": "Latinoamérica",
+        "asia": "Asia"
+      },
+      "photo": {
+        "view": "Ver la foto en grande",
+        "close": "Cerrar",
+        "title": "Foto de perfil",
+        "hint": "JPG, PNG o WebP. Se recortará en formato cuadrado.",
+        "add": "Añadir una foto",
+        "change": "Cambiar la foto",
+        "remove": "Eliminar la foto",
+        "errors": {
+          "type": "Elige un archivo de imagen (JPG, PNG o WebP).",
+          "tooBig": "Esta imagen es demasiado grande (máximo 8 MB).",
+          "failed": "No se puede leer esta imagen. Prueba con otra."
+        }
+      },
+      "save": "Guardar",
+      "saving": "Guardando…",
+      "saved": "Cambios guardados ✓"
+    },
+    "orders": {
+      "ordersTitle": "Mis pedidos",
+      "view": "Ver solicitud: {{title}}",
+      "close": "Cerrar",
+      "messageLabel": "Su mensaje",
+      "addressLabel": "Dirección",
+      "deleteAsk": "¿Eliminar definitivamente esta solicitud?",
+      "itemsCount": "Artículos: {{count}}",
+      "itemsLabel": "Artículos",
+      "viewOrder": "Ver pedido {{ref}}",
+      "cancelAsk": "¿Cancelar este pedido?",
+      "deleteOrderAsk": "¿Eliminar definitivamente este pedido?",
+      "windBadge": "Eólico e IA",
+      "windTopics": {
+        "installation": "Instalación de aerogeneradores",
+        "maintenance": "Mantenimiento de aerogeneradores",
+        "study": "Estudio de viabilidad eólica",
+        "storage": "Almacenamiento de energía eólica",
+        "pro": "Proyecto eólico profesional",
+        "other": "Otra solicitud eólica"
+      },
+      "quotesTitle": "Mis solicitudes de presupuesto",
+      "emptyOrders": "Todavía no tienes pedidos.",
+      "emptyQuotes": "Todavía no tienes solicitudes de presupuesto.",
+      "cta": "Descubrir nuestros productos",
+      "quotesText": "Aquí encontrarás tus solicitudes de presupuesto.",
+      "newQuote": "Nueva solicitud",
+      "saved": "Solicitud guardada ✓",
+      "form": {
+        "title": "Nueva solicitud de presupuesto",
+        "topic": "Asunto",
+        "address": "Dirección del proyecto",
+        "noAddress": "Ninguna dirección",
+        "message": "Tu mensaje",
+        "messagePlaceholder": "Describe lo que necesitas: tipo de edificio, objetivos, preguntas…",
+        "includeProject": "Adjuntar los datos de mi proyecto solar",
+        "submit": "Guardar la solicitud",
+        "cancel": "Cancelar"
+      },
+      "topics": {
+        "installation": "Instalación solar",
+        "maintenance": "Mantenimiento",
+        "study": "Estudio energético",
+        "storage": "Almacenamiento / batería",
+        "pro": "Solución profesional",
+        "other": "Otra solicitud"
+      },
+      "errors": {
+        "message": "Describe brevemente lo que necesitas (mínimo 10 caracteres)."
+      },
+      "demo": "Modo de demostración: la solicitud se guarda solo en este navegador y no se envía al equipo.",
+      "status": {
+        "received": "Guardada",
+        "cancelled": "Cancelada"
+      },
+      "withProject": "Proyecto adjunto",
+      "ref": "Ref. {{ref}}",
+      "cancelOrder": "Cancelar el pedido",
+      "cancelYes": "Sí, cancelar",
+      "cancelNo": "No, conservar",
+      "total": "Total",
+      "remove": "Eliminar",
+      "confirmYes": "Sí, eliminar",
+      "confirmNo": "Cancelar",
+      "clearCancelled": "Eliminar los pedidos cancelados ({{count}})",
+      "clearCancelledYes": "Sí, eliminar {{count}} pedido(s)"
+    },
+    "settings": {
+      "title": "Ajustes",
+      "languageTitle": "Idioma",
+      "languageText": "Elige el idioma del sitio.",
+      "logoutTitle": "Cerrar sesión",
+      "logoutText": "Cierra la sesión en este dispositivo.",
+      "deleteTitle": "Eliminar mi cuenta",
+      "deleteText": "Esta acción es definitiva.",
+      "confirmText": "¿Seguro? Se eliminarán todos tus datos.",
+      "delete": "Eliminar",
+      "confirm": "Sí, eliminar",
+      "cancel": "Cancelar",
+      "accountTitle": "Cuenta",
+      "saved": "Preferencias guardadas ✓",
+      "contact": {
+        "title": "Preferencias de contacto",
+        "text": "¿Cómo y cuándo quieres que te contacten nuestros asesores?",
+        "method": "Medio de contacto preferido",
+        "time": "Mejor momento",
+        "methods": {
+          "email": "Correo electrónico",
+          "phone": "Teléfono"
+        },
+        "times": {
+          "morning": "Mañana (8 h – 12 h)",
+          "afternoon": "Tarde (12 h – 18 h)",
+          "evening": "Noche (18 h – 20 h)",
+          "anytime": "Me da igual"
+        }
+      },
+      "privacy": {
+        "title": "Privacidad",
+        "shareProject": "Compartir mi proyecto con los asesores",
+        "shareProjectText": "Nuestros asesores pueden consultar tu proyecto solar para preparar un presupuesto."
+      },
+      "data": {
+        "title": "Mis datos",
+        "exportTitle": "Descargar mis datos",
+        "exportText": "Un archivo con la información guardada en tu cuenta.",
+        "export": "Descargar",
+        "resetTitle": "Restablecer mi espacio",
+        "resetText": "Borra tu proyecto, direcciones, solicitudes y preferencias. Tu cuenta se conserva.",
+        "resetConfirmText": "¿Seguro? Se borrarán tu proyecto, direcciones, solicitudes y preferencias.",
+        "reset": "Restablecer",
+        "resetDone": "Espacio restablecido ✓"
+      }
+    },
+    "overview": {
+      "title": "Hola, {{name}}",
+      "text": "Este es un resumen de tu espacio Suneth.",
+      "stats": {
+        "quotes": "Solicitudes de presupuesto",
+        "orders": "Pedidos",
+        "addresses": "Direcciones",
+        "completion": "Perfil completado"
+      },
+      "completion": {
+        "title": "Completa tu perfil",
+        "text": "Cuanto más preciso sea tu perfil, más rápido podrán atenderte nuestros asesores.",
+        "done": "Tu perfil está completo, ¡enhorabuena!",
+        "action": "Completar",
+        "items": {
+          "phone": "Añadir un número de teléfono",
+          "photo": "Añadir una foto de perfil",
+          "address": "Guardar una dirección",
+          "project": "Describir tu proyecto solar",
+          "country": "Indicar tu país",
+          "company": "Indicar tu empresa y su sector"
+        }
+      },
+      "estimate": {
+        "title": "Tu estimación solar",
+        "empty": "Describe tu proyecto para obtener una primera estimación de potencia y ahorro.",
+        "cta": "Describir mi proyecto",
+        "detail": "Ver el detalle"
+      },
+      "quick": {
+        "title": "Acciones rápidas",
+        "newQuote": "Solicitar un presupuesto",
+        "products": "Descubrir nuestros productos",
+        "contact": "Hablar con un asesor"
+      },
+      "activity": {
+        "title": "Actividad reciente",
+        "types": {
+          "created": "Cuenta creada",
+          "profileUpdated": "Perfil actualizado",
+          "photoChanged": "Foto de perfil modificada",
+          "photoRemoved": "Foto de perfil eliminada",
+          "projectSaved": "Proyecto solar guardado",
+          "quoteCreated": "Solicitud de presupuesto creada",
+          "quoteDeleted": "Solicitud de presupuesto eliminada",
+          "addressAdded": "Dirección añadida",
+          "addressUpdated": "Dirección modificada",
+          "addressRemoved": "Dirección eliminada",
+          "passwordChanged": "Contraseña modificada",
+          "orderCreated": "Pedido realizado",
+          "orderCancelled": "Pedido cancelado",
+          "orderDeleted": "Pedido eliminado"
+        }
+      }
+    },
+    "project": {
+      "title": "Mi proyecto solar",
+      "text": "Estos datos nos ayudan a preparar un estudio y un presupuesto adaptados a tu situación.",
+      "site": "Tu sitio",
+      "consumption": "Tu consumo",
+      "goalsTitle": "Tus objetivos",
+      "plan": "Presupuesto y plazos",
+      "choose": "Elegir…",
+      "fields": {
+        "housing": "Tipo de edificio",
+        "ownership": "Situación",
+        "roofType": "Tipo de cubierta",
+        "orientation": "Orientación principal",
+        "roofArea": "Superficie disponible (m²)",
+        "monthlyBill": "Factura mensual de electricidad (€)",
+        "consumption": "Consumo anual (kWh)",
+        "budget": "Presupuesto previsto",
+        "timeline": "Plazo deseado"
+      },
+      "placeholders": {
+        "roofArea": "Ej.: 40",
+        "monthlyBill": "Ej.: 120",
+        "consumption": "Ej.: 5000"
+      },
+      "help": {
+        "consumption": "Opcional: figura en tu factura. Si no, se calcula a partir de tu factura mensual."
+      },
+      "options": {
+        "housing": {
+          "house": "Vivienda unifamiliar",
+          "building": "Edificio / comunidad de vecinos",
+          "other": "Otro",
+          "shop": "Comercio",
+          "office": "Oficinas",
+          "industry": "Sitio industrial",
+          "warehouse": "Almacén / logística",
+          "farm": "Explotación agrícola"
+        },
+        "ownership": {
+          "owner": "Propietario",
+          "tenant": "Inquilino"
+        },
+        "roofType": {
+          "tiles": "Tejas",
+          "slate": "Pizarra",
+          "metal": "Chapa metálica",
+          "flat": "Cubierta plana / terraza",
+          "ground": "En suelo (terreno)",
+          "unknown": "No lo sé"
+        },
+        "orientation": {
+          "south": "Sur",
+          "eastwest": "Este / Oeste",
+          "north": "Norte",
+          "unknown": "No lo sé"
+        },
+        "budget": {
+          "particuliers": {
+            "b1": "Menos de 5000 €",
+            "b2": "5000 – 10 000 €",
+            "b3": "10 000 – 20 000 €",
+            "b4": "Más de 20 000 €",
+            "unsure": "Aún no lo sé"
+          },
+          "entreprises": {
+            "b1": "Menos de 20 000 €",
+            "b2": "20 000 – 50 000 €",
+            "b3": "50 000 – 150 000 €",
+            "b4": "Más de 150 000 €",
+            "unsure": "Por definir"
+          }
+        },
+        "timeline": {
+          "asap": "Lo antes posible",
+          "m3": "En 3 meses",
+          "m6": "En 6 meses",
+          "m12": "En un año",
+          "exploring": "Me estoy informando"
+        },
+        "goals": {
+          "bills": "Reducir mis facturas",
+          "autonomy": "Ganar autonomía",
+          "backup": "Alimentación de respaldo",
+          "ecology": "Reducir mi impacto ambiental",
+          "resale": "Vender el excedente",
+          "ev": "Cargar un vehículo eléctrico"
+        }
+      },
+      "save": "Guardar mi proyecto",
+      "saving": "Guardando…",
+      "saved": "Proyecto guardado ✓",
+      "estimate": {
+        "title": "Estimación orientativa",
+        "power": "Potencia recomendada",
+        "panels": "Paneles de {{watts}} W",
+        "production": "Producción al año",
+        "savings": "Ahorro al año",
+        "coverage": "Consumo cubierto",
+        "area": "Superficie necesaria",
+        "limited": "Tu superficie disponible limita la potencia: un estudio podrá proponer otras ubicaciones.",
+        "assumptions": "Hipótesis: {{price}} € por kWh, {{yield}} kWh producidos por kWp al año (según la orientación), {{self}} % de la producción consumida in situ.",
+        "disclaimer": "Estimación orientativa, que no sustituye a un estudio personalizado.",
+        "empty": "Indica el tipo de edificio y tu factura (o tu consumo) para ver la estimación.",
+        "cta": "Solicitar un presupuesto con este proyecto"
+      }
+    },
+    "addresses": {
+      "title": "Mis direcciones",
+      "text": "Guarda las direcciones de tus proyectos o de facturación (máximo 5).",
+      "add": "Añadir una dirección",
+      "formAdd": "Nueva dirección",
+      "formEdit": "Modificar la dirección",
+      "edit": "Modificar",
+      "remove": "Eliminar",
+      "makeDefault": "Predeterminada",
+      "default": "Predeterminada",
+      "empty": "Todavía no hay ninguna dirección guardada.",
+      "limit": "Has alcanzado el máximo de 5 direcciones.",
+      "saved": "Dirección guardada ✓",
+      "types": {
+        "home": "Domicilio",
+        "work": "Oficina",
+        "site": "Sitio del proyecto",
+        "billing": "Facturación",
+        "other": "Otra"
+      },
+      "fields": {
+        "type": "Tipo de dirección",
+        "street": "Calle y número",
+        "zip": "Código postal",
+        "city": "Ciudad",
+        "country": "País"
+      },
+      "placeholders": {
+        "street": "Calle de las Flores 12",
+        "zip": "28001",
+        "city": "Madrid",
+        "country": "España"
+      },
+      "save": "Guardar la dirección",
+      "cancel": "Cancelar"
+    },
+    "notifications": {
+      "title": "Notificaciones",
+      "text": "Elige lo que quieres recibir de Suneth.",
+      "saved": "Preferencias guardadas ✓",
+      "topics": "Temas",
+      "channels": "Canales",
+      "frequency": "Frecuencia",
+      "frequencyLabel": "Frecuencia de consejos y novedades",
+      "items": {
+        "quotes": {
+          "title": "Seguimiento de mis presupuestos",
+          "text": "Respuestas y novedades de tus solicitudes."
+        },
+        "maintenance": {
+          "title": "Recordatorios de mantenimiento",
+          "text": "Recuerda revisar tu instalación."
+        },
+        "news": {
+          "title": "Consejos y novedades",
+          "text": "Artículos del blog y buenas prácticas solares."
+        },
+        "offers": {
+          "title": "Ofertas y promociones",
+          "text": "Ofertas comerciales de Suneth."
+        }
+      },
+      "channelItems": {
+        "email": {
+          "title": "Correo electrónico"
+        },
+        "sms": {
+          "title": "SMS",
+          "needPhone": "Añade un número de teléfono para activar los SMS."
+        }
+      },
+      "addPhone": "Añadir mi número",
+      "frequencyOptions": {
+        "immediate": "Al publicarse",
+        "weekly": "Una vez por semana",
+        "monthly": "Una vez al mes"
+      }
+    },
+    "security": {
+      "title": "Seguridad",
+      "text": "Protege el acceso a tu cuenta.",
+      "password": {
+        "title": "Cambiar la contraseña",
+        "current": "Contraseña actual",
+        "next": "Nueva contraseña",
+        "confirm": "Confirmar la nueva contraseña",
+        "submit": "Actualizar",
+        "saving": "Actualizando…",
+        "saved": "Contraseña actualizada ✓",
+        "errors": {
+          "wrong": "La contraseña actual es incorrecta.",
+          "same": "La nueva contraseña debe ser distinta de la anterior."
+        },
+        "strength": {
+          "label": "Seguridad",
+          "weak": "Débil",
+          "medium": "Media",
+          "strong": "Fuerte"
+        }
+      },
+      "demo": "Modo de demostración: la contraseña se guarda (cifrada) solo en este navegador.",
+      "device": {
+        "title": "Este dispositivo",
+        "browser": "Navegador",
+        "system": "Sistema",
+        "created": "Cuenta creada el",
+        "changed": "Contraseña modificada el",
+        "unknown": "Desconocido"
+      },
+      "tips": {
+        "title": "Consejos",
+        "items": [
+          "Usa al menos 10 caracteres.",
+          "Combina mayúsculas, minúsculas, números y símbolos.",
+          "No uses la misma contraseña en varios sitios.",
+          "No compartas nunca tu contraseña."
+        ]
+      }
+    }
+  },
+  "quotePage": {
+    "eyebrow": "Obtenga su estimación",
+    "hero": {
+      "particuliers": {
+        "text": "Unos pocos datos bastan para que nuestros asesores preparen una propuesta adaptada a su vivienda."
+      },
+      "entreprises": {
+        "text": "Describa su actividad y sus edificios: nuestros asesores preparan una propuesta adaptada a su consumo."
+      }
+    },
+    "wind": {
+      "eyebrow": "Proyecto eólico e IA",
+      "title": "Hablemos de su proyecto eólico",
+      "text": "Describa su emplazamiento y sus objetivos: nuestros asesores estudiarán su proyecto de aerogeneradores y herramientas de IA (previsión del viento, mantenimiento predictivo, seguimiento en tiempo real).",
+      "messagePlaceholder": "Emplazamiento o parque, potencia deseada, tipo de aerogenerador, necesidades de IA (previsión, mantenimiento, seguimiento)…",
+      "blockedTitle": "Reservado a empresas",
+      "blockedText": "Los proyectos eólicos están reservados a las cuentas de empresa. Su cuenta es de particular: puede, en cambio, solicitar un presupuesto solar para su vivienda.",
+      "blockedSolar": "Solicitar un presupuesto solar",
+      "blockedBack": "Volver a Eólico e IA",
+      "sections": {
+        "site": "Su emplazamiento eólico",
+        "project": "Su proyecto eólico"
+      },
+      "fields": {
+        "siteType": "Tipo de emplazamiento",
+        "terrain": "Terreno",
+        "windData": "Datos de viento",
+        "address": "Dirección o ubicación del emplazamiento",
+        "topic": "Su necesidad",
+        "turbines": "Número de aerogeneradores previsto",
+        "power": "Potencia deseada (kW)",
+        "consumption": "Consumo anual del emplazamiento (kWh)",
+        "budget": "Presupuesto estimado",
+        "timeline": "Plazo deseado",
+        "ai": "Necesidades de IA (varias opciones posibles)"
+      },
+      "placeholders": {
+        "turbines": "Ej.: 3",
+        "power": "Ej.: 2500",
+        "consumption": "Ej.: 800000",
+        "address": "Ciudad, región o coordenadas del emplazamiento"
+      },
+      "siteTypes": {
+        "industry": "Emplazamiento industrial",
+        "farm": "Terreno agrícola o rural",
+        "warehouse": "Zona logística o portuaria",
+        "office": "Zona de actividades"
+      },
+      "terrains": {
+        "flat": "Llano / llanura",
+        "hills": "Colinas",
+        "coast": "Costero",
+        "forest": "Boscoso",
+        "unknown": "No lo sé"
+      },
+      "windData": {
+        "measured": "Mediciones disponibles",
+        "estimated": "Solo estimaciones",
+        "unknown": "Sin datos"
+      },
+      "ai": {
+        "forecast": "Previsión del viento y la producción",
+        "maintenance": "Mantenimiento predictivo",
+        "monitoring": "Seguimiento en tiempo real",
+        "reports": "Informes y análisis"
+      },
+      "topics": {
+        "installation": "Instalación de aerogeneradores",
+        "maintenance": "Mantenimiento y explotación",
+        "study": "Estudio de viabilidad (viento, emplazamiento)",
+        "pro": "Herramientas de IA para un parque existente",
+        "other": "Otra solicitud"
+      },
+      "budgets": {
+        "b1": "Menos de 50 000 €",
+        "b2": "50 000 – 250 000 €",
+        "b3": "250 000 – 1 M€",
+        "b4": "Más de 1 M€",
+        "unsure": "Aún no lo sé"
+      },
+      "summary": {
+        "topic": "Necesidad",
+        "siteType": "Tipo de emplazamiento",
+        "terrain": "Terreno",
+        "windData": "Datos de viento",
+        "turbines": "Aerogeneradores previstos",
+        "power": "Potencia deseada (kW)",
+        "ai": "Necesidades de IA"
+      },
+      "success": {
+        "title": "Hemos recibido su proyecto eólico",
+        "text": "Gracias {{name}}, su solicitud de proyecto eólico e IA se ha enviado. Nuestros ingenieros ya la están estudiando.",
+        "n1": "Nuestros ingenieros estudian su emplazamiento y sus necesidades de aerogeneradores e IA.",
+        "n2": "Un asesor le contacta para precisar el viento, la potencia y el presupuesto.",
+        "n3": "Recibe una propuesta presupuestada adaptada a su proyecto eólico.",
+        "back": "Volver a Eólico e IA"
+      }
+    },
+    "sections": {
+      "contact": "Sus datos de contacto",
+      "site": "Su sitio",
+      "project": "Su proyecto",
+      "message": "Su mensaje"
+    },
+    "fields": {
+      "name": "Nombre completo",
+      "email": "Correo electrónico",
+      "phone": "Teléfono (opcional)",
+      "company": "Empresa",
+      "sector": "Sector de actividad",
+      "housing": "Tipo de edificio",
+      "ownership": "Situación",
+      "roofType": "Tipo de cubierta",
+      "address": "Dirección del proyecto",
+      "addressNew": "Otra dirección",
+      "topic": "Su solicitud",
+      "monthlyBill": "Factura mensual de electricidad (€)",
+      "consumption": "Consumo anual (kWh)",
+      "budget": "Presupuesto previsto",
+      "timeline": "Plazo deseado",
+      "message": "Describa su proyecto"
+    },
+    "placeholders": {
+      "name": "Ej.: Camila Martín",
+      "phone": "600 00 00 00",
+      "company": "Nombre de la empresa",
+      "sector": "Ej.: comercio, industria, oficinas",
+      "address": "Calle, código postal, ciudad",
+      "monthlyBill": "Ej.: 120",
+      "consumption": "Ej.: 5000",
+      "message": "Tipo de edificio, objetivos, limitaciones, preguntas…"
+    },
+    "emailHint": "El de su cuenta, no modificable aquí.",
+    "choose": "Elegir…",
+    "addressNew": "Otra dirección…",
+    "consent": "Acepto que Suneth utilice estos datos para contactarme sobre mi solicitud.",
+    "submit": "Enviar mi solicitud",
+    "sending": "Enviando…",
+    "errors": {
+      "name": "Indique su nombre.",
+      "phone": "Introduzca un número de teléfono válido.",
+      "housing": "Elija un tipo de edificio.",
+      "number": "Introduzca un número (ej.: 120).",
+      "message": "Describa brevemente su proyecto (mínimo 10 caracteres).",
+      "consent": "Marque esta casilla para enviar su solicitud.",
+      "send": "No se pudo enviar su solicitud. Sus datos se conservan: inténtelo de nuevo.",
+      "network": "Conexión demasiado lenta o no disponible. Sus datos se conservan: inténtelo de nuevo en un momento."
+    },
+    "aside": {
+      "stepsTitle": "¿Y después?",
+      "s1": {
+        "title": "Usted envía su solicitud"
+      },
+      "s2": {
+        "title": "Un asesor la estudia"
+      },
+      "s3": {
+        "title": "Le contactamos"
+      }
+    },
+    "success": {
+      "title": "Su solicitud ha sido enviada",
+      "text": "Gracias, {{name}}. Conserve esta referencia para seguir su solicitud.",
+      "refLabel": "Referencia",
+      "n1": "Un asesor estudia su solicitud.",
+      "n2": "Le contacta por correo electrónico o por teléfono.",
+      "n3": "Recibe una propuesta adaptada a su proyecto.",
+      "viewQuotes": "Ver mis presupuestos",
+      "home": "Volver al inicio",
+      "profileWarning": "Su solicitud se ha enviado al equipo, pero todavía no aparece en su área personal."
+    }
+  },
+  "footer": {
+    "intro": "¡Inicie su proyecto hoy mismo! Contáctenos para saber más y avancemos juntos hacia sus objetivos.",
+    "contactUs": "Contáctenos",
+    "menuAria": "Menú del pie de página",
+    "menuLabel": "Nuestro menú",
+    "brandAria": "Suneth, volver al inicio",
+    "legal": "Información legal",
+    "contacts": "Contacto",
+    "socialAria": "Redes sociales",
+    "newTab": "{{label}} (se abre en una pestaña nueva)",
+    "browse": "Explorar",
+    "browseText": "Soluciones solares: hogares, empresas y productos",
+    "explore": "Descubrir",
+    "exploreText": "estudios, instalaciones y mantenimiento",
+    "address": "Dirección"
+  },
+  "cart": {
+    "title": "Su carrito",
+    "items_one": "{{count}} artículo",
+    "items_other": "{{count}} artículos",
+    "close": "Cerrar el carrito",
+    "emptyTitle": "Su carrito está vacío",
+    "emptyOnline": "Añada una solución solar para preparar su presupuesto.",
+    "emptyQuote": "Las soluciones para empresas se ofrecen con presupuesto.",
+    "askQuote": "Solicitar un presupuesto",
+    "perUnit": "la unidad",
+    "decrease": "Disminuir la cantidad: {{name}}",
+    "increase": "Aumentar la cantidad: {{name}}",
+    "removeAria": "Quitar {{name}}",
+    "remove": "Quitar",
+    "clear": "Vaciar el carrito",
+    "alsoLike": "También le puede gustar",
+    "ourSolutions": "Nuestras soluciones",
+    "addAria": "Añadir {{name}} al carrito",
+    "total": "Total estimado",
+    "noteOnline": "Precios de demostración, instalación no incluida.",
+    "noteQuote": "Estos artículos forman parte de la oferta para particulares. Para pedirlos, vuelva a ese perfil.",
+    "continue": "Seguir comprando",
+    "checkout": "Ir al pago",
+    "checkoutLogin": "Inicie sesión para pedir",
+    "orderSaving": "Guardando…",
+    "orderError": "No se pudo guardar el pedido. Inténtelo de nuevo.",
+    "backToIndividuals": "Volver a Particulares",
+    "add": "Añadir",
+    "prevAria": "Productos anteriores",
+    "nextAria": "Productos siguientes",
+    "emptyHeading": "Aún no hay nada.",
+    "emptySub": "Encontremos su solución solar.",
+    "explore": "Explorar nuestros productos"
+  },
+  "hero": {
+    "play": "Reproducir el vídeo",
+    "pause": "Pausar el vídeo",
+    "fullscreen": "Ver el vídeo en pantalla completa",
+    "fullscreenTitle": "Pantalla completa",
+    "customers": "clientes",
+    "secondary": "Cómo funciona",
+    "particuliers": {
+      "card": {
+        "title": "La energía solar en su hogar",
+        "subtitle": "Descubra nuestra forma de trabajar"
+      },
+      "tag": "Energía solar"
+    },
+    "entreprises": {
+      "card": {
+        "title": "La energía solar para su actividad",
+        "subtitle": "Descubra nuestra forma de trabajar"
+      },
+      "tag": "Solar profesional"
+    },
+    "sponsors": "Confían en nosotros"
+  },
+  "benefits": {
+    "companiesAria": "Empresas clientes",
+    "particuliers": {
+      "heading": {
+        "label": "¿POR QUÉ ELEGIR LA ENERGÍA SOLAR?",
+        "title": "Una mejor energía, sin más.",
+        "text": "Soluciones concretas para avanzar en su transición energética, a su ritmo."
+      }
+    },
+    "entreprises": {
+      "heading": {
+        "label": "LA ENERGÍA SOLAR EN LA EMPRESA",
+        "title": "La energía al servicio de su actividad.",
+        "text": "Soluciones estudiadas según sus edificios, su consumo y sus horarios de actividad."
+      }
+    }
+  },
+  "about": {
+    "vision": "NUESTRA VISIÓN",
+    "points": {
+      "particuliers": [
+        "Un estudio de su vivienda",
+        "Una solución adaptada a sus necesidades",
+        "Explicaciones claras en cada etapa"
+      ],
+      "entreprises": [
+        "Un estudio de sus instalaciones",
+        "Una solución adaptada a su actividad",
+        "Un diálogo claro en cada etapa"
+      ]
+    },
+    "particuliers": {
+      "imageAlt": "Instalación de paneles solares",
+      "imageLabel": "Pensado para el mañana.",
+      "title": "Un futuro más luminoso empieza en su hogar.",
+      "paragraphs": [
+        "En Suneth creemos que una transición energética exitosa empieza con soluciones sencillas y accesibles.",
+        "Tanto si desea equipar su vivienda como explorar las posibilidades de la energía solar, estamos aquí para guiarle."
+      ],
+      "button": "Hablemos de su proyecto"
+    },
+    "entreprises": {
+      "imageAlt": "Gran cubierta industrial equipada con paneles solares",
+      "imageLabel": "Pensado para su actividad.",
+      "title": "Impulse su empresa con la energía solar.",
+      "paragraphs": [
+        "En Suneth creemos que un proyecto solar profesional empieza por comprender bien su actividad.",
+        "Comercio, oficinas o sitio industrial: estudiamos con usted las posibilidades adaptadas a sus edificios y a su consumo."
+      ],
+      "button": "Estudiar mi proyecto"
+    }
+  },
+  "products": {
+    "particuliers": {
+      "label": "NUESTRAS SOLUCIONES",
+      "title": "Para cada proyecto, su energía.",
+      "text": "Descubra una selección para empezar su proyecto solar.",
+      "link": "Ver todos los productos"
+    },
+    "entreprises": {
+      "label": "SOLUCIONES PROFESIONALES",
+      "title": "Sistemas para cada instalación.",
+      "text": "Comercios, oficinas o sitios industriales: solicite un presupuesto adaptado a su proyecto.",
+      "link": "Ver todos los productos"
+    },
+    "from": "Desde",
+    "rate": "Precio",
+    "onQuote": "Con presupuesto",
+    "askQuote": "Solicitar un presupuesto",
+    "quoteAria": "Solicitar un presupuesto: {{name}}"
+  },
+  "shop": {
+    "pageTitle": "Nuestros productos",
+    "filterBy": "Filtrar por",
+    "resetAll": "Restablecer todo",
+    "filtersButton": "Filtros",
+    "category": "Categoría",
+    "allCategories": "Todos los productos",
+    "categories": {
+      "panels": "Paneles solares",
+      "inverters": "Inversores y reguladores",
+      "storage": "Almacenamiento",
+      "kits": "Kits y soluciones",
+      "accessories": "Accesorios"
+    },
+    "priceRange": "Rango de precio",
+    "range": "Gama",
+    "ranges": {
+      "essential": "Esencial",
+      "performance": "Rendimiento",
+      "premium": "Premium"
+    },
+    "usage": "Uso",
+    "usages": {
+      "home": "Vivienda",
+      "offgrid": "Sitio aislado",
+      "retail": "Comercios y oficinas",
+      "industry": "Sitios industriales"
+    },
+    "available": "Productos disponibles",
+    "count_one": "{{count}} producto disponible",
+    "count_other": "{{count}} productos disponibles",
+    "sortBy": "Ordenar por",
+    "sort": {
+      "popularity": "Popularidad",
+      "priceAsc": "Precio ascendente",
+      "priceDesc": "Precio descendente",
+      "rating": "Mejor valorados"
+    },
+    "viewGrid": "Vista en cuadrícula",
+    "viewList": "Vista en lista",
+    "stats": {
+      "products": "Productos",
+      "rating": "Valoración media",
+      "customers": "Clientes satisfechos"
+    },
+    "hero": {
+      "particuliers": {
+        "eyebrow": "SOLUCIONES SOLARES",
+        "l1": "PRODUZCA",
+        "l2": "SIN",
+        "l3": "LÍMITES",
+        "sub": "Calidad profesional • Precios justos • Entrega rápida",
+        "script": "La energía solar para un mejor mañana",
+        "button": "Ver productos"
+      },
+      "entreprises": {
+        "eyebrow": "SOLUCIONES PROFESIONALES",
+        "l1": "ENERGÍA",
+        "l2": "SIN",
+        "l3": "LÍMITES",
+        "sub": "Estudios a medida • Seguimiento dedicado • Instalación planificada",
+        "script": "La energía solar al servicio de su actividad",
+        "button": "Ver soluciones"
+      }
+    },
+    "slide": "Diapositiva {{number}}",
+    "badges": {
+      "best": "MÁS VENDIDO",
+      "new": "NOVEDAD",
+      "off": "-{{percent}} %"
+    },
+    "reviews": "{{count}} opiniones",
+    "reviewsFull": "({{count}} opiniones)",
+    "specs": {
+      "power": "Potencia",
+      "capacity": "Capacidad",
+      "compat": "Compatibilidad",
+      "current": "Corriente",
+      "length": "Longitud",
+      "weight": "Peso",
+      "area": "Superficie",
+      "support": "Seguimiento",
+      "warranty": "Garantía"
+    },
+    "years": "{{count}} años",
+    "inStock": "En stock",
+    "delivery": "Envío gratis desde 500 €",
+    "deliveryQuote": "Estudio y presupuesto gratuitos",
+    "onQuote": "Con presupuesto",
+    "addToCart": "Añadir al carrito",
+    "askQuote": "Solicitar un presupuesto",
+    "added": "Añadido ✓",
+    "empty": "Ningún producto coincide con sus filtros.",
+    "emptyReset": "Restablecer los filtros",
+    "close": "Cerrar la ficha",
+    "favoriteAdd": "Añadir a favoritos",
+    "favoriteRemove": "Quitar de favoritos",
+    "quantity": "Cantidad",
+    "less": "Disminuir",
+    "more": "Aumentar",
+    "choose": "Ver {{name}}",
+    "detailAria": "Ficha del producto",
+    "filtersAria": "Filtros",
+    "productsAria": "Lista de productos",
+    "showMore": "Ver más",
+    "showLess": "Ver menos",
+    "viewDetails": "Ver detalles",
+    "detail": {
+      "crumbsAria": "Ruta de navegación",
+      "home": "Inicio",
+      "shop": "Productos",
+      "view": "Vista {{number}}",
+      "vat": "IVA incluido",
+      "keySpecs": "Características clave",
+      "deliveryTitle": "Envío",
+      "warrantyTitle": "Garantía",
+      "warrantyText": "{{years}} de garantía incluida.",
+      "specsTitle": "Ficha técnica",
+      "related": "Productos similares",
+      "notFoundTitle": "Producto no encontrado",
+      "notFoundText": "Este producto no existe o ya no está disponible.",
+      "back": "Volver a los productos",
+      "businessOnly": "Los productos para empresas están reservados a las cuentas de empresa. Con su cuenta de particular, encuentre nuestros productos en línea en el modo Particulares."
+    },
+    "items": {
+      "1": {
+        "desc": "Panel monocristalino de 400 W para empezar: compacto, fiable y fácil de instalar."
+      },
+      "2": {
+        "desc": "Panel de alto rendimiento de 450 W para viviendas: más producción en la misma superficie de tejado."
+      },
+      "3": {
+        "desc": "Kit completo para ganar autonomía: paneles, batería e inversor listos para instalar."
+      },
+      "4": {
+        "desc": "Inversor híbrido de 5 kW: gestiona la producción, el almacenamiento y la red, con seguimiento integrado."
+      },
+      "5": {
+        "name": "Batería de litio de 5 kWh",
+        "tag": "Para almacenar su producción",
+        "desc": "Almacene el excedente de sus paneles y úselo por la noche. Batería de fosfato de hierro y litio, duradera y silenciosa."
+      },
+      "6": {
+        "name": "Kit de balcón listo para enchufar",
+        "tag": "Para pisos",
+        "desc": "Dos paneles y un microinversor: enchufe a una toma y empiece a producir, sin obras."
+      },
+      "7": {
+        "name": "Punto de recarga de 7 kW",
+        "tag": "Para su vehículo eléctrico",
+        "desc": "Cargue su coche en casa, preferiblemente con su propia producción solar. Cable incluido, montaje en pared."
+      },
+      "8": {
+        "name": "Soporte de tejado de aluminio",
+        "tag": "Para 4 paneles",
+        "desc": "Carriles y fijaciones de aluminio para montar 4 paneles en un tejado de tejas, resistentes al viento y a la lluvia."
+      },
+      "9": {
+        "name": "Regulador de carga MPPT de 60 A",
+        "tag": "Para sitios aislados",
+        "desc": "Optimiza la carga de sus baterías desde los paneles. Pantalla integrada y protecciones contra sobrecargas."
+      },
+      "10": {
+        "name": "Panel flexible de 200 W",
+        "tag": "Para autocaravanas y barcos",
+        "desc": "Ligero y flexible, se pega o se fija sobre superficies ligeramente curvas."
+      },
+      "11": {
+        "name": "Estación de energía portátil de 1 kWh",
+        "tag": "Para llevar a cualquier sitio",
+        "desc": "Batería portátil con tomas de 230 V y USB, recargable con el sol, para obras, camping o emergencias."
+      },
+      "12": {
+        "name": "Cable solar de 10 m",
+        "tag": "Para conectar sus paneles",
+        "desc": "Cable de 6 mm² con doble aislamiento, resistente a los rayos UV, con conectores listos para usar."
+      },
+      "101": {
+        "desc": "Cubierta solar para comercios y oficinas: estudio, instalación y seguimiento adaptados a su edificio."
+      },
+      "102": {
+        "desc": "Central para sitios industriales: gran potencia, estudio de conexión y calendario adaptado a su producción."
+      },
+      "103": {
+        "desc": "Sistema con almacenamiento para trasladar su producción a sus horas de consumo."
+      },
+      "104": {
+        "desc": "Inversor profesional para grandes instalaciones, con supervisión y protecciones de red."
+      },
+      "105": {
+        "name": "Supervisión y seguimiento",
+        "tag": "Para seguir su producción",
+        "desc": "Panel en línea: producción, consumo y alertas de su instalación en tiempo real."
+      },
+      "106": {
+        "name": "Marquesina solar de aparcamiento",
+        "tag": "Para aparcamientos y sitios",
+        "desc": "Estructura que cubre sus plazas de aparcamiento mientras produce electricidad. Puntos de recarga opcionales."
+      },
+      "107": {
+        "name": "Inversor string de 20 kW",
+        "tag": "Para cubiertas profesionales",
+        "desc": "Inversor trifásico de alto rendimiento, con seguimiento de producción y protecciones de red integrados."
+      },
+      "108": {
+        "name": "Batería industrial de 200 kWh",
+        "tag": "Para suavizar sus picos",
+        "desc": "Almacenamiento modular para reducir los picos de consumo y asegurar el suministro de su sitio."
+      }
+    }
+  },
+  "orderPage": {
+    "title": "Pedido registrado",
+    "text": "Gracias {{name}}. Su pedido se ha registrado.",
+    "refLabel": "Referencia",
+    "dateLabel": "Fecha",
+    "total": "Total",
+    "nextTitle": "¿Y después?",
+    "n1": "Su pedido aparece en su área personal, en Pedidos.",
+    "n2": "Nuestro equipo lo revisa y le contacta para los siguientes pasos (pago y envío).",
+    "n3": "Puede seguir su estado o cancelarlo desde su perfil.",
+    "viewOrders": "Ver mis pedidos",
+    "continue": "Seguir comprando",
+    "notFoundTitle": "Pedido no encontrado",
+    "notFoundText": "Este pedido no existe o ya no está en su área personal.",
+    "deliveryMode": "Entrega",
+    "deliveryAddress": "Dirección",
+    "deliveryFee": "Gastos de envío",
+    "paymentLabel": "Pago",
+    "payNote": {
+      "transfer": "Recibirá nuestros datos bancarios por correo: el pedido se prepara al recibir la transferencia.",
+      "cod": "El pago se realiza al recibir su pedido.",
+      "card": "Ha pagado con tarjeta (demostración: no se ha cobrado nada)."
+    }
+  },
+  "contact": {
+    "particuliers": {
+      "title": "¿Una pregunta sobre energía solar?",
+      "text": "Escríbanos: respondemos rápidamente.",
+      "emailLabel": "Su dirección de correo electrónico",
+      "emailPlaceholder": "usted@ejemplo.es",
+      "projectLabel": "Su mensaje",
+      "projectPlaceholder": "Su pregunta..."
+    },
+    "entreprises": {
+      "title": "¿Una pregunta sobre su proyecto?",
+      "text": "Escríbanos: respondemos rápidamente.",
+      "emailLabel": "Su correo electrónico profesional",
+      "emailPlaceholder": "usted@empresa.es",
+      "projectLabel": "Su mensaje",
+      "projectPlaceholder": "Su pregunta..."
+    },
+    "eyebrow": "¿HABLAMOS?",
+    "nameLabel": "Su nombre",
+    "namePlaceholder": "Ej.: Camila Martín",
+    "button": "Enviar mensaje",
+    "note": "Su mensaje llega directamente a nuestro equipo. Respondemos rápidamente.",
+    "sending": "Enviando…",
+    "sent": "¡Gracias! Su mensaje ha sido enviado. Le responderemos en breve.",
+    "error": "No se pudo enviar su mensaje. Inténtelo de nuevo en unos instantes.",
+    "quoteText": "¿Tiene un proyecto solar?",
+    "quoteLink": "Solicitar un presupuesto"
+  },
+  "servicesPage": {
+    "particuliers": {
+      "eyebrow": "Suneth Energy · Nuestros servicios",
+      "title": "La energía solar, de la idea al",
+      "highlight": "mantenimiento.",
+      "text": "Instalación, mantenimiento, estudios y soluciones profesionales: descubra cómo podemos acompañar su proyecto.",
+      "button": "Solicitar un presupuesto",
+      "ctaTitle": "¿Tiene un proyecto solar en mente?",
+      "ctaText": "Descríbanos su necesidad para preparar su presupuesto."
+    },
+    "entreprises": {
+      "eyebrow": "Suneth Energy · Servicios para empresas",
+      "title": "La energía solar al servicio de",
+      "highlight": "su actividad.",
+      "text": "Estudios, instalación y mantenimiento: descubra nuestros servicios para comercios, oficinas y sitios industriales.",
+      "button": "Estudiar mi proyecto",
+      "ctaTitle": "¿Un proyecto para su empresa?",
+      "ctaText": "Descríbanos su sitio y sus necesidades para preparar su presupuesto.",
+      "sectors": {
+        "commerces": {
+          "label": "Comercios",
+          "title": "Tiendas y superficies de venta",
+          "text": "Iluminación, climatización, frío: una parte de sus necesidades se concentra durante el día, cuando los paneles producen.",
+          "points": [
+            "Cubierta o aparcamiento por estudiar",
+            "Consumo durante el horario de apertura",
+            "Obras planificadas según la atención al público"
+          ]
+        },
+        "bureaux": {
+          "label": "Oficinas",
+          "title": "Edificios y espacios de trabajo",
+          "text": "Informática, iluminación y confort térmico: el estudio parte de los hábitos de uso de sus edificios.",
+          "points": [
+            "Análisis del consumo entre semana",
+            "Superficie disponible en cubierta",
+            "Explicaciones a sus equipos"
+          ]
+        },
+        "industrie": {
+          "label": "Industria",
+          "title": "Talleres, almacenes y fábricas",
+          "text": "Grandes cubiertas y necesidades importantes: la potencia se estudia según su producción y sus horarios.",
+          "points": [
+            "Estructura de la cubierta por verificar",
+            "Estudio de la conexión eléctrica",
+            "Planificación adaptada a la producción"
+          ]
+        }
+      },
+      "checklist": [
+        "Sus facturas de electricidad de los últimos 12 meses",
+        "La dirección y el tipo de edificio",
+        "La superficie de cubierta o de aparcamiento",
+        "Sus horarios de actividad"
+      ]
+    },
+    "ui": {
+      "detailAria": "Detalle de los servicios",
+      "seeServices": "Ver los servicios",
+      "ourServices": "Nuestros servicios",
+      "ourServicesTitle": "Un acompañamiento completo para su sitio",
+      "yourSector": "Su sector",
+      "sectorTitle": "Un estudio según su actividad",
+      "sectorAria": "Sector de actividad",
+      "approach": "Nuestra forma de trabajar",
+      "stepsTitle": "Su proyecto, paso a paso",
+      "prepare": "Qué preparar para su presupuesto",
+      "figureServices": "servicios para su sitio",
+      "figureSectors": "sectores de actividad",
+      "figureSteps": "etapas de seguimiento"
+    }
+  },
+  "faq": {
+    "title": "Preguntas frecuentes"
+  },
+  "data": {
+    "products": {
+      "1": {
+        "name": "Panel solar Esencial",
+        "category": "Para proyectos pequeños"
+      },
+      "2": {
+        "name": "Panel solar Rendimiento",
+        "category": "Para viviendas"
+      },
+      "3": {
+        "name": "Kit solar Autonomía",
+        "category": "Para ir más lejos"
+      },
+      "4": {
+        "name": "Inversor solar híbrido",
+        "category": "Para una instalación inteligente"
+      }
+    },
+    "services": {
+      "0": {
+        "title": "Una energía más limpia",
+        "text": "Produzca una parte de su electricidad con un recurso natural y renovable: el sol. Reduce su dependencia de la red, controla mejor su factura y actúa de forma concreta por el medio ambiente, día tras día."
+      },
+      "1": {
+        "title": "Una solución adaptada",
+        "text": "Encuentre el equipo que realmente se ajusta a su vivienda y a su proyecto: tipo de tejado, orientación, consumo y presupuesto. Comparamos las opciones con usted para elegir la solución más coherente, sin sobredimensionar ni prometer lo imposible."
+      },
+      "2": {
+        "title": "Un acompañamiento cercano",
+        "text": "Del primer contacto a la puesta en marcha, le ayudamos a avanzar con tranquilidad. Un interlocutor atento responde a sus preguntas, le explica cada paso con palabras sencillas y sigue disponible después de la instalación para acompañar su proyecto."
+      }
+    },
+    "benefitDetails": {
+      "0": {
+        "tag": "Energía sostenible",
+        "imageAlt": "Campo de paneles fotovoltaicos bajo un cielo despejado",
+        "percentTitle": "Cobertura solar",
+        "percentLabel": "de las necesidades diurnas cubiertas por la energía solar",
+        "extraTitle": "Energía renovable",
+        "extraText": "El sol ofrece una energía inagotable, sin emisiones mientras produce."
+      },
+      "1": {
+        "tag": "A medida",
+        "imageAlt": "Vivienda moderna equipada con paneles solares",
+        "percentTitle": "Estudio personalizado",
+        "percentLabel": "de los proyectos estudiados caso por caso",
+        "extraTitle": "A medida",
+        "extraText": "La orientación, las sombras y el consumo guían la elección de cada instalación."
+      },
+      "2": {
+        "tag": "Cercanía",
+        "imageAlt": "Profesionales hablando de un proyecto solar",
+        "percentTitle": "Satisfacción del cliente",
+        "percentLabel": "de clientes satisfechos con el acompañamiento",
+        "extraTitle": "Seguimiento continuo",
+        "extraText": "Seguimos disponibles tras la puesta en marcha para resolver sus dudas."
+      }
+    },
+    "trust": {
+      "label": "Referencias",
+      "title": "Han confiado en nosotros",
+      "text": "Particulares y profesionales avanzan con nosotros hacia una energía más sostenible.",
+      "stats": {
+        "0": {
+          "label": "empresas acompañadas"
+        },
+        "1": {
+          "label": "personas han confiado en nosotros"
+        },
+        "2": {
+          "label": "instalaciones realizadas"
+        },
+        "3": {
+          "label": "clientes satisfechos"
+        },
+        "4": {
+          "label": "años de experiencia"
+        }
+      },
+      "companies": {
+        "0": {
+          "sector": "Industria manufacturera"
+        },
+        "1": {
+          "sector": "Industria mecánica"
+        },
+        "2": {
+          "sector": "Industria aeronáutica y de defensa"
+        },
+        "3": {
+          "sector": "Comercio y logística"
+        }
+      }
+    },
+    "audienceContent": {
+      "particuliers": {
+        "navCta": "Solicitar un presupuesto",
+        "mailSubject": "Solicitud de presupuesto solar - Particular"
+      },
+      "entreprises": {
+        "navCta": "Presupuesto empresa",
+        "mailSubject": "Solicitud de presupuesto solar - Empresa"
+      }
+    },
+    "productsEntreprises": {
+      "101": {
+        "name": "Cubierta solar para comercios",
+        "category": "Para comercios y oficinas"
+      },
+      "102": {
+        "name": "Central solar industrial",
+        "category": "Para sitios industriales"
+      },
+      "103": {
+        "name": "Sistema solar con almacenamiento",
+        "category": "Para acompañar su actividad"
+      },
+      "104": {
+        "name": "Inversor solar profesional",
+        "category": "Para grandes instalaciones"
+      }
+    },
+    "servicesEntreprises": {
+      "0": {
+        "title": "Una actividad más sostenible",
+        "text": "Produzca una parte de la electricidad de su sitio y refuerce el compromiso medioambiental de su empresa."
+      },
+      "1": {
+        "title": "Una solución para su sitio",
+        "text": "Cubierta, consumo, horarios de actividad: la instalación se estudia según las necesidades de sus edificios."
+      },
+      "2": {
+        "title": "Un seguimiento profesional",
+        "text": "Del estudio a la puesta en servicio, avanza con un acompañamiento adaptado a su organización."
+      }
+    },
+    "benefitDetailsEntreprises": {
+      "0": {
+        "tag": "Rendimiento sostenible",
+        "imageAlt": "Gran instalación de paneles solares en una cubierta comercial",
+        "percentTitle": "Autoconsumo",
+        "percentLabel": "del consumo del sitio cubierto por la energía solar",
+        "extraTitle": "Autoconsumo",
+        "extraText": "La electricidad producida abastece primero su sitio, en las horas en que consume."
+      },
+      "1": {
+        "tag": "Estudio del sitio",
+        "imageAlt": "Técnico inspeccionando una instalación fotovoltaica",
+        "percentTitle": "Estudio específico",
+        "percentLabel": "de los sitios analizados antes de cualquier propuesta",
+        "extraTitle": "Estudio del sitio",
+        "extraText": "Se analizan tejado, aparcamiento, conexión y horarios antes de cualquier propuesta."
+      },
+      "2": {
+        "tag": "Colaboración",
+        "imageAlt": "Equipo profesional colaborando en un proyecto",
+        "percentTitle": "Satisfacción",
+        "percentLabel": "de empresas satisfechas con el seguimiento",
+        "extraTitle": "Colaboración",
+        "extraText": "Un interlocutor dedicado sigue su proyecto desde el estudio hasta la puesta en marcha."
+      }
+    },
+    "trustEntreprises": {
+      "title": "Empresas que avanzan con nosotros",
+      "text": "Comercios, oficinas y sitios industriales: proyectos pensados para cada actividad."
+    },
+    "audiences": {
+      "particuliers": {
+        "label": "Particulares",
+        "heading": {
+          "0": "Una energía limpia",
+          "1": "y sostenible para",
+          "2": "su futuro"
+        },
+        "ctaLabel": "Empezar mi transición",
+        "text": "Soluciones solares pensadas para su hogar: produzca una parte de su electricidad y avance hacia una energía más sostenible, a su ritmo."
+      },
+      "entreprises": {
+        "label": "Empresas",
+        "heading": {
+          "0": "Una energía solar",
+          "1": "al servicio de su",
+          "2": "empresa"
+        },
+        "ctaLabel": "Estudiar mi proyecto",
+        "text": "Soluciones solares pensadas para su actividad: produzca una parte de su electricidad y encamine su empresa hacia una forma de trabajar más sostenible."
+      }
+    },
+    "faqContent": {
+      "particuliers": {
+        "imageAlt": "Vivienda equipada con paneles solares",
+        "questions": {
+          "0": {
+            "question": "¿Qué es Suneth?",
+            "answer": "Suneth ofrece soluciones solares y le acompaña en su proyecto, desde la primera pregunta hasta la elección de su instalación."
+          },
+          "1": {
+            "question": "¿Cuáles son las ventajas de la energía solar?",
+            "answer": "Permite producir una parte de su electricidad a partir de una fuente renovable. El ahorro posible depende de su consumo, de su tejado y de las horas de sol."
+          },
+          "2": {
+            "question": "¿Puedo instalar paneles solares en mi vivienda?",
+            "answer": "Depende, entre otras cosas, del estado del tejado, de su orientación, de la sombra y de la normativa local. Un estudio de su vivienda permite comprobarlo."
+          },
+          "3": {
+            "question": "¿Cuánto dura una instalación?",
+            "answer": "La duración depende del tamaño del proyecto y del tipo de tejado. Se puede establecer un calendario tras el estudio, teniendo en cuenta los trámites necesarios."
+          },
+          "4": {
+            "question": "¿Hay garantía?",
+            "answer": "Las garantías dependen del equipo y del servicio. Su duración y sus condiciones deben especificarse en su presupuesto."
+          }
+        }
+      },
+      "entreprises": {
+        "imageAlt": "Edificios comerciales con paneles solares en el tejado",
+        "questions": {
+          "0": {
+            "question": "¿Qué ofrece Suneth a las empresas?",
+            "answer": "Suneth ofrece soluciones solares para profesionales y le acompaña en la preparación de su proyecto."
+          },
+          "1": {
+            "question": "¿Por qué elegir la energía solar para mi empresa?",
+            "answer": "La energía solar permite producir una parte de su electricidad en el propio sitio. El interés depende, entre otras cosas, de sus horarios de consumo y de la superficie disponible."
+          },
+          "2": {
+            "question": "¿Qué sitios pueden recibir una instalación?",
+            "answer": "Se puede estudiar una cubierta, un aparcamiento o un terreno. La viabilidad depende de la estructura, la sombra, la conexión a la red y la normativa local."
+          },
+          "3": {
+            "question": "¿Cuánto dura un proyecto?",
+            "answer": "La duración depende de la potencia, del sitio y de las autorizaciones necesarias. Se puede proponer un calendario tras el estudio."
+          },
+          "4": {
+            "question": "¿Cuáles son las garantías?",
+            "answer": "Las garantías dependen del equipo y del servicio. Su duración y sus condiciones deben especificarse en su oferta."
+          }
+        }
+      }
+    },
+    "legalLinks": {
+      "0": {
+        "label": "Condiciones generales"
+      },
+      "1": {
+        "label": "Política de cookies"
+      },
+      "2": {
+        "label": "Política de privacidad"
+      }
+    },
+    "serviceDetails": {
+      "installation": {
+        "shortTitle": "Instalación",
+        "title": "Instalación solar",
+        "text": "Instalación de paneles solares para viviendas y edificios, con una solución adaptada a su tejado y a sus necesidades.",
+        "points": {
+          "0": "Viviendas y edificios",
+          "1": "Elección del equipo según el proyecto",
+          "2": "Montaje y puesta en servicio",
+          "3": "Explicaciones sobre el uso"
+        }
+      },
+      "maintenance": {
+        "shortTitle": "Mantenimiento",
+        "title": "Mantenimiento",
+        "text": "Mantenimiento, diagnóstico y reparación para mantener su instalación solar en buen estado de funcionamiento.",
+        "points": {
+          "0": "Mantenimiento de los paneles",
+          "1": "Diagnóstico de la instalación",
+          "2": "Localización de averías",
+          "3": "Reparación o sustitución"
+        }
+      },
+      "etudes": {
+        "shortTitle": "Estudios",
+        "title": "Estudios energéticos",
+        "text": "Análisis de sus necesidades energéticas para ayudarle a elegir una instalación coherente con su consumo.",
+        "points": {
+          "0": "Análisis del consumo",
+          "1": "Estudio del sitio",
+          "2": "Estimación de las necesidades",
+          "3": "Recomendaciones adaptadas"
+        }
+      },
+      "pro": {
+        "shortTitle": "Profesionales",
+        "title": "Soluciones profesionales",
+        "text": "Sistemas solares pensados para empresas, comercios e industrias.",
+        "points": {
+          "0": "Empresas",
+          "1": "Comercios",
+          "2": "Sitios industriales",
+          "3": "Solución según la actividad"
+        }
+      }
+    },
+    "serviceDetailsEntreprises": {
+      "etudes": {
+        "shortTitle": "Auditoría",
+        "title": "Auditoría energética de su sitio",
+        "text": "Análisis del consumo de su sitio y de sus horarios de actividad para preparar un proyecto solar coherente.",
+        "points": {
+          "0": "Análisis de las facturas y del consumo",
+          "1": "Estudio de cubiertas, aparcamientos o terrenos",
+          "2": "Estimación del autoconsumo posible",
+          "3": "Recomendaciones para su actividad"
+        }
+      },
+      "installation": {
+        "shortTitle": "Instalación",
+        "title": "Instalación en edificios profesionales",
+        "text": "Instalaciones estudiadas para comercios, oficinas y sitios industriales, según la estructura y el uso de cada edificio.",
+        "points": {
+          "0": "Cubiertas de comercios, oficinas y talleres",
+          "1": "Equipo elegido según el sitio",
+          "2": "Obras organizadas con sus equipos",
+          "3": "Puesta en servicio y explicaciones"
+        }
+      },
+      "maintenance": {
+        "shortTitle": "Mantenimiento",
+        "title": "Mantenimiento de su parque solar",
+        "text": "Mantenimiento y diagnóstico de su instalación para detectar anomalías y preparar las intervenciones necesarias.",
+        "points": {
+          "0": "Control de los equipos",
+          "1": "Seguimiento de la producción",
+          "2": "Diagnóstico de anomalías",
+          "3": "Intervenciones planificadas según su actividad"
+        }
+      },
+      "pro": {
+        "shortTitle": "Almacenamiento",
+        "title": "Almacenamiento y gestión de la energía",
+        "text": "Estudio de una solución de almacenamiento para aprovechar mejor la electricidad producida, cuando el perfil de su sitio lo permite.",
+        "points": {
+          "0": "Análisis de las horas de consumo",
+          "1": "Estudio del interés de una batería",
+          "2": "Dimensionamiento según el proyecto",
+          "3": "Seguimiento de los flujos de energía"
+        }
+      }
+    },
+    "serviceSteps": {
+      "0": {
+        "title": "Contacto",
+        "text": "Nos presenta su proyecto y sus necesidades."
+      },
+      "1": {
+        "title": "Estudio",
+        "text": "Analizamos su consumo y su sitio."
+      },
+      "2": {
+        "title": "Propuesta",
+        "text": "Recibe una solución y un presupuesto."
+      },
+      "3": {
+        "title": "Ejecución",
+        "text": "Organizamos las obras y el seguimiento."
+      }
+    },
+    "serviceStepsEntreprises": {
+      "0": {
+        "title": "Primera reunión",
+        "text": "Nos presenta su actividad, sus edificios y sus objetivos."
+      },
+      "1": {
+        "title": "Estudio del sitio",
+        "text": "Analizamos el consumo, la cubierta y la conexión a la red."
+      },
+      "2": {
+        "title": "Oferta detallada",
+        "text": "Recibe una propuesta técnica y un presupuesto."
+      },
+      "3": {
+        "title": "Obras planificadas",
+        "text": "La obra se organiza teniendo en cuenta su actividad."
+      },
+      "4": {
+        "title": "Puesta en servicio y seguimiento",
+        "text": "Verificaciones, explicaciones a sus equipos y después mantenimiento."
+      }
+    },
+    "servicesPageData": {
+      "particuliers": {
+        "listButton": "Ver los servicios",
+        "stepsLabel": "Nuestra forma de trabajar",
+        "stepsTitle": "Su proyecto en 4 etapas"
+      },
+      "entreprises": {
+        "listButton": "Descubrir nuestras ofertas profesionales",
+        "stepsLabel": "Nuestro método",
+        "stepsTitle": "El proyecto de su empresa en 5 etapas"
+      }
+    },
+    "contact": {
+      "address": "12 Avenue des Énergies, 69680 Chassieu, Francia",
+      "phone": "+33 4 72 00 11 22"
+    },
+    "knowledge": {
+      "news": "Noticias",
+      "readAria": "Leer el artículo: {{title}}",
+      "particuliers": {
+        "title": "La energía inteligente empieza con el conocimiento",
+        "text": "Pasarse a la energía solar es fácil y sin estrés: nuestro proceso probado garantiza eficiencia y transparencia."
+      },
+      "entreprises": {
+        "title": "Decisiones energéticas bien informadas",
+        "text": "Rentabilidad, almacenamiento, autoconsumo: las claves para dirigir la transición solar de su empresa."
+      },
+      "button": "Explorar nuestro blog",
+      "articles": {
+        "maintenance": "Mantenimiento de paneles solares: lo que debe saber",
+        "bills": "Cómo la energía solar puede reducir su factura de electricidad",
+        "worth": "¿Vale la pena la energía solar para su casa?",
+        "roof": "Cómo rentabilizar una cubierta solar para su empresa",
+        "storage": "Almacenamiento en baterías: suavice su consumo y sus picos",
+        "selfuse": "Autoconsumo: produzca lo que consume su sitio"
+      }
+    },
+    "authVisual": {
+      "login": {
+        "title": "¡Su energía solar le espera!",
+        "text": "Inicie sesión para seguir sus pedidos, presupuestos y perfil. Para su hogar o su empresa, retome justo donde lo dejó.",
+        "tagline": "Su proyecto solar empieza aquí."
+      },
+      "signup": {
+        "title": "¡Pase a la energía solar, paso a paso!",
+        "text": "Cree su cuenta para solicitar un presupuesto, pedir sus productos y seguir su proyecto en un solo lugar.",
+        "tagline": "Su proyecto solar empieza aquí."
+      }
+    }
+  },
+  "checkout": {
+    "title": "Datos del pedido",
+    "stepsLabel": "Pasos del pedido",
+    "step1": "Carrito",
+    "step2": "Datos",
+    "step3": "Pago",
+    "contactTitle": "Sus datos de contacto",
+    "name": "Nombre completo",
+    "phone": "Teléfono",
+    "email": "Correo electrónico",
+    "modeTitle": "Método de entrega",
+    "addressTitle": "Dirección de entrega",
+    "pickupTitle": "Recogida",
+    "pickupText": "No necesita dirección: le enviaremos por correo el lugar y el horario de recogida.",
+    "newAddress": "Usar otra dirección",
+    "saveAddress": "Guardar esta dirección en mi perfil",
+    "modes": {
+      "standard": {
+        "name": "Entrega estándar",
+        "delay": "3 a 5 días laborables"
+      },
+      "express": {
+        "name": "Entrega exprés",
+        "delay": "24 a 48 h"
+      },
+      "pickup": {
+        "name": "Recogida en tienda",
+        "delay": "Listo en 48 h"
+      }
+    },
+    "freeFrom": "gratis desde {{amount}}",
+    "free": "Gratis",
+    "summaryTitle": "Su pedido",
+    "subtotal": "Subtotal",
+    "delivery": "Entrega",
+    "total": "Total",
+    "submit": "Continuar al pago",
+    "back": "Seguir comprando",
+    "emptyTitle": "Su carrito está vacío",
+    "emptyText": "Añada un producto para hacer un pedido.",
+    "emptyButton": "Ver los productos",
+    "quoteText": "Las soluciones para empresas se piden con presupuesto.",
+    "quoteButton": "Pedir presupuesto",
+    "step4": "Confirmación"
+  },
+  "payment": {
+    "title": "Pago",
+    "methodTitle": "Método de pago",
+    "recapTitle": "Sus datos",
+    "edit": "Modificar mis datos",
+    "back": "Volver a los datos",
+    "submit": "Confirmar el pedido",
+    "secureNote": "No se cobra nada en línea: el pedido se confirma y se paga con el método elegido.",
+    "methods": {
+      "card": {
+        "name": "Tarjeta bancaria",
+        "text": "Pago inmediato con tarjeta."
+      },
+      "transfer": {
+        "name": "Transferencia bancaria",
+        "text": "Recibirá nuestros datos bancarios por correo. El pedido se prepara al recibir la transferencia."
+      },
+      "cod": {
+        "name": "Pago contra reembolso",
+        "namePickup": "Pago en la recogida",
+        "text": "Paga al recibir su pedido."
+      }
+    },
+    "card": {
+      "demoNote": "Modo de demostración: no se realiza ningún pago real y no se envía ni guarda ningún dato de la tarjeta. No introduzca su tarjeta real.",
+      "holder": "Nombre en la tarjeta",
+      "number": "Número de tarjeta",
+      "expiry": "Fecha de caducidad",
+      "cvc": "Código de seguridad",
+      "errors": {
+        "holder": "Indique el nombre de la tarjeta.",
+        "number": "Número de tarjeta no válido.",
+        "expiry": "Fecha no válida o caducada.",
+        "cvc": "Código no válido."
+      },
+      "brands": {
+        "visa": "Visa",
+        "mastercard": "Mastercard",
+        "amex": "Amex"
+      },
+      "declined": "Pago rechazado (tarjeta de prueba). Pruebe con otra tarjeta.",
+      "testHint": "Para probar: 4242 4242 4242 4242, una fecha futura y un código de 3 cifras. La tarjeta 4000 0000 0000 0002 simula un rechazo.",
+      "processing": "Procesando el pago…",
+      "pay": "Pagar {{amount}}"
+    }
+  },
+  "blog": {
+    "readArticle": "Leer el artículo",
+    "readAll": "Ver todos los artículos",
+    "by": "por {{name}}",
+    "author": "el equipo de Suneth",
+    "readTime_one": "{{count}} min de lectura",
+    "readTime_other": "{{count}} min de lectura",
+    "hero": {
+      "label": "Artículos destacados"
+    },
+    "categories": {
+      "maintenance": "Mantenimiento",
+      "savings": "Ahorro",
+      "business": "Empresas",
+      "storage": "Almacenamiento"
+    },
+    "popular": {
+      "title": "Nuestros artículos más leídos",
+      "text": "Noticias, consejos y claves para gestionar tu energía solar sin complicaciones."
+    },
+    "tips": {
+      "title": "Consejos útiles para <accent>tu energía</accent>",
+      "prev": "Anterior",
+      "next": "Siguiente",
+      "discover": "Descubrir",
+      "items": {
+        "guides": {
+          "title": "Guías prácticas",
+          "text": "Todo lo que necesitas saber antes de pasarte a la solar."
+        },
+        "installation": {
+          "title": "Instalación",
+          "text": "Pasos, plazos y buenas prácticas para una obra sin sorpresas."
+        },
+        "savings": {
+          "title": "Ahorro",
+          "text": "Entiende tus facturas y calcula lo que te ahorra la solar."
+        },
+        "storage": {
+          "title": "Almacenamiento",
+          "text": "Baterías: para qué sirven y cuándo merecen la pena."
+        },
+        "rules": {
+          "title": "Trámites",
+          "text": "Ayudas, declaraciones y obligaciones: las gestiones, explicadas."
+        }
+      }
+    },
+    "more": {
+      "title": "Todos nuestros artículos",
+      "text": "Las últimas noticias y consejos para avanzar hacia la energía solar."
+    },
+    "newsletter": {
+      "title": "Suscríbete para recibir <accent>las novedades</accent> por newsletter",
+      "placeholder": "Tu correo electrónico",
+      "subscribe": "Suscribirme",
+      "thanks": "¡Gracias! Tu suscripción está confirmada.",
+      "invalid": "Introduce un correo electrónico válido."
+    },
+    "articles": {
+      "maintenance": {
+        "desc": "Limpieza, revisiones y seguimiento de la producción: los gestos sencillos que mantienen el rendimiento de tus paneles durante años."
+      },
+      "bills": {
+        "desc": "Autoconsumo, tarifas y horas de producción: cómo la solar reduce de forma concreta tu factura de electricidad."
+      },
+      "worth": {
+        "desc": "Orientación, consumo, ayudas: los criterios que indican si una instalación será rentable en tu casa."
+      },
+      "roof": {
+        "desc": "Superficie disponible, perfil de consumo y financiación: cómo evaluar el potencial solar de tu cubierta."
+      },
+      "storage": {
+        "desc": "Suavizar los picos de consumo y asegurar tu suministro: lo que realmente aporta una batería."
+      },
+      "selfuse": {
+        "desc": "Producir lo que consume tu sede: principios, dimensionamiento y ahorros esperados."
+      }
+    }
+  },
+  "notFound": {
+    "code": "404",
+    "title": "¡Vaya! Esta página se ha perdido",
+    "text": "No se preocupe, le devolvemos a la luz.",
+    "home": "Volver al inicio",
+    "products": "Ver nuestros productos",
+    "art": "Ilustración: una casa solar cerrada"
+  },
+  "terms": {
+    "eyebrow": "SUNETH ENERGY · LEGAL",
+    "title": "Terms & Conditions",
+    "subtitle": "Condiciones generales de uso y de venta",
+    "updated": "Última actualización: {{date}}",
+    "tocTitle": "Índice",
+    "tocAria": "Índice de las condiciones generales",
+    "contactCta": "Escríbanos desde el sitio",
+    "sections": {
+      "intro": {
+        "title": "Introducción",
+        "summary": "Presentación del sitio y aceptación de las condiciones.",
+        "body": [
+          "El sitio de Suneth Energy («Suneth») presenta y vende soluciones solares: paneles, inversores, kits y almacenamiento, así como servicios de estudio, instalación y mantenimiento.",
+          "Estas condiciones generales de uso y de venta regulan el acceso al sitio y cualquier pedido realizado en él. Al navegar por el sitio, crear una cuenta o hacer un pedido, usted confirma que las ha leído y aceptado.",
+          "Suneth puede modificar estas condiciones en cualquier momento. La versión aplicable a un pedido es la vigente en la fecha de ese pedido. La fecha de la última actualización figura al principio de esta página."
+        ]
+      },
+      "use": {
+        "title": "Uso del sitio",
+        "summary": "Normas de acceso y obligaciones de los usuarios.",
+        "body": [
+          "El sitio es de acceso gratuito para cualquier persona con conexión a Internet. Los costes de conexión corren por su cuenta.",
+          "Se necesita una cuenta para hacer un pedido o solicitar un presupuesto. Usted se compromete a facilitar información exacta, mantenerla actualizada y guardar su contraseña en secreto. Cualquier acción realizada desde su cuenta se presume hecha por usted.",
+          "Queda prohibido usar el sitio de forma ilícita, perturbar su funcionamiento, intentar acceder a datos que no le conciernen o extraer su contenido de forma automatizada.",
+          "Suneth puede suspender el acceso al sitio por mantenimiento o en caso de incumplimiento de estas condiciones."
+        ]
+      },
+      "products": {
+        "title": "Productos y servicios",
+        "summary": "Características, disponibilidad y descripciones de los productos solares.",
+        "body": [
+          "Los productos se presentan con el mayor cuidado (fotos, potencias, características). Las imágenes no son contractuales: pueden existir ligeras diferencias.",
+          "Los productos se ofrecen hasta agotar existencias. Si un producto deja de estar disponible tras su pedido, Suneth se lo comunicará y le propondrá un nuevo plazo, un producto equivalente o la cancelación con reembolso.",
+          "Las soluciones para empresas, así como los estudios, la instalación y el mantenimiento, se ofrecen con presupuesto. Los rendimientos y ahorros indicados son orientativos: dependen de la orientación, la insolación, las sombras y su consumo."
+        ]
+      },
+      "orders": {
+        "title": "Pedidos",
+        "summary": "Proceso de pedido, confirmación y cancelación.",
+        "body": [
+          "Para pedir, añade los productos a su carrito, indica sus datos y el modo de entrega, elige un método de pago y confirma. Antes de confirmar se le muestra un resumen.",
+          "Al confirmar el pedido acepta estas condiciones. En pantalla aparece una confirmación con una referencia y el pedido figura en su área, en el apartado Pedidos.",
+          "Después, nuestro equipo revisa el pedido y se pone en contacto con usted para los siguientes pasos. Puede cancelar un pedido desde su perfil mientras no se haya tramitado.",
+          "Suneth puede rechazar o cancelar un pedido en caso de litigio en curso, sospecha de fraude o error manifiesto de precio, y se lo comunicará."
+        ]
+      },
+      "prices": {
+        "title": "Precios y pagos",
+        "summary": "Tarifas, impuestos, medios de pago y facturación.",
+        "body": [
+          "Los precios se indican en euros, impuestos incluidos, sin gastos de envío ni instalación salvo indicación contraria. Los gastos de envío se muestran antes de confirmar el pedido.",
+          "Los precios pueden cambiar en cualquier momento, pero se aplica el precio mostrado en el momento del pedido.",
+          "El pago se realiza con el método elegido: tarjeta bancaria, transferencia, o pago en la entrega o en la recogida. En caso de transferencia, el pedido se prepara cuando se reciben los fondos. Suneth nunca conserva el número completo de su tarjeta.",
+          "Se emite una factura por cada pedido."
+        ]
+      },
+      "delivery": {
+        "title": "Entrega",
+        "summary": "Zonas, plazos, gastos y condiciones de entrega.",
+        "body": [
+          "Suneth entrega en las zonas ofrecidas al hacer el pedido. Hay tres modos: entrega estándar (3 a 5 días laborables), entrega exprés (24 a 48 h) y recogida en tienda (listo en 48 h).",
+          "Los plazos son orientativos y cuentan desde la confirmación del pedido o la recepción de la transferencia. Los gastos dependen del modo elegido y pueden ser gratuitos a partir de un importe indicado en el resumen.",
+          "Al recibir el paquete, compruebe su estado en presencia del repartidor. Si hay daños o falta algún producto, anote reservas precisas en el albarán y avísenos con prontitud.",
+          "La instalación del material se realiza con un presupuesto aparte, con su propio calendario."
+        ]
+      },
+      "returns": {
+        "title": "Devoluciones y reembolsos",
+        "summary": "Condiciones de devolución, desistimiento y reembolso.",
+        "body": [
+          "Si es consumidor, dispone de 14 días desde la recepción de su pedido para desistir, sin necesidad de justificarse. Contáctenos indicando su referencia de pedido.",
+          "Devuelva el producto en su embalaje original, completo y en buen estado, como máximo 14 días después de su notificación. Los gastos de devolución corren por su cuenta, salvo indicación contraria.",
+          "Le reembolsamos el importe total, incluidos los gastos de envío estándar, como máximo 14 días después de recibir su notificación, con el mismo medio de pago utilizado. El reembolso puede aplazarse hasta recibir el producto o hasta que acredite su envío.",
+          "El derecho de desistimiento no se aplica a los productos hechos a medida ni a los servicios totalmente ejecutados antes del fin del plazo con su acuerdo. No se aplica a los pedidos profesionales."
+        ]
+      },
+      "warranty": {
+        "title": "Garantías y responsabilidades",
+        "summary": "Garantías de los equipos y responsabilidades de Suneth Energy.",
+        "body": [
+          "Los equipos vendidos a un consumidor están cubiertos por la garantía legal de conformidad (2 años desde la entrega para un bien nuevo, según la ley francesa) y por la garantía contra los vicios ocultos. Se aplican con independencia de cualquier garantía comercial.",
+          "Los fabricantes pueden ofrecer garantías comerciales (paneles, inversores, baterías) cuya duración y condiciones figuran en la ficha del producto, el presupuesto o la factura. No cubren los daños por mal uso, instalación no conforme realizada por un tercero, falta de mantenimiento, modificación del equipo o hechos externos (rayos, inundaciones, etc.).",
+          "Suneth responde de los daños directos probados que le sean imputables. No responde de los daños indirectos ni de las diferencias con la producción o los ahorros indicados como estimación, salvo disposición legal en contrario. Nada en estas condiciones limita los derechos que la ley le reconoce."
+        ]
+      },
+      "ip": {
+        "title": "Propiedad intelectual",
+        "summary": "Protección de los textos, imágenes, logotipos y elementos del sitio.",
+        "body": [
+          "Los textos, imágenes, vídeos, logotipos, gráficos, la estructura y el código del sitio pertenecen a Suneth o a sus socios y están protegidos por el derecho de propiedad intelectual.",
+          "Queda prohibida cualquier reproducción, representación o reutilización, total o parcial, sin autorización escrita previa. Las marcas y logotipos de terceros que aparecen en el sitio pertenecen a sus respectivos propietarios.",
+          "Puede consultar el sitio e imprimir páginas para un uso estrictamente personal."
+        ]
+      },
+      "data": {
+        "title": "Datos personales",
+        "summary": "Protección y uso de la información de los clientes.",
+        "body": [
+          "Suneth recoge los datos necesarios para gestionar su cuenta, sus pedidos y sus solicitudes de presupuesto: identidad, datos de contacto, direcciones de entrega e información sobre su proyecto.",
+          "Estos datos sirven para tramitar sus pedidos, responder a sus solicitudes, hacer el seguimiento y, con su consentimiento, enviarle información. Se confían a proveedores técnicos (alojamiento, autenticación) y no se venden.",
+          "Conforme al RGPD, usted tiene derecho de acceso, rectificación, supresión, limitación, oposición y portabilidad. Puede gestionar parte de sus datos desde su perfil o escribirnos con los datos del apartado Contacto.",
+          "Para más detalles, consulte nuestra política de privacidad y nuestra política de cookies."
+        ]
+      },
+      "law": {
+        "title": "Ley aplicable y litigios",
+        "summary": "Legislación aplicable y resolución de conflictos.",
+        "body": [
+          "Estas condiciones se rigen por el derecho francés. Si surge algún problema, contacte primero con Suneth para buscar una solución amistosa.",
+          "Si es consumidor, puede recurrir gratuitamente a un mediador de consumo y conserva las disposiciones protectoras del país donde reside. A falta de acuerdo, los tribunales competentes son los designados por la ley.",
+          "Si una cláusula se declara nula, las demás siguen en vigor."
+        ]
+      },
+      "contact": {
+        "title": "Contacto",
+        "summary": "Datos de contacto para consultas legales.",
+        "body": [
+          "Para cualquier consulta legal o sobre estas condiciones, puede contactarnos aquí:"
+        ]
+      }
+    }
+  },
+  "privacy": {
+    "eyebrow": "SUNETH ENERGY · LEGAL",
+    "title": "Privacy Policy",
+    "subtitle": "Su privacidad es importante para nosotros.",
+    "lead": "Descubra cómo Suneth Energy recoge, utiliza, protege y gestiona sus datos personales.",
+    "updated": "Última actualización: {{date}}",
+    "summaryTitle": "Su privacidad de un vistazo",
+    "learnMore": "Más información",
+    "tocTitle": "Índice",
+    "tocAria": "Índice de la política de privacidad",
+    "summary": {
+      "protection": {
+        "title": "Protección de datos",
+        "text": "Sus datos sirven para gestionar su cuenta, sus pedidos y sus solicitudes. Nunca se venden."
+      },
+      "security": {
+        "title": "Seguridad de la información",
+        "text": "Conexión cifrada, acceso limitado a sus propios datos y una contraseña que Suneth nunca puede leer."
+      },
+      "rights": {
+        "title": "Sus derechos y controles",
+        "text": "Acceso, corrección, supresión, portabilidad: ejérzalos desde su perfil o escribiéndonos."
+      },
+      "cookies": {
+        "title": "Gestión de cookies",
+        "text": "Solo se usa lo necesario para el sitio: inicio de sesión, carrito e idioma."
+      }
+    },
+    "contact": {
+      "title": "¿Preguntas sobre su privacidad?",
+      "text": "Nuestro equipo está disponible para responder a sus preguntas sobre su información personal.",
+      "button": "Contactar con nuestro equipo"
+    },
+    "sections": {
+      "intro": {
+        "title": "Introducción",
+        "summary": "Quiénes somos y para qué sirve esta política.",
+        "body": [
+          "Suneth Energy («Suneth») respeta su privacidad. Esta política explica qué datos personales tratamos cuando usa nuestro sitio, crea una cuenta, compra productos o solicita un presupuesto, por qué los tratamos y cómo puede controlarlos.",
+          "Suneth es el responsable del tratamiento de estos datos. Nuestros datos de contacto figuran en el apartado «Contacto».",
+          "Esta política complementa nuestras condiciones generales de uso y de venta."
+        ]
+      },
+      "collect": {
+        "title": "Datos que recogemos",
+        "summary": "Las categorías de datos que tratamos.",
+        "body": [
+          "Cuenta y perfil: nombre, correo electrónico, tipo de cuenta (particular o empresa), idioma y, si los facilita, teléfono, país, foto, empresa y sector de actividad.",
+          "Pedidos y entrega: productos pedidos, direcciones de entrega y modos de entrega y de pago elegidos. En los pagos con tarjeta solo pueden conservarse las cuatro últimas cifras, nunca el número completo ni el código de seguridad.",
+          "Proyecto y presupuestos: información sobre su edificio, su consumo, su presupuesto y sus plazos, así como el mensaje que nos envía.",
+          "Preferencias y actividad: preferencias de notificación y de contacto, actividad reciente de su cuenta y notificaciones.",
+          "Datos técnicos: información almacenada en su navegador (carrito, perfil elegido, idioma) y datos de conexión necesarios para el funcionamiento y la seguridad del sitio.",
+          "Su contraseña la gestiona nuestro servicio de autenticación: Suneth no puede leerla y no se guarda en su perfil."
+        ]
+      },
+      "use": {
+        "title": "Cómo usamos sus datos",
+        "summary": "Las finalidades de nuestros tratamientos.",
+        "body": [
+          "Crear y gestionar su cuenta y permitirle iniciar sesión.",
+          "Tramitar, entregar y seguir sus pedidos, emitir facturas y gestionar cancelaciones, devoluciones y reembolsos.",
+          "Responder a sus solicitudes de presupuesto y de contacto y preparar una propuesta adaptada a su proyecto.",
+          "Informarle sobre el estado de sus solicitudes y pedidos (notificaciones), según sus preferencias.",
+          "Con su consentimiento, enviarle consejos, novedades u ofertas. Puede cambiar estas opciones en cualquier momento desde su perfil.",
+          "Garantizar la seguridad del sitio, prevenir el fraude y mejorar nuestros servicios."
+        ]
+      },
+      "legal": {
+        "title": "Base jurídica del tratamiento",
+        "summary": "Por qué la ley nos permite tratar sus datos.",
+        "body": [
+          "Ejecución del contrato: gestionar su cuenta, pedidos, entregas y reembolsos.",
+          "Medidas precontractuales: responder a sus solicitudes de presupuesto.",
+          "Obligaciones legales: facturación, contabilidad y derecho del consumo.",
+          "Interés legítimo: seguridad del sitio, prevención del fraude y mejora del servicio, respetando sus derechos.",
+          "Consentimiento: comunicaciones comerciales opcionales y cookies no esenciales. Puede retirarlo en cualquier momento."
+        ]
+      },
+      "share": {
+        "title": "Cómo compartimos sus datos",
+        "summary": "Quién puede acceder a su información.",
+        "body": [
+          "No vendemos sus datos personales.",
+          "Son accesibles al equipo de Suneth autorizado para tramitar sus pedidos y solicitudes.",
+          "Los compartimos con proveedores que actúan por nuestra cuenta (alojamiento y base de datos, autenticación, transporte, pago). Solo pueden usarlos siguiendo nuestras instrucciones.",
+          "Podemos comunicarlos a una autoridad cuando la ley lo exija, o a un sucesor en caso de reorganización de la empresa."
+        ]
+      },
+      "retention": {
+        "title": "Conservación de los datos",
+        "summary": "Durante cuánto tiempo se guardan sus datos.",
+        "body": [
+          "Conservamos sus datos el tiempo necesario para las finalidades indicadas.",
+          "Los datos de la cuenta se conservan mientras esta esté activa. Los datos de pedidos y facturación se conservan durante el plazo que exige la ley, por lo general 10 años para los documentos contables.",
+          "Las solicitudes de presupuesto y de contacto se conservan por lo general hasta 3 años después de nuestro último contacto.",
+          "Transcurridos estos plazos, los datos se suprimen o se anonimizan."
+        ]
+      },
+      "security": {
+        "title": "Seguridad de los datos",
+        "summary": "Las medidas que protegen su información.",
+        "body": [
+          "Aplicamos medidas técnicas y organizativas adecuadas: conexión cifrada (HTTPS), autenticación segura, reglas de acceso que limitan a cada usuario a sus propios datos y acceso restringido del equipo.",
+          "Ningún método de transmisión o almacenamiento es totalmente seguro. Elija una contraseña larga y única, no la comparta y avísenos si observa actividad sospechosa.",
+          "En caso de violación de datos que suponga un riesgo para usted, se lo comunicaremos a usted y a la autoridad competente en los términos previstos por la ley."
+        ]
+      },
+      "cookies": {
+        "title": "Cookies y tecnologías de seguimiento",
+        "summary": "Lo que el sitio guarda en su navegador.",
+        "body": [
+          "El sitio utiliza el almacenamiento de su navegador (cookies y almacenamiento local) estrictamente necesario para su funcionamiento: sesión de inicio, carrito, perfil elegido (particular o empresa) e idioma.",
+          "Estos elementos no se usan para publicidad ni para seguir su navegación en otros sitios. Puede borrarlos en los ajustes de su navegador, pero algunas funciones (inicio de sesión, carrito) dejarán de funcionar correctamente.",
+          "Si añadimos una herramienta de medición de audiencia o de publicidad, le pediremos su consentimiento previamente y actualizaremos esta política."
+        ]
+      },
+      "rights": {
+        "title": "Sus derechos",
+        "summary": "Los derechos que puede ejercer.",
+        "body": [
+          "Usted tiene derecho de acceso, rectificación, supresión, limitación, oposición y portabilidad, el derecho a retirar su consentimiento en cualquier momento y a establecer directrices sobre sus datos tras su fallecimiento.",
+          "Desde su perfil puede consultar y modificar su información, descargar sus datos y restablecer su área.",
+          "Para ejercer sus derechos o solicitar la supresión de su cuenta, escríbanos a la dirección indicada al final de esta página. Respondemos en un plazo de un mes y podemos pedirle que acredite su identidad.",
+          "Si considera que no se respetan sus derechos, puede presentar una reclamación ante la CNIL (cnil.fr) o ante la autoridad de protección de datos de su país."
+        ]
+      },
+      "thirdparty": {
+        "title": "Servicios de terceros",
+        "summary": "Los proveedores y servicios externos que utilizamos.",
+        "body": [
+          "Alojamiento, base de datos y autenticación: utilizamos los servicios Firebase de Google para gestionar las cuentas y guardar sus perfiles, pedidos y solicitudes de presupuesto.",
+          "Inicio de sesión con Google o Apple: si elige estas opciones, recibimos de ellos su nombre y su correo electrónico. Se aplica su propia política de privacidad.",
+          "Fuentes y contenidos externos: el sitio carga fuentes (Google Fonts) e imágenes desde servidores de terceros, que pueden recibir su dirección IP e información técnica de navegación.",
+          "El formulario de contacto de la página de inicio abre su aplicación de correo: el mensaje se envía entonces a través de su propio servicio de correo. Los enlaces a sitios de terceros (redes sociales, por ejemplo) se rigen por la política de esos sitios."
+        ]
+      },
+      "transfers": {
+        "title": "Transferencias internacionales",
+        "summary": "Cuando los datos salen de la Unión Europea.",
+        "body": [
+          "Algunos de nuestros proveedores, como Google, pueden tratar datos fuera del Espacio Económico Europeo, en particular en Estados Unidos.",
+          "En ese caso, nos aseguramos de que la transferencia esté amparada por garantías adecuadas: una decisión de adecuación de la Comisión Europea o cláusulas contractuales tipo."
+        ]
+      },
+      "children": {
+        "title": "Privacidad de los menores",
+        "summary": "Nuestra postura sobre los datos de menores.",
+        "body": [
+          "Nuestros servicios están dirigidos a adultos. El sitio no está destinado a menores de 15 años y no recogemos sus datos a sabiendas.",
+          "Si cree que un menor nos ha facilitado datos, contáctenos y los suprimiremos."
+        ]
+      },
+      "changes": {
+        "title": "Cambios en esta política",
+        "summary": "Cómo le informamos de los cambios.",
+        "body": [
+          "Podemos modificar esta política, por ejemplo si cambian nuestros servicios o la ley. La fecha de la última actualización figura al principio de la página.",
+          "En caso de cambio importante, se lo comunicaremos por un medio adecuado (mensaje en el sitio o correo electrónico)."
+        ]
+      },
+      "contact": {
+        "title": "Contacto",
+        "summary": "Cómo contactar con Suneth sobre sus datos personales.",
+        "body": [
+          "Para cualquier consulta sobre esta política o sobre sus datos, escríbanos al correo electrónico indicado a continuación o a la dirección postal de Suneth Energy."
+        ]
+      }
+    }
+  },
+  "cookiePolicy": {
+    "eyebrow": "SUNETH ENERGY · LEGAL",
+    "title": "Cookie Policy",
+    "subtitle": "Cómo usamos las cookies",
+    "lead": "Descubra cómo Suneth Energy utiliza cookies y tecnologías similares para mejorar su experiencia de navegación.",
+    "updated": "Última actualización: {{date}}",
+    "overview": {
+      "title": "Entender las cookies",
+      "body": [
+        "Las cookies son pequeños archivos que se guardan en su dispositivo cuando visita un sitio web. Sirven, entre otras cosas, para recordar sus preferencias y facilitar su navegación.",
+        "Hablamos de «cookies» también para referirnos a tecnologías similares, como el almacenamiento local de su navegador, que Suneth usa por ejemplo para recordar el contenido de su carrito.",
+        "Algunos elementos son indispensables para el funcionamiento del sitio; los demás son opcionales y solo se usan con su consentimiento."
+      ]
+    },
+    "types": {
+      "title": "¿Qué tipos de cookies utilizamos?",
+      "used": "En uso actualmente",
+      "unused": "No se utilizan actualmente",
+      "items": {
+        "necessary": {
+          "title": "Cookies estrictamente necesarias",
+          "text": "Indispensables para el funcionamiento del sitio, el inicio de sesión y el carrito."
+        },
+        "functional": {
+          "title": "Cookies funcionales",
+          "text": "Recuerdan las preferencias, el idioma y los ajustes de navegación."
+        },
+        "analytics": {
+          "title": "Cookies de análisis",
+          "text": "Ayudan a entender la afluencia y el uso del sitio."
+        },
+        "marketing": {
+          "title": "Cookies de marketing",
+          "text": "Permiten medir las campañas publicitarias y, en su caso, personalizar los anuncios."
+        }
+      }
+    },
+    "table": {
+      "title": "Las cookies que utilizamos",
+      "text": "Estos son los elementos que el sitio guarda en su navegador.",
+      "name": "Nombre",
+      "category": "Categoría",
+      "purpose": "Finalidad",
+      "duration": "Duración",
+      "note": "Hoy no se utiliza ninguna cookie de análisis ni de marketing. Si añadimos alguna, esta lista se actualizará y se le pedirá su consentimiento antes de instalar nada.",
+      "rows": {
+        "cart": "Guarda el contenido de su carrito entre visitas.",
+        "auth": "Mantiene su sesión iniciada (servicio Firebase de Google).",
+        "consent": "Recuerda sus elecciones sobre cookies.",
+        "audience": "Recuerda el perfil elegido (particular o empresa).",
+        "lang": "Recuerda el idioma del sitio."
+      },
+      "durations": {
+        "untilCleared": "Hasta que se borre",
+        "untilSignOut": "Hasta cerrar la sesión"
+      }
+    },
+    "thirdparty": {
+      "title": "Servicios de terceros",
+      "text": "Algunos servicios externos integrados en el sitio pueden instalar sus propias cookies o recibir información técnica, como su dirección IP. Estos son los que utilizamos. Hoy el sitio no integra ninguna herramienta de estadísticas, vídeo externo ni publicidad.",
+      "items": [
+        {
+          "title": "Firebase (Google)",
+          "text": "Inicio de sesión, cuentas y almacenamiento de perfiles, pedidos y solicitudes de presupuesto."
+        },
+        {
+          "title": "Inicio de sesión con Google o Apple",
+          "text": "Si elige estas opciones, se abre una ventana de esos servicios que puede usar sus propias cookies."
+        },
+        {
+          "title": "Google Fonts",
+          "text": "Las fuentes del sitio se cargan desde los servidores de Google."
+        },
+        {
+          "title": "Imágenes alojadas en otros sitios",
+          "text": "Algunas imágenes del sitio las sirven alojamientos o redes de distribución externos."
+        }
+      ]
+    },
+    "manage": {
+      "title": "Gestione sus preferencias de cookies",
+      "text": "Puede elegir las categorías de cookies que acepta.",
+      "always": "Siempre activas",
+      "necessary": {
+        "title": "Cookies necesarias",
+        "text": "Inicio de sesión, carrito y memorización de sus elecciones. No se pueden desactivar."
+      },
+      "functional": {
+        "title": "Cookies funcionales",
+        "text": "Recuerdan su perfil (particular o empresa) y el idioma del sitio."
+      },
+      "analytics": {
+        "title": "Cookies de análisis",
+        "text": "Hoy no se utiliza ninguna herramienta de este tipo: su elección se aplicará si añadimos una."
+      },
+      "marketing": {
+        "title": "Cookies de marketing",
+        "text": "Hoy no se utiliza ninguna herramienta de este tipo: su elección se aplicará si añadimos una."
+      },
+      "save": "Guardar mis elecciones",
+      "acceptAll": "Aceptar todo",
+      "refuseAll": "Rechazar todo",
+      "saved": "Sus preferencias se han guardado ✓"
+    },
+    "more": {
+      "title": "Más información sobre las cookies",
+      "browser": {
+        "title": "Cómo desactivar las cookies en su navegador",
+        "body": [
+          "Puede bloquear o eliminar las cookies en los ajustes de su navegador (Chrome, Firefox, Safari, Edge…).",
+          "Atención: bloquear los elementos necesarios impide que el inicio de sesión y el carrito funcionen correctamente."
+        ]
+      },
+      "withdraw": {
+        "title": "Cómo retirar su consentimiento",
+        "body": [
+          "Vuelva al apartado «Gestione sus preferencias de cookies» de esta página, modifique sus elecciones y guárdelas. Su elección se aplica de inmediato y puede cambiarla en cualquier momento."
+        ]
+      },
+      "changes": {
+        "title": "Cambios en esta política de cookies",
+        "body": [
+          "Podemos actualizar esta política, por ejemplo si añadimos una herramienta. La fecha de la última actualización figura al principio de la página. Si se añade una nueva cookie opcional, le pediremos su consentimiento."
+        ]
+      },
+      "privacy": "Para saber cómo tratamos sus datos personales, consulte nuestra",
+      "privacyLink": "política de privacidad."
+    },
+    "contact": {
+      "title": "¿Necesita ayuda con sus ajustes de cookies?",
+      "text": "Contacte con nuestro equipo para cualquier pregunta sobre cookies y su privacidad.",
+      "button": "Contáctenos"
+    }
+  },
+  "cookieBanner": {
+    "title": "Cookies",
+    "text": "Usamos lo necesario para que el sitio funcione. Con su consentimiento, también recordamos sus preferencias (perfil, idioma).",
+    "accept": "Aceptar todo",
+    "refuse": "Rechazar",
+    "customize": "Personalizar"
+  },
+  "startPage": {
+    "badges": [
+      "Gratis",
+      "Sin compromiso",
+      "Respuesta en 48 h"
+    ],
+    "cta": "Solicitar mi presupuesto",
+    "estimateReady": "Su estimación ya estará rellenada en el formulario.",
+    "ctaEstimate": "Solicitar mi presupuesto con esta estimación",
+    "tryEstimate": "Hacer la estimación",
+    "estimate": {
+      "eyebrow": "Estimación rápida",
+      "title": "Tres preguntas, un orden de magnitud",
+      "text": "El resultado es orientativo: no sustituye el estudio de un asesor, pero le da una primera idea.",
+      "bill": "Factura mensual de electricidad (€)",
+      "billPlaceholder": "Ej.: 120",
+      "roof": "Tejado disponible (m²)",
+      "roofPlaceholder": "Ej.: 40",
+      "choose": "Elegir…",
+      "empty": "Indique su tipo de edificio y su factura para ver el resultado.",
+      "power": "Potencia recomendada",
+      "powerValue": "{{kwp}} kWp · {{panels}} paneles",
+      "production": "Producción anual",
+      "productionValue": "{{value}} kWh",
+      "savings": "Ahorro estimado",
+      "savingsValue": "{{value}} € al año",
+      "coverage": "Parte de su consumo cubierta",
+      "limited": "Su tejado limita el número de paneles: un asesor estudiará otras opciones.",
+      "note": "Estimación orientativa, sin ayudas ni variaciones del precio de la energía."
+    },
+    "stepsTitle": "Cómo funciona",
+    "stepsLabel": "Las etapas",
+    "receiveTitle": "Lo que recibe",
+    "receiveLabel": "Su expediente",
+    "promisesLabel": "Nuestros compromisos",
+    "promisesTitle": "Lo que puede esperar de nosotros",
+    "prepareTitle": "Qué preparar",
+    "prepareLabel": "Antes de empezar",
+    "prepareText": "Nada es obligatorio: cuanto más preciso sea, más precisa será nuestra propuesta.",
+    "faqLabel": "Preguntas frecuentes",
+    "faqTitle": "Antes de empezar",
+    "finalTitle": "¿Listo para pasarse a la solar?",
+    "estimateMessage": "Estimación rápida: unos {{kwp}} kWp ({{panels}} paneles), producción estimada {{production}} kWh al año, ahorro orientativo {{savings}} € al año. Tejado disponible: {{roof}} m².",
+    "particuliers": {
+      "eyebrow": "Empezar mi transición",
+      "title": "Empiece su transición solar",
+      "text": "Prepare su proyecto en unos minutos: una estimación rápida y después una solicitud de presupuesto adaptada a su vivienda.",
+      "housingLabel": "Tipo de vivienda",
+      "steps": [
+        {
+          "title": "Usted describe su proyecto",
+          "text": "Algunos datos sobre su vivienda y su consumo."
+        },
+        {
+          "title": "Un asesor lo estudia",
+          "text": "Analiza su tejado, su consumo y sus objetivos."
+        },
+        {
+          "title": "Usted recibe una propuesta",
+          "text": "Una oferta clara, sin compromiso, adaptada a su situación."
+        }
+      ],
+      "receive": [
+        {
+          "title": "Un estudio personalizado",
+          "text": "Dimensionamiento de la instalación según su tejado y su consumo.",
+          "points": [
+            "Análisis de su tejado",
+            "Análisis de su consumo",
+            "Dimensionamiento de la instalación"
+          ]
+        },
+        {
+          "title": "Un presupuesto detallado",
+          "text": "Material, instalación, trámites: cada partida está explicada.",
+          "points": [
+            "Material e instalación",
+            "Trámites administrativos",
+            "Cada partida explicada"
+          ]
+        },
+        {
+          "title": "Un acompañamiento completo",
+          "text": "Le acompañamos hasta la puesta en marcha de sus paneles.",
+          "points": [
+            "Un asesor dedicado",
+            "Seguimiento de la instalación",
+            "Puesta en marcha de sus paneles"
+          ]
+        }
+      ],
+      "prepare": [
+        "Una factura de electricidad reciente",
+        "La dirección del proyecto",
+        "La superficie aproximada de su tejado"
+      ],
+      "faq": [
+        {
+          "q": "¿La solicitud de presupuesto es realmente gratuita?",
+          "a": "Sí. La solicitud y el presupuesto son gratuitos y sin compromiso."
+        },
+        {
+          "q": "¿Cuándo me contactarán?",
+          "a": "Un asesor le responde en 48 h laborables, por correo electrónico o por teléfono."
+        },
+        {
+          "q": "¿La estimación me compromete?",
+          "a": "No. Es orientativa: el estudio preciso lo realizan nuestros asesores."
+        },
+        {
+          "q": "¿Debo crear una cuenta?",
+          "a": "Se le pide iniciar sesión al enviar el presupuesto, para seguir su solicitud en su espacio. Su estimación se conserva."
+        }
+      ],
+      "finalText": "Envíe su solicitud en dos minutos, gratis y sin compromiso.",
+      "promises": [
+        {
+          "title": "Respuesta en 48 h",
+          "text": "Un asesor le contesta enseguida, por correo electrónico o por teléfono."
+        },
+        {
+          "title": "Gratis y sin compromiso",
+          "text": "La solicitud y el presupuesto no le comprometen a nada."
+        },
+        {
+          "title": "Un interlocutor dedicado",
+          "text": "El mismo asesor sigue su proyecto de principio a fin."
+        },
+        {
+          "title": "Seguimiento hasta la puesta en marcha",
+          "text": "Estudio, trámites, instalación: estamos a su lado."
+        }
+      ]
+    },
+    "entreprises": {
+      "eyebrow": "Empezar mi transición",
+      "title": "Lance la transición solar de su actividad",
+      "text": "Estime el potencial de su sitio en unos clics y solicite una propuesta adaptada a su consumo.",
+      "housingLabel": "Tipo de sitio",
+      "steps": [
+        {
+          "title": "Usted describe su sitio",
+          "text": "Actividad, edificios, consumo: lo esencial para definir el proyecto."
+        },
+        {
+          "title": "Un asesor lo estudia",
+          "text": "Evalúa la cubierta, el perfil de consumo y el potencial de autoconsumo."
+        },
+        {
+          "title": "Usted recibe una propuesta",
+          "text": "Una oferta valorada, con el retorno de la inversión esperado."
+        }
+      ],
+      "receive": [
+        {
+          "title": "Un estudio del sitio",
+          "text": "Dimensionamiento según sus cubiertas, sus cargas y sus horarios.",
+          "points": [
+            "Análisis de sus cubiertas",
+            "Perfil de consumo y horarios",
+            "Potencial de autoconsumo"
+          ]
+        },
+        {
+          "title": "Un presupuesto detallado",
+          "text": "Potencia, material, instalación y conexión: todo está valorado.",
+          "points": [
+            "Potencia y material",
+            "Instalación y conexión",
+            "Retorno de la inversión"
+          ]
+        },
+        {
+          "title": "Un acompañamiento completo",
+          "text": "Trámites, instalación y puesta en marcha, con un interlocutor dedicado.",
+          "points": [
+            "Un responsable dedicado",
+            "Trámites e instalación",
+            "Puesta en marcha"
+          ]
+        }
+      ],
+      "prepare": [
+        "Sus facturas de electricidad de los últimos 12 meses",
+        "La dirección y el tipo de sitio",
+        "La superficie de cubierta o terreno disponible"
+      ],
+      "faq": [
+        {
+          "q": "¿La solicitud de presupuesto es gratuita?",
+          "a": "Sí. La solicitud y el estudio preliminar son gratuitos y sin compromiso."
+        },
+        {
+          "q": "¿Cuándo me contactarán?",
+          "a": "Un asesor le responde en 48 h laborables, por correo electrónico o por teléfono."
+        },
+        {
+          "q": "¿La estimación es contractual?",
+          "a": "No. Da un orden de magnitud: la valoración final sigue al estudio de su sitio."
+        },
+        {
+          "q": "¿Debo crear una cuenta?",
+          "a": "Se le pide iniciar sesión al enviar el presupuesto, para seguir su solicitud en su espacio. Su estimación se conserva."
+        }
+      ],
+      "finalText": "Envíe su solicitud en dos minutos, gratis y sin compromiso.",
+      "promises": [
+        {
+          "title": "Respuesta en 48 h",
+          "text": "Un asesor le contesta enseguida, por correo electrónico o por teléfono."
+        },
+        {
+          "title": "Estudio preliminar gratuito",
+          "text": "La solicitud y el estudio preliminar no le comprometen a nada."
+        },
+        {
+          "title": "Un responsable para su proyecto",
+          "text": "Un solo interlocutor para sus equipos técnicos y financieros."
+        },
+        {
+          "title": "Una valoración clara",
+          "text": "Potencia, material, instalación, conexión y retorno de la inversión."
+        }
+      ]
+    },
+    "cards": {
+      "projectTitle": "Su proyecto solar",
+      "projectSub": "Arranque en curso",
+      "progress": "Progreso",
+      "progressValue": "Etapa 1 de 3",
+      "advisorTitle": "Su asesor Suneth",
+      "advisorSub": "Estudio gratuito",
+      "advisorBadge": "En 48 h",
+      "chartTitle": "Producción solar",
+      "chartBadge": "Ejemplo",
+      "chartNote": "Ilustración a lo largo del año",
+      "timeValue": "48 h",
+      "timeLabel": "Plazo de respuesta",
+      "studyTitle": "Estudio de su proyecto",
+      "studyText": "Un asesor analiza su tejado y su consumo."
+    },
+    "more": [
+      {
+        "title": "Estimación en 3 preguntas",
+        "text": "Un orden de magnitud de potencia y ahorro, sin enviar nada."
+      },
+      {
+        "title": "Estimación conservada",
+        "text": "Se incorpora automáticamente a su solicitud de presupuesto."
+      }
+    ],
+    "featuresLabel": "Nuestro método",
+    "featuresTitle": "Todo para empezar bien",
+    "featuresText": "Gratis, rápido y sin compromiso: un camino sencillo, de su primera pregunta a la propuesta.",
+    "stepsText": "Un camino sencillo, desde su descripción hasta la propuesta de nuestros asesores.",
+    "receiveText": "Una oferta completa, gratuita y sin compromiso, del estudio a la puesta en marcha."
+  },
+  "authPrompt": {
+    "close": "Cerrar",
+    "login": "Iniciar sesión",
+    "signup": "Crear una cuenta",
+    "reasons": {
+      "quote": {
+        "title": "Inicia sesión para solicitar un presupuesto",
+        "text": "Tu solicitud quedará vinculada a tu cuenta y podrás seguirla desde tu espacio."
+      },
+      "checkout": {
+        "title": "Inicia sesión para hacer tu pedido",
+        "text": "Tu carrito se conserva. Inicia sesión o crea una cuenta para completar tu pedido."
+      },
+      "contact": {
+        "title": "Inicia sesión para escribirnos",
+        "text": "Para enviar tu mensaje, inicia sesión o crea una cuenta. Lo que escribiste se conserva."
+      },
+      "profile": {
+        "title": "Inicia sesión para acceder a tu espacio",
+        "text": "Encuentra tu perfil, tus pedidos y tus solicitudes de presupuesto en un solo lugar."
+      }
+    }
+  },
+  "windAi": {
+    "marqueeAria": "Socios",
+    "hero": {
+      "label": "(Suneth) — PARA ILUMINAR",
+      "titleLead": "Energía limpia que",
+      "titleAccent": "sigue al sol.",
+      "text": "Suneth diseña, construye y opera parques eólicos controlados por inteligencia artificial: la IA prevé el viento, anticipa averías y ajusta cada aerogenerador, desde pequeñas turbinas hasta campos marinos.",
+      "cta": "Iniciar un proyecto",
+      "secondary": "Descubrir Apexity AI",
+      "imageAlt": "Aerogenerador blanco sobre un cielo azul con nubes",
+      "irradiance": "Irradiancia 312 W/m²",
+      "live": "EN VIVO · PARQUE EÓLICO NORTE 01",
+      "liveValue": "38,6",
+      "forecast": "▲ 12,4 % por encima de la previsión",
+      "gridLabel": "EN LA RED SUNETH · HOY",
+      "generatedValue": "1284",
+      "generated": "MWh generados",
+      "avoidedValue": "612",
+      "avoided": "t de CO₂ evitadas",
+      "sitesLabel": "SITIOS EN VIVO",
+      "sites": [
+        {
+          "name": "Tejados Lyon",
+          "value": "4,2 MW"
+        },
+        {
+          "name": "Parque eólico Norte 01",
+          "value": "38,6 MW"
+        },
+        {
+          "name": "Solar flotante",
+          "value": "12,1 MW"
+        },
+        {
+          "name": "Eólica marina",
+          "value": "186 MW"
+        },
+        {
+          "name": "Almacenamiento Burdeos",
+          "value": "64 MWh"
+        }
+      ]
+    },
+    "about": {
+      "imageAlt": "Técnica con casco y tableta frente a un aerogenerador",
+      "play": "Ver vídeo",
+      "badge": "Sobre Suneth",
+      "text": "En Suneth ponemos la inteligencia artificial al servicio de la energía eólica. Nuestro equipo diseña aerogeneradores y herramientas de IA que prevén el viento, detectan averías antes de que ocurran y producen más electricidad limpia."
+    },
+    "platform": {
+      "title": "Una plataforma de IA eólica para todos",
+      "themeAria": "Pasar el panel al modo oscuro",
+      "user": "James Workman",
+      "perfTitle": "Seguimiento del rendimiento",
+      "addWidget": "Añadir widget",
+      "createReport": "Crear informe",
+      "tabs": {
+        "dashboard": "Panel",
+        "windmills": "Aerogeneradores",
+        "analytics": "Análisis",
+        "monitoring": "Seguimiento"
+      },
+      "weather": {
+        "title": "Tiempo de hoy",
+        "height": "436 - Metros",
+        "calm": "Tiempo en calma",
+        "windy": "Tiempo ventoso",
+        "rotation": "Rotación de la turbina"
+      },
+      "chart": {
+        "title": "Producción eólica y viento previsto por la IA",
+        "gen": "Gen",
+        "months": [
+          "Mar",
+          "Abr",
+          "May",
+          "Jun",
+          "Jul",
+          "Ago",
+          "Sep",
+          "Oct",
+          "Nov",
+          "Dic"
+        ],
+        "periods": {
+          "daily": "Diario",
+          "weekly": "Semanal",
+          "monthly": "Mensual"
+        }
+      },
+      "vawt": {
+        "eyebrow": "Energía renovable",
+        "title": "Aerogenerador de eje vertical (VAWT)",
+        "meter": "Metros",
+        "efficiency": "Eficiencia"
+      },
+      "balance": {
+        "title": "Balance energético neto",
+        "difference": "La diferencia entre ambas",
+        "produced": "Producida",
+        "consumed": "Consumida",
+        "estimate": "Estimada",
+        "details": "Ver el detalle"
+      },
+      "solar": {
+        "title": "Puntos de paneles solares",
+        "highlights": "Lo más destacado del mes",
+        "capacity": "Capacidad",
+        "panels": {
+          "xavier": "Panel Xavier",
+          "dayo": "Panel Dayo",
+          "garden": "Panel Jardín",
+          "total": "Total usado"
+        }
+      }
+    },
+    "maintenance": {
+      "eyebrow": "MANTENIMIENTO PREDICTIVO",
+      "title": "La IA cuida el mantenimiento de sus aerogeneradores",
+      "question": "¿Y si su aerogenerador pudiera avisarle antes de averiarse?",
+      "text": "Como el salpicadero de un coche, un aerogenerador envía miles de mediciones. La IA las lee de forma continua y señala cualquier desviación.",
+      "imageAlt": "Aerogenerador frente a unas montañas",
+      "learn": "Saber más",
+      "card": "Mantenimiento guiado por IA",
+      "features": [
+        {
+          "title": "Más producción",
+          "text": "La IA ajusta la orientación y el ángulo de las palas para que cada aerogenerador capte el máximo de viento."
+        },
+        {
+          "title": "Mayor vida útil",
+          "text": "Al detectar pronto el desgaste de palas y multiplicadora, la IA evita averías graves y alarga la vida de las turbinas."
+        }
+      ]
+    },
+    "insights": {
+      "items": [
+        {
+          "title": "La IA que lee el viento",
+          "text": "Modelos de aprendizaje combinan clima, relieve e historial del parque para prever la velocidad del viento hora a hora."
+        },
+        {
+          "title": "Energía eólica: electrificar el mundo",
+          "text": "Alcanzar la neutralidad de carbono exige multiplicar la eólica, y la IA ayuda a cada parque a producir más con las mismas turbinas."
+        },
+        {
+          "title": "Parques que se vigilan solos",
+          "text": "Sensores, drones y visión por computador permiten a la IA inspeccionar las palas y señalar una grieta antes de que crezca."
+        }
+      ],
+      "tags": [
+        "Nueva energía",
+        "Renovable",
+        "2026"
+      ]
+    },
+    "empower": {
+      "title": "Impulsando las ambiciones sostenibles del futuro",
+      "text": "Líder en eólica inteligente: combinamos turbinas, sensores e inteligencia artificial para producir más electricidad limpia con menos paradas.",
+      "imageAlt": "Ingeniero con un portátil frente a un aerogenerador",
+      "cards": [
+        {
+          "title": "Explorar proyectos",
+          "text": "La IA estudia el viento de su emplazamiento para estimar su potencial eólico antes de instalar nada."
+        },
+        {
+          "title": "Datos estadísticos",
+          "text": "Cada giro de pala genera datos: la IA los convierte en decisiones claras."
+        },
+        {
+          "title": "Cero emisiones",
+          "text": "Un aerogenerador controlado por IA produce electricidad sin emisiones y con menos paradas."
+        },
+        {
+          "title": "Energía limpia",
+          "text": "La IA ajusta cada turbina al viento del momento para convertir la máxima energía en electricidad limpia."
+        },
+        {
+          "title": "Superficie cubierta",
+          "text": "Nuestros modelos vigilan parques terrestres y marinos, en grandes superficies, desde una sola pantalla."
+        },
+        {
+          "title": "Capacidad en megavatios",
+          "text": "La IA optimiza la capacidad instalada para que cada megavatio esté disponible cuando la red lo necesita."
+        }
+      ]
+    },
+    "reviews": {
+      "title": "Algunas opiniones positivas de nuestros clientes",
+      "prev": "Opinión anterior",
+      "next": "Opinión siguiente",
+      "first": "[PRIMERO]",
+      "present": "[ACTUAL]",
+      "items": [
+        {
+          "name": "Esther Howard",
+          "role": "Responsable de planta",
+          "quote": "Gracias a la IA de Suneth, nuestro seguimiento eólico es simple y fiable: las previsiones de producción se confirmaron en los primeros meses."
+        },
+        {
+          "name": "Brooklyn Simmons",
+          "role": "Jefe de proyecto",
+          "quote": "Suneth ofrece herramientas de IA que prevén el viento, anticipan averías y optimizan cada turbina a un coste controlado."
+        },
+        {
+          "name": "Albert Stevano",
+          "role": "Ingeniero de energía",
+          "quote": "Una alerta predictiva detectó una anomalía en una multiplicadora antes de que la máquina se parara. Un equipo atento y un seguimiento ejemplar."
+        },
+        {
+          "name": "Jenny Wilson",
+          "role": "Directora técnica",
+          "quote": "Desde el estudio del viento hasta la puesta en marcha, la IA nos ahorró semanas: recomendamos Suneth sin dudarlo."
+        }
+      ]
+    },
+    "ai": {
+      "intro": {
+        "badge": "Apexity AI · gestión inteligente",
+        "title": "Gestiona tus aerogeneradores con IA, en un solo lugar",
+        "text": "Previsiones de producción, detección de averías e informes automáticos: la inteligencia artificial vigila tus instalaciones las 24 horas.",
+        "cta": "Probar gratis"
+      },
+      "cards": {
+        "progressTitle": "Inspección de palas",
+        "progressText": "Análisis de imágenes con IA · aerogenerador T-07",
+        "progress": "Progreso",
+        "person": "Camille Durand",
+        "personRole": "Ingeniera de IA · Parque Norte",
+        "time": "8 h 12",
+        "timeText": "Tiempo medio ahorrado por la IA",
+        "alertTitle": "Alerta predictiva",
+        "alertText": "La IA detectó una vibración anormal en la multiplicadora de T-07 y propone intervenir antes de la avería.",
+        "alertDate": "18 dic. 2026",
+        "chartTitle": "Previsión de producción",
+        "yearly": "Anual",
+        "result": "Resultado previsto por la IA",
+        "months": [
+          "Ene",
+          "Feb",
+          "Mar",
+          "Abr",
+          "May"
+        ]
+      },
+      "features": {
+        "badge": "Funciones de IA",
+        "title": "Todo lo que tu equipo eólico necesita, en un solo lugar",
+        "text": "Una solución todo en uno impulsada por IA para vigilar, prever y optimizar tus parques.",
+        "items": [
+          {
+            "title": "Mantenimiento predictivo",
+            "text": "La IA analiza vibraciones y temperaturas para prever una avería hasta 30 días antes de que ocurra."
+          },
+          {
+            "title": "Previsión de producción",
+            "text": "Modelos de aprendizaje cruzan el clima y el historial para anticipar tu producción hora a hora."
+          },
+          {
+            "title": "Planificación inteligente",
+            "text": "La IA propone los mejores momentos de intervención según el viento, los equipos y las piezas disponibles."
+          },
+          {
+            "title": "Optimización de palas",
+            "text": "Un control adaptativo ajusta el ángulo de las palas de forma continua para captar más energía."
+          },
+          {
+            "title": "Informes y análisis",
+            "text": "Informes redactados automáticamente por la IA convierten tus datos en decisiones claras."
+          },
+          {
+            "title": "Alertas y recordatorios",
+            "text": "Las alertas inteligentes te avisan solo cuando una acción es realmente útil."
+          }
+        ]
+      },
+      "collab": {
+        "badge": "IA colaborativa",
+        "title": "Una IA que trabaja a tu ritmo",
+        "text": "La IA sincroniza sensores, clima y equipos en tiempo real: cada medición, decisión y actualización se comparte al instante."
+      },
+      "track": {
+        "badge": "Seguimiento en vivo",
+        "title": "Sigue cada turbina en tiempo real",
+        "text": "La IA vigila cada aerogenerador desde la primera hasta la última vuelta de pala, señala las desviaciones y mantiene informado a todo el equipo en un solo lugar."
+      },
+      "tools": {
+        "title": "Conecta Apexity AI con tus herramientas diarias",
+        "text": "Conecta fácilmente supervisión, calendario, mensajería y archivos: la IA mantiene tu flujo de trabajo fluido y eficiente.",
+        "items": [
+          "Supervisión",
+          "Clima",
+          "Calendario",
+          "Correo",
+          "Alertas SMS",
+          "Archivos",
+          "Hoja de cálculo",
+          "Sensores",
+          "API"
+        ]
+      },
+      "pricing": {
+        "badge": "Tarifas",
+        "title": "Tarifas simples y transparentes",
+        "text": "Descubre y optimiza tus herramientas de IA eólica desde una sola plataforma potente.",
+        "period": "/mes",
+        "popular": "Plan popular",
+        "plans": [
+          {
+            "name": "Starter",
+            "text": "Para pequeños parques que empiezan con IA.",
+            "features": [
+              "Hasta 5 aerogeneradores vigilados",
+              "Previsiones de producción con IA",
+              "Alertas básicas",
+              "Informe mensual automático",
+              "Soporte por correo"
+            ],
+            "cta": "Empezar la prueba"
+          },
+          {
+            "name": "Growth",
+            "text": "Para operadores en pleno crecimiento.",
+            "features": [
+              "Aerogeneradores ilimitados",
+              "Mantenimiento predictivo avanzado",
+              "Planificación inteligente de intervenciones",
+              "Asistente de IA conversacional",
+              "Paneles personalizados"
+            ],
+            "cta": "Empezar la prueba gratis"
+          },
+          {
+            "name": "Enterprise",
+            "text": "Soluciones a medida para grandes organizaciones.",
+            "features": [
+              "Seguridad y cumplimiento reforzados",
+              "Responsable de cuenta dedicado",
+              "Integraciones personalizadas",
+              "Soporte 24 h/7 días",
+              "Modelos de IA entrenados con tus datos"
+            ],
+            "cta": "Contáctanos"
+          }
+        ]
+      },
+      "final": {
+        "badge": "Más de 20 000 horas de análisis con IA",
+        "title": "Empieza tu prueba gratuita hoy",
+        "demo": "Programar una demo"
+      }
+    },
+    "chat": {
+      "launcher": "Pregunta a la IA",
+      "title": "Apexity AI",
+      "status": "En línea · asistente eólico",
+      "close": "Cerrar el chat",
+      "welcome": "¡Hola! Soy el asistente de IA de Suneth. Pregúntame sobre energía eólica, mantenimiento predictivo o nuestros planes.",
+      "placeholder": "Escribe tu pregunta…",
+      "send": "Enviar",
+      "typing": "La IA está escribiendo…",
+      "note": "Asistente de demostración: las respuestas están pregrabadas.",
+      "fallback": "Todavía no tengo una respuesta precisa. Nuestro equipo puede ayudarte: pide un presupuesto o escríbenos desde la sección Contacto.",
+      "topics": [
+        {
+          "label": "¿Mantenimiento predictivo?",
+          "keywords": [
+            "mantenimiento",
+            "avería",
+            "averia",
+            "predict",
+            "reparar"
+          ],
+          "answer": "La IA analiza de forma continua vibraciones, temperaturas y velocidad de giro de cada aerogenerador. Detecta las desviaciones previas a una avería y propone intervenir antes de que la máquina se pare."
+        },
+        {
+          "label": "Prever mi producción",
+          "keywords": [
+            "producción",
+            "produccion",
+            "previsión",
+            "prevision",
+            "clima",
+            "viento"
+          ],
+          "answer": "Nuestros modelos cruzan el clima, el historial de tu parque y el estado de las turbinas para prever la producción hora a hora, y afinan sus previsiones cada día."
+        },
+        {
+          "label": "¿Cuáles son las tarifas?",
+          "keywords": [
+            "tarifa",
+            "precio",
+            "coste",
+            "cuánto",
+            "cuanto",
+            "plan",
+            "suscripción"
+          ],
+          "answer": "Hay tres planes: Starter, Growth y Enterprise, con prueba gratuita. Consulta el detalle en la sección Tarifas de esta página o pide un presupuesto personalizado."
+        },
+        {
+          "label": "Empezar un proyecto",
+          "keywords": [
+            "empezar",
+            "presupuesto",
+            "comenzar",
+            "proyecto",
+            "contacto"
+          ],
+          "answer": "Para empezar, pide un presupuesto gratuito: nuestro equipo estudia tu emplazamiento, estima el potencial eólico y propone una instalación adecuada con seguimiento por IA."
+        },
+        {
+          "label": "¿Están seguros mis datos?",
+          "keywords": [
+            "dato",
+            "seguridad",
+            "privacidad",
+            "rgpd",
+            "confidencial"
+          ],
+          "answer": "Tus datos de producción siguen siendo tuyos: están protegidos y solo se usan para ejecutar tus análisis. Consulta nuestra política de privacidad para más detalles."
+        }
+      ]
+    },
+    "cost": {
+      "chartTitle": "Consumo de energía de la IA vs energía eólica disponible (2021-2027)",
+      "tag": "El problema al que nos enfrentamos",
+      "title": "El coste oculto de la industria de la IA",
+      "text1": "La IA está transformando el mundo, pero su potencia tiene un coste ambiental: cada modelo entrenado consume enormes cantidades de electricidad. La eólica puede suministrarla y la IA ayuda a que cada turbina produzca más.",
+      "text2": "Usamos la IA para sacar más electricidad limpia de cada ráfaga y para alimentar la propia IA con el viento.",
+      "cta": "Saber más",
+      "axis": "Energía (kWh)",
+      "tip": "Demanda de energía de la IA",
+      "gap": "Brecha de demanda",
+      "legendAi": "Demanda de energía de la IA (global)",
+      "legendRenewable": "Infraestructura alimentada por energía eólica",
+      "chartAria": "Gráfico: la demanda de energía de la IA crece más rápido que la capacidad eólica disponible entre 2021 y 2027. Cifras ilustrativas."
+    },
+    "mission": {
+      "caption": "Ingeniería eólica para la era de la inteligencia artificial",
+      "lead": "Creemos que la IA debe hacer la energía eólica más inteligente, no solo más grande. Nuestra misión es ayudar a cada aerogenerador a producir más, averiarse menos y durar más, ",
+      "accent": "con una IA que lee el viento, anticipa averías y optimiza cada giro.",
+      "note": "Al combinar aprendizaje automático, sensores y datos meteorológicos, convertimos cada parque eólico en una central que se vigila y mejora sola."
+    },
+    "stats": {
+      "items": [
+        {
+          "title": "Electricidad eólica optimizada",
+          "text": "Las previsiones y el ajuste de palas por IA aumentan la producción de cada turbina supervisada."
+        },
+        {
+          "title": "Parques eólicos supervisados por IA",
+          "text": "Operadores, ingenierías y administraciones gestionan sus parques terrestres y marinos con nuestras herramientas."
+        },
+        {
+          "title": "Averías anticipadas",
+          "text": "Parte de los fallos detectados por la IA antes de que la máquina se pare: vibraciones, temperaturas, desgaste de palas."
+        },
+        {
+          "title": "Toneladas de CO₂ evitadas",
+          "text": "La electricidad eólica producida y optimizada sustituye energía de origen fósil en la red."
+        }
+      ]
+    },
+    "solutions": {
+      "tag": "Nuestras soluciones",
+      "title": "La IA al servicio de cada aerogenerador",
+      "learn": "Saber más",
+      "items": [
+        {
+          "title": "Mantenimiento predictivo",
+          "text": "La IA escucha vibraciones y temperaturas para prever una avería antes de que pare la turbina.",
+          "points": [
+            "Averías anunciadas hasta 30 días antes",
+            "Menos paradas imprevistas del parque",
+            "Intervenciones planificadas en el momento justo"
+          ]
+        },
+        {
+          "title": "Previsión de viento y producción",
+          "text": "Los modelos combinan clima, relieve e historial para anticipar la producción hora a hora.",
+          "points": [
+            "Previsión de producción hora a hora",
+            "Mejor venta de electricidad en la red",
+            "Previsiones afinadas cada día"
+          ]
+        },
+        {
+          "title": "Optimización de palas y control",
+          "text": "Un control adaptativo ajusta el ángulo de las palas y la orientación de la góndola de forma continua.",
+          "points": [
+            "Orientación al viento en tiempo real",
+            "Ángulo de pala ajustado a cada ráfaga",
+            "Menos desgaste en la multiplicadora"
+          ]
+        },
+        {
+          "title": "Inspección con drones y visión IA",
+          "text": "La IA analiza imágenes de drones para detectar grietas, erosión e impactos de rayo.",
+          "points": [
+            "Inspección de palas sin paradas largas",
+            "Grietas detectadas en cuanto aparecen",
+            "Informe automático para cada turbina"
+          ]
+        }
+      ]
+    },
+    "discover": {
+      "hero": {
+        "badge": "Tu energía, guiada por la IA",
+        "titleLead": "Siempre hemos sufrido el clima.",
+        "titleAccent": "Es hora de predecirlo.",
+        "text": "Apexity AI conecta tus paneles, tus aerogeneradores y tu consumo, y convierte los datos en decisiones claras: previsiones, alertas y ahorros.",
+        "cta": "Solicitar una demo",
+        "chat": "Preguntar a la IA",
+        "hintBefore": "Prueba",
+        "hintKey": "Ask the AI",
+        "hintAfter": "y haz tu primera pregunta",
+        "imageAlt": "Ilustración: un aerogenerador y el sol dentro de un círculo conectado por la IA",
+        "demo": {
+          "aria": "Ejemplo de conversación con la IA",
+          "status": "En línea",
+          "turns": [
+            {
+              "q": "¿Cuánto voy a producir mañana?",
+              "a": "Unos 38 kWh: viento constante desde las 9 h y cielo despejado por la tarde, un 9 % más que la media del mes."
+            },
+            {
+              "q": "¿Cuándo enciendo el calentador y cargo el coche?",
+              "a": "Entre las 11 h y las 15 h, cuando tus paneles producen más. Puedo programarlos por ti."
+            },
+            {
+              "q": "¿Y si esta noche cae el viento?",
+              "a": "Tus baterías estarán al 82 % antes de las 18 h: evitas la red durante el pico de precio."
+            }
+          ]
+        }
+      },
+      "app": {
+        "url": "suneth-energy.com/ai",
+        "stats": [
+          {
+            "value": "1.284",
+            "unit": "MWh",
+            "label": "Energía producida hoy"
+          },
+          {
+            "value": "612",
+            "unit": "t",
+            "label": "de CO₂ evitadas"
+          },
+          {
+            "value": "38,6",
+            "unit": "MW",
+            "label": "Potencia en directo"
+          }
+        ],
+        "forecastTitle": "Previsión de producción · mañana",
+        "forecastText": "Viento sostenido desde las 9 h y cielo despejado por la tarde: la producción debería superar en un 9 % la media del mes. Las baterías estarán cargadas antes del pico de las 18 h.",
+        "listening": "IA activa",
+        "chatName": "Apexity AI",
+        "hello": "Hola, ¿en qué puedo ayudarte?",
+        "question": "¿Cómo puedo reducir mi factura de energía este invierno?",
+        "answerIntro": "Estas son las dos palancas más rentables para ti:",
+        "tips": [
+          {
+            "title": "1. Desplaza tus consumos",
+            "text": "Programa el calentador de agua y la carga del vehículo en las horas de mayor producción."
+          },
+          {
+            "title": "2. Almacena el excedente",
+            "text": "La batería se carga a mediodía y se descarga por la noche, cuando la electricidad es más cara."
+          }
+        ],
+        "placeholder": "Pregunta a Apexity AI…",
+        "model": "Apexity AI",
+        "send": "Enviar"
+      },
+      "partnersAria": "Tecnologías y socios",
+      "how": {
+        "badge": "Cómo funciona",
+        "title": "Pensado para tu forma de producir",
+        "text": "Funciones avanzadas que te dan más control y precisión, y una experiencia de la energía diseñada para tu día a día.",
+        "cta": "Verlo en acción",
+        "data": {
+          "title": "Tus datos, afinados por la IA",
+          "text": "Apexity AI lee cada sensor, detecta lo que se aleja de lo normal y te explica por qué, sin jerga.",
+          "rows": [
+            "Aerogenerador 04: vibraciones normales",
+            "Tejado Lyon: suciedad detectada",
+            "Batería: carga optimizada al 82 %",
+            "Previsión: viento fuerte a las 15 h",
+            "Red: pico de consumo evitado"
+          ]
+        },
+        "rules": {
+          "title": "Tus reglas, tu energía",
+          "text": "Dile a la IA lo que te importa: ajusta la producción, el almacenamiento y las alertas en consecuencia.",
+          "bubble": "Prioridad: consumir mi producción a mediodía, vender el excedente por la noche y avisarme antes de cualquier pico de consumo."
+        },
+        "goals": {
+          "title": "Objetivos personalizados",
+          "text": "Añade tus propios objetivos: la IA los aprende y los respeta en cada decisión.",
+          "placeholder": "Añadir un objetivo…",
+          "add": "Añadir",
+          "examples": [
+            "Menos de 90 € al mes",
+            "Autonomía del 70 %",
+            "Cero cortes"
+          ]
+        },
+        "language": {
+          "title": "Habla tu idioma",
+          "text": "Francés, inglés, español: la IA entiende tus preguntas y responde con claridad, en el idioma que elijas.",
+          "aria": "Idiomas disponibles"
+        },
+        "history": {
+          "title": "Historial seguro",
+          "text": "Encuentra cada recomendación e informe anteriores. Tus datos siguen protegidos.",
+          "lock": "Protegido"
+        }
+      },
+      "strip": {
+        "items": [
+          {
+            "title": "Compatible con tus equipos",
+            "text": "Paneles, aerogeneradores, baterías, contadores: la IA se conecta de forma natural a lo que ya tienes."
+          },
+          {
+            "title": "La IA sigue tu ritmo",
+            "text": "Se adapta al clima y a tus hábitos para que tengas la mente libre."
+          },
+          {
+            "title": "Tu instalación es su contexto",
+            "text": "Entiende tu sitio, tu contrato y tus consumos para responder con cifras que te conciernen."
+          }
+        ]
+      },
+      "sentence": "El viento había amainado y la noche {wave} caía sobre el parque. Apexity AI ya había ajustado cada turbina, llenado las baterías al nivel justo y avisado al equipo, antes incluso de que {icon} alguien lo pidiera.",
+      "live": {
+        "badge": "Seguimiento en directo",
+        "title": "Seguimiento en tiempo real, para decidir con precisión",
+        "text": "La IA vigila tus instalaciones de forma continua y te avisa en el instante en que algo cambia, con el contexto para actuar.",
+        "cta": "Ver el seguimiento en directo",
+        "sidebar": "Mis sitios",
+        "today": "Hoy",
+        "author": "Apexity AI",
+        "time": "08:45",
+        "message": "¡Buenos días, equipo! ⚡ Aquí está el informe semanal: la producción supera en un 12 % las previsiones y no hay ninguna alerta crítica abierta.",
+        "mention": "@equipo ¿pueden confirmar la intervención del jueves?",
+        "placeholder": "Escribir al equipo…",
+        "status": "En vivo",
+        "kpis": [
+          {
+            "label": "Potencia",
+            "value": "38,6 MW"
+          },
+          {
+            "label": "Rendimiento",
+            "value": "97 %"
+          },
+          {
+            "label": "Alertas",
+            "value": "0"
+          }
+        ],
+        "chart": "Producción · últimas 24 h",
+        "analysing": "Apexity AI está analizando tus datos…",
+        "chips": [
+          "Anomalía evitada · Turbina 04",
+          "Programar la intervención del jueves"
+        ],
+        "send": "Enviar"
+      },
+      "clarity": {
+        "title": "Claridad a la velocidad del viento",
+        "text": "Haz tus preguntas con el teclado: la IA responde en una frase clara, con las cifras de tu instalación, y te avisa antes de que lleguen los problemas.",
+        "hintBefore": "Prueba",
+        "hintKey": "Ask the AI",
+        "hintAfter": "y compruébalo tú mismo",
+        "designed": "Diseñado para",
+        "designedAria": "Solar, eólica y almacenamiento"
+      },
+      "love": {
+        "badge": "Opiniones de clientes",
+        "title": "Les encanta usar Apexity AI para sus tareas más importantes",
+        "items": [
+          {
+            "name": "Esther Howard",
+            "handle": "@esther_sitio",
+            "text": "Gracias a la IA de Apexity, nuestro seguimiento es sencillo y fiable: las previsiones se confirman desde los primeros meses."
+          },
+          {
+            "name": "Albert Stevano",
+            "handle": "@albert_energia",
+            "text": "Una alerta predictiva detectó una anomalía antes de que la máquina se parara. Un equipo atento y un seguimiento ejemplar."
+          },
+          {
+            "name": "Brooklyn Simmons",
+            "handle": "@brooklyn_proyecto",
+            "text": "Llevaba tiempo buscando una herramienta que predijera de verdad la producción. Con Apexity, mis decisiones se basan por fin en cifras y no en suposiciones, y la IA me ahorró semanas de estudios."
+          },
+          {
+            "name": "Jenny Wilson",
+            "handle": "@jenny_tech",
+            "text": "Desde el estudio del viento hasta la puesta en marcha, la IA nos ahorró semanas. Recomendamos Apexity sin dudarlo."
+          },
+          {
+            "name": "Marc Dubois",
+            "handle": "@marc_tejado",
+            "text": "Mi factura se volvió previsible. La IA desplaza mis consumos en el momento justo y por fin veo lo que produzco."
+          }
+        ]
+      },
+      "pricing": {
+        "badge": "Tarifas",
+        "title": "Empieza hoy mismo",
+        "text": "Elige la oferta que se ajuste al tamaño de tu instalación. Puedes cambiarla en cualquier momento.",
+        "includes": [
+          "Para empezar",
+          "Todo lo de Starter, y además",
+          "Todo lo de Growth, y además"
+        ]
+      },
+      "final": {
+        "badge": "Listo para empezar",
+        "title": "Deja que la energía trabaje para ti.",
+        "text": "Cuéntale tu proyecto a Apexity AI o solicita un presupuesto: te respondemos enseguida.",
+        "quote": "Solicitar un presupuesto",
+        "chat": "Hablar con la IA",
+        "docTitle": "Informe del día",
+        "docText": "El viento había amainado y la producción quedó por debajo de la previsión. Apexity AI ajustó las turbinas del parque norte, recargó las baterías al 82 % y avisó al equipo: todo está bajo control para esta noche.",
+        "docPill": "IA activa"
+      }
+    }
+  },
+  "verifyEmail": {
+    "title": "Verifica tu correo electrónico",
+    "text": "Se ha enviado un enlace de confirmación a {{email}}. Revisa también la carpeta de spam.",
+    "check": "Ya lo verifiqué",
+    "resend": "Reenviar correo",
+    "dismiss": "Cerrar",
+    "status": {
+      "sent": "Correo reenviado.",
+      "notYet": "Aún no verificada: abre el enlace recibido y vuelve a intentarlo.",
+      "tooMany": "Demasiadas solicitudes. Inténtalo de nuevo en unos minutos.",
+      "error": "Se ha producido un error. Inténtalo de nuevo."
+    }
+  }
+}
